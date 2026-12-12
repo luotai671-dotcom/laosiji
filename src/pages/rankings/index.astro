@@ -1,0 +1,102 @@
+---
+import PortalLayout from '../../layouts/PortalLayout.astro';
+import { getRankedServices, getRankingPolicy } from '../../lib/services';
+import { SITE_CONFIG } from '../../lib/site';
+
+const rankedServices = getRankedServices();
+const policy = getRankingPolicy();
+
+const schemaJson = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: '老司机笔记23家机场固定排行榜',
+    url: `${SITE_CONFIG.domain}/rankings/`,
+    numberOfItems: rankedServices.length,
+    itemListElement: rankedServices.map((svc) => ({
+      '@type': 'ListItem',
+      position: svc.rank,
+      name: svc.name,
+      url: `${SITE_CONFIG.domain}${svc.reviewUrl}`,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.domain}/` },
+      { '@type': 'ListItem', position: 2, name: '23家机场固定排行榜', item: `${SITE_CONFIG.domain}/rankings/` },
+    ],
+  },
+];
+---
+
+<PortalLayout
+  title="23家机场固定排行榜"
+  description="老司机笔记23家机场固定排行榜与排名规则说明，包含起步价格、IEPL/IPLC线路、VLESS协议、优惠码及独立测评入口。"
+  canonicalPath="/rankings/"
+  schemaJson={schemaJson}
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <h1 class="text-2xl font-extrabold mb-2">23家机场固定排行榜（永久锁定排序）</h1>
+    <p class="text-sm text-slate-200 leading-relaxed mb-3">{policy}</p>
+    <p class="text-xs text-amber-200 bg-amber-500/15 border border-amber-400/30 rounded-lg p-3">
+      {SITE_CONFIG.affiliateDisclosure}
+    </p>
+  </section>
+
+  <section class="portal-card p-5">
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse text-xs sm:text-sm">
+        <thead>
+          <tr class="bg-surface-muted text-ink-primary border-y border-line">
+            <th class="py-3 px-3 font-semibold">排名</th>
+            <th class="py-3 px-3 font-semibold">梯队定位</th>
+            <th class="py-3 px-3 font-semibold">品牌名称</th>
+            <th class="py-3 px-3 font-semibold">起步价格</th>
+            <th class="py-3 px-3 font-semibold">线路资料</th>
+            <th class="py-3 px-3 font-semibold">协议</th>
+            <th class="py-3 px-3 font-semibold">优惠码</th>
+            <th class="py-3 px-3 font-semibold">实测状态</th>
+            <th class="py-3 px-3 font-semibold text-right">入口</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-line">
+          {rankedServices.map((svc) => (
+            <tr class="hover:bg-surface-hover transition-colors">
+              <td class="py-3 px-3 font-mono font-bold">#{svc.rank}</td>
+              <td class="py-3 px-3 text-xs text-ink-muted whitespace-nowrap">{svc.tierLabel}</td>
+              <td class="py-3 px-3 font-bold text-ink-primary whitespace-nowrap">
+                <a href={svc.reviewUrl} class="hover:text-brand-primary hover:underline">{svc.name}</a>
+              </td>
+              <td class="py-3 px-3 whitespace-nowrap">{svc.startingPrice}</td>
+              <td class="py-3 px-3 whitespace-nowrap">{svc.lineType}</td>
+              <td class="py-3 px-3 font-mono text-xs whitespace-nowrap">{svc.protocol}</td>
+              <td class="py-3 px-3 whitespace-nowrap">
+                {svc.coupon ? (
+                  <code class="px-1.5 py-0.5 rounded bg-amber-50 text-amber-900 border border-amber-200 font-mono text-xs">{svc.displayCoupon}</code>
+                ) : (
+                  <span class="text-ink-muted text-xs">暂无优惠码</span>
+                )}
+              </td>
+              <td class="py-3 px-3 text-xs text-amber-700 whitespace-nowrap">{svc.speedTestStatus}</td>
+              <td class="py-3 px-3 text-right whitespace-nowrap space-x-1.5">
+                <a href={svc.reviewUrl} class="inline-block px-2.5 py-1 rounded border border-line hover:border-brand-primary text-xs">
+                  独立测评
+                </a>
+                <a
+                  href={svc.affiliateUrl}
+                  target="_blank"
+                  rel="nofollow sponsored noopener"
+                  class="inline-block px-2.5 py-1 rounded btn-primary text-xs font-medium"
+                >
+                  官方推广入口 ↗
+                </a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</PortalLayout>

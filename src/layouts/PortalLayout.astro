@@ -1,0 +1,39 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import LeftSidebar from '../components/LeftSidebar.astro';
+import RightSidebar from '../components/RightSidebar.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonicalPath?: string;
+  type?: 'website' | 'article';
+  robots?: string;
+  publishedTime?: string;
+  modifiedTime?: string;
+  schemaJson?: Record<string, unknown> | Array<Record<string, unknown>>;
+}
+
+const props = Astro.props;
+---
+
+<BaseLayout {...props}>
+  <div class="portal-container py-5">
+    <div class="grid grid-cols-1 lg:grid-cols-[240px_minmax(0,1fr)_280px] xl:grid-cols-[260px_minmax(0,1fr)_310px] gap-5 items-start">
+      <!-- 左侧栏：桌面端固定列，移动端置底避免遮挡主内容 -->
+      <div class="order-2 lg:order-1 lg:sticky lg:top-20">
+        <LeftSidebar />
+      </div>
+
+      <!-- 中央主栏：自适应充分利用宽度 -->
+      <div class="order-1 lg:order-2 min-w-0 space-y-6">
+        <slot />
+      </div>
+
+      <!-- 右侧栏：平板与桌面端展示 -->
+      <div class="order-3 lg:order-3 lg:sticky lg:top-20">
+        <RightSidebar />
+      </div>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import PortalLayout from '../../layouts/PortalLayout.astro';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  const categories = [...new Set(articles.map((a) => a.data.category))];
+  return categories.map((category) => ({
+    params: { category },
+    props: {
+      category,
+      posts: articles
+        .filter((a) => a.data.category === category)
+        .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()),
+    },
+  }));
+}
+
+const { category, posts } = Astro.props;
+---
+
+<PortalLayout
+  title={`${category}栏目归档`}
+  description={`老司机笔记 ${category} 栏目下的全部原创教程与知识文章归档。`}
+  canonicalPath={`/categories/${category}/`}
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <h1 class="text-2xl font-extrabold mb-1.5">栏目：{category}</h1>
+    <p class="text-sm text-slate-200">共收录 {posts.length} 篇独立 URL 实用文章</p>
+  </section>
+
+  <section class="space-y-3">
+    {posts.map((post) => (
+      <article class="portal-card p-5">
+        <div class="flex items-center justify-between gap-2 text-xs text-ink-muted mb-1.5">
+          <div class="flex items-center gap-1.5">
+            {post.data.qSeries.map((q) => (
+              <span class="px-2 py-0.5 rounded bg-surface-muted font-mono text-ink-secondary">{q}</span>
+            ))}
+          </div>
+          <span class="font-mono">{post.data.pubDate.toISOString().slice(0, 10)} · {post.data.readingTime}</span>
+        </div>
+        <h2 class="text-lg font-bold text-ink-primary mb-1.5">
+          <a href={`/articles/${post.id}/`} class="hover:text-brand-primary">{post.data.title}</a>
+        </h2>
+        <p class="text-xs text-ink-secondary mb-3">{post.data.description}</p>
+        <div class="flex flex-wrap gap-1.5">
+          {post.data.tags.map((tag) => (
+            <a href={`/tags/${tag}/`} class="px-2 py-0.5 rounded text-[11px] bg-surface-muted text-ink-secondary hover:bg-brand-primary hover:text-white">
+              #{tag}
+            </a>
+          ))}
+        </div>
+      </article>
+    ))}
+  </section>
+</PortalLayout>

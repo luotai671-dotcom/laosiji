@@ -1,0 +1,417 @@
+---
+import { getCollection } from 'astro:content';
+import PortalLayout from '../layouts/PortalLayout.astro';
+import SearchBox from '../components/SearchBox.astro';
+import qSeries from '../data/q-series.json';
+import { getRankedServices } from '../lib/services';
+import { SITE_CONFIG } from '../lib/site';
+
+const allArticles = await getCollection('articles');
+const allReviews = await getCollection('reviews');
+const rankedServices = getRankedServices();
+
+const sortedArticles = [...allArticles].sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const topPicks = rankedServices.slice(0, 6);
+const aiArticles = sortedArticles.filter((a) => a.data.category === 'AI工具').slice(0, 4);
+const softwareArticles = sortedArticles.filter((a) => a.data.category === '软件教程').slice(0, 4);
+const latestArticles = sortedArticles.slice(0, 8);
+
+// 为 Q1-Q20 每个板块准备 3 至 5 篇真实内容（含独立 URL）
+function getItemsForQ(qId: string) {
+  if (qId === 'Q3') {
+    const reviewItems = rankedServices.slice(0, 5).map((s) => ({
+      title: `${s.name}深度测评档案（${s.startingPrice} · ${s.lineType}）`,
+      href: s.reviewUrl,
+      meta: `第${s.rank}名`,
+    }));
+    return reviewItems;
+  }
+
+  const matched = sortedArticles
+    .filter((a) => a.data.qSeries.includes(qId))
+    .slice(0, 5)
+    .map((a) => ({
+      title: a.data.title,
+      href: `/articles/${a.id}/`,
+      meta: a.data.category,
+    }));
+
+  if (qId === 'Q2' && matched.length < 4) {
+    const extra = rankedServices.slice(0, 4 - matched.length).map((s) => ({
+      title: `榜单第${s.rank}名：${s.name}（${s.startingPrice} · ${s.lineType}）`,
+      href: s.reviewUrl,
+      meta: '榜单档案',
+    }));
+    return [...matched, ...extra];
+  }
+
+  return matched;
+}
+---
+
+<PortalLayout title={SITE_CONFIG.name} description={SITE_CONFIG.description} canonicalPath="/">
+  <!-- 1. 品牌 Hero -->
+  <section class="hero-surface rounded-xl p-6 sm:p-8 text-white shadow-lg border border-slate-700/60">
+    <div class="flex flex-wrap items-center gap-2 mb-3">
+      <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-500/20 text-teal-200 border border-teal-400/30">
+        老司机笔记 · laosijibj.click
+      </span>
+      <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-500/20 text-amber-200 border border-amber-400/30">
+        {SITE_CONFIG.phase}
+      </span>
+    </div>
+    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-3">
+      老司机笔记：互联网实用知识、23家机场测评与全平台技术教程门户
+    </h1>
+    <p class="text-sm sm:text-base text-slate-200 leading-relaxed max-w-4xl mb-5">
+      聚焦真实可控的机场资料档案、IEPL/IPLC 与 VLESS 协议科普、Clash / Sing-box 全平台教程及 AI 生产力工具应用。坚持区分“初始建档资料”与“待实测指标”，绝不虚构跑分。
+    </p>
+    <div class="flex flex-wrap gap-3">
+      <a href="#airport-ranking" class="px-4 py-2 rounded-lg text-sm font-semibold btn-accent">
+        查看 23 家固定排行榜
+      </a>
+      <a href="/hot-search/" class="px-4 py-2 rounded-lg text-sm font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/20 transition-colors">
+        浏览热门搜索中心
+      </a>
+      <a href="/reviews/" class="px-4 py-2 rounded-lg text-sm font-semibold bg-teal-600/80 hover:bg-teal-600 text-white transition-colors">
+        23 家独立测评库
+      </a>
+    </div>
+  </section>
+
+  <!-- 2. 站内搜索 -->
+  <section class="portal-card p-4 sm:p-5">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+      <h2 class="text-base font-bold text-ink-primary flex items-center gap-2">
+        <span class="w-1.5 h-4 rounded-full bg-brand-primary inline-block"></span>
+        全站知识检索
+      </h2>
+      <span class="text-xs text-ink-muted">已索引 23 家机场档案 · {allReviews.length} 篇深度测评 · {allArticles.length} 篇实用教程</span>
+    </div>
+    <SearchBox />
+  </section>
+
+  <!-- 3. 机场推荐（核心梯队） -->
+  <section class="portal-card p-5">
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+      <div>
+        <h2 class="text-lg font-bold text-ink-primary flex items-center gap-2">
+          <span class="w-1.5 h-5 rounded-full bg-brand-accent inline-block"></span>
+          机场推荐 · 第一梯队与核心梯队（第1-6名）
+        </h2>
+        <p class="text-xs text-ink-muted mt-0.5">
+          第1名闪电鼠（主推）、第2名大佬云、第3-6名核心梯队按首次随机锁定顺序展示，所有推广链接均标注商业合作属性。
+        </p>
+      </div>
+      <a href="/rankings/" class="text-xs font-semibold text-brand-primary hover:underline">查看完整23家 →</a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5">
+      {topPicks.map((svc) => (
+        <article class={`rounded-lg border p-4 flex flex-col justify-between transition-all ${
+          svc.rank === 1
+            ? 'border-amber-400/80 bg-amber-50/40'
+            : 'border-line bg-surface-hover/50 hover:border-line-hover'
+        }`}>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <div class="flex items-center gap-2">
+                <span class={`px-2 py-0.5 rounded text-xs font-bold ${
+                  svc.rank === 1
+                    ? 'bg-brand-accent text-white'
+                    : svc.rank === 2
+                      ? 'bg-brand-primary text-white'
+                      : 'bg-slate-700 text-white'
+                }`}>
+                  #{svc.rank}
+                </span>
+                <h3 class="text-base font-bold text-ink-primary">
+                  <a href={svc.reviewUrl} class="hover:text-brand-primary">{svc.name}</a>
+                </h3>
+              </div>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-surface-muted text-ink-secondary font-medium">
+                {svc.tierLabel}
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-1.5 text-xs mb-3 bg-white p-2.5 rounded border border-line/70">
+              <div><span class="text-ink-muted">起步：</span><strong class="text-ink-primary">{svc.startingPrice}</strong></div>
+              <div><span class="text-ink-muted">协议：</span><strong class="text-ink-primary">{svc.protocol}</strong></div>
+              <div class="col-span-2"><span class="text-ink-muted">线路：</span><strong class="text-brand-primary">{svc.lineType}</strong></div>
+              <div class="col-span-2">
+                <span class="text-ink-muted">优惠码：</span>
+                <code class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 font-mono font-semibold">{svc.displayCoupon}</code>
+              </div>
+            </div>
+
+            <p class="text-xs text-ink-secondary leading-relaxed mb-3">{svc.summary}</p>
+          </div>
+
+          <div class="flex items-center gap-2 pt-2 border-t border-line/70">
+            <a href={svc.reviewUrl} class="flex-1 text-center py-1.5 rounded text-xs font-semibold border border-brand-primary text-brand-primary hover:bg-brand-primary hover:text-white transition-colors">
+              独立测评
+            </a>
+            <a
+              href={svc.affiliateUrl}
+              target="_blank"
+              rel="nofollow sponsored noopener"
+              class="flex-1 text-center py-1.5 rounded text-xs font-semibold btn-primary"
+            >
+              官网直达 ↗
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- 4. 23家机场排行榜 -->
+  <section id="airport-ranking" class="portal-card p-5">
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+      <div>
+        <h2 class="text-lg font-bold text-ink-primary flex items-center gap-2">
+          <span class="w-1.5 h-5 rounded-full bg-brand-primary inline-block"></span>
+          23家机场固定排行榜（永久锁定排序）
+        </h2>
+        <p class="text-xs text-ink-muted mt-0.5">
+          {SITE_CONFIG.affiliateDisclosure}
+        </p>
+      </div>
+      <a href="/rankings/" class="text-xs font-semibold text-brand-primary hover:underline">榜单规则详情 →</a>
+    </div>
+
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse text-xs sm:text-sm">
+        <thead>
+          <tr class="bg-surface-muted text-ink-primary border-y border-line">
+            <th class="py-2.5 px-2.5 font-semibold whitespace-nowrap">排名</th>
+            <th class="py-2.5 px-2.5 font-semibold whitespace-nowrap">品牌名称</th>
+            <th class="py-2.5 px-2.5 font-semibold whitespace-nowrap">起步价格</th>
+            <th class="py-2.5 px-2.5 font-semibold whitespace-nowrap">标注线路</th>
+            <th class="py-2.5 px-2.5 font-semibold whitespace-nowrap">协议</th>
+            <th class="py-2.5 px-2.5 font-semibold whitespace-nowrap">优惠码</th>
+            <th class="py-2.5 px-2.5 font-semibold whitespace-nowrap">实测状态</th>
+            <th class="py-2.5 px-2.5 font-semibold whitespace-nowrap text-right">操作入口</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-line">
+          {rankedServices.map((svc) => (
+            <tr class="hover:bg-surface-hover transition-colors">
+              <td class="py-2.5 px-2.5 font-mono font-bold">
+                <span class={`inline-flex items-center justify-center w-6 h-6 rounded text-xs ${
+                  svc.rank === 1
+                    ? 'bg-brand-accent text-white'
+                    : svc.rank === 2
+                      ? 'bg-brand-primary text-white'
+                      : svc.rank <= 7
+                        ? 'bg-teal-700 text-white'
+                        : 'bg-surface-muted text-ink-secondary'
+                }`}>
+                  {svc.rank}
+                </span>
+              </td>
+              <td class="py-2.5 px-2.5 font-semibold text-ink-primary whitespace-nowrap">
+                <a href={svc.reviewUrl} class="hover:text-brand-primary hover:underline">{svc.name}</a>
+              </td>
+              <td class="py-2.5 px-2.5 whitespace-nowrap font-medium text-ink-primary">{svc.startingPrice}</td>
+              <td class="py-2.5 px-2.5 whitespace-nowrap">
+                <span class={`px-2 py-0.5 rounded text-xs ${
+                  svc.lineType === '未进一步核实'
+                    ? 'bg-amber-100 text-amber-800'
+                    : 'bg-blue-50 text-brand-primary'
+                }`}>
+                  {svc.lineType}
+                </span>
+              </td>
+              <td class="py-2.5 px-2.5 whitespace-nowrap font-mono text-xs">{svc.protocol}</td>
+              <td class="py-2.5 px-2.5 whitespace-nowrap">
+                {svc.coupon ? (
+                  <code class="px-1.5 py-0.5 rounded bg-amber-50 text-amber-900 border border-amber-200 font-mono text-xs">{svc.displayCoupon}</code>
+                ) : (
+                  <span class="text-ink-muted text-xs">暂无优惠码</span>
+                )}
+              </td>
+              <td class="py-2.5 px-2.5 whitespace-nowrap text-xs text-amber-700">
+                {svc.speedTestStatus}
+              </td>
+              <td class="py-2.5 px-2.5 whitespace-nowrap text-right space-x-1.5">
+                <a href={svc.reviewUrl} class="inline-block px-2 py-1 rounded border border-line hover:border-brand-primary text-xs text-ink-secondary hover:text-brand-primary">
+                  测评
+                </a>
+                <a
+                  href={svc.affiliateUrl}
+                  target="_blank"
+                  rel="nofollow sponsored noopener"
+                  class="inline-block px-2.5 py-1 rounded btn-primary text-xs font-medium"
+                >
+                  推广直达
+                </a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 5. 品牌测评（23家独立测评入口矩阵） -->
+  <section class="portal-card p-5">
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+      <div>
+        <h2 class="text-lg font-bold text-ink-primary flex items-center gap-2">
+          <span class="w-1.5 h-5 rounded-full bg-brand-secondary inline-block"></span>
+          23家品牌独立测评入口（每篇 ≥2000 字）
+        </h2>
+        <p class="text-xs text-ink-muted mt-0.5">
+          每家机场均配有独立测评 URL、价格/线路/协议解析及“待实测/待核实”核查矩阵，点击进入完整档案。
+        </p>
+      </div>
+      <a href="/reviews/" class="text-xs font-semibold text-brand-primary hover:underline">全部测评档案 →</a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
+      {rankedServices.map((svc) => (
+        <div class="p-3.5 rounded-lg border border-line bg-surface-hover/40 hover:border-brand-primary/50 transition-colors flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <a href={svc.reviewUrl} class="text-sm font-bold text-ink-primary hover:text-brand-primary">
+                #{svc.rank} {svc.name}
+              </a>
+              <span class="text-[11px] font-mono text-brand-primary bg-blue-50 px-1.5 py-0.5 rounded">
+                {svc.startingPrice}
+              </span>
+            </div>
+            <p class="text-xs text-ink-secondary leading-relaxed mb-2.5 line-clamp-3">
+              {svc.summary}
+            </p>
+          </div>
+          <div class="flex items-center justify-between text-[11px] pt-2 border-t border-line/60">
+            <span class="text-ink-muted">{svc.lineType} · {svc.displayCoupon}</span>
+            <a href={svc.reviewUrl} class="font-semibold text-brand-primary hover:underline">阅读测评 →</a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- 6. 20个Q系列专题板块（每个板块展示3-5篇真实内容） -->
+  <section id="q-series-hub" class="portal-card p-5">
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+      <div>
+        <h2 class="text-lg font-bold text-ink-primary flex items-center gap-2">
+          <span class="w-1.5 h-5 rounded-full bg-brand-primary inline-block"></span>
+          Q1–Q20 核心知识专题矩阵
+        </h2>
+        <p class="text-xs text-ink-muted mt-0.5">
+          覆盖机场选型、专线原理、全平台客户端教程与 AI 工具实战，每个专题均展示真实可访问文章。
+        </p>
+      </div>
+      <a href="/topics/" class="text-xs font-semibold text-brand-primary hover:underline">专题总览 →</a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      {qSeries.map((q) => {
+        const items = getItemsForQ(q.id);
+        return (
+          <div class="rounded-lg border border-line bg-white p-4 flex flex-col justify-between hover:border-brand-primary/40 transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <a href={`/topics/${q.slug}/`} class="text-sm font-bold text-ink-primary hover:text-brand-primary">
+                  {q.title}
+                </a>
+                <span class="text-[11px] px-2 py-0.5 rounded bg-surface-muted text-ink-muted shrink-0">
+                  {q.category}
+                </span>
+              </div>
+              <p class="text-xs text-ink-muted mb-3">{q.description}</p>
+              <ul class="space-y-1.5 mb-3">
+                {items.map((item) => (
+                  <li class="text-xs flex items-start justify-between gap-2">
+                    <a href={item.href} class="text-ink-secondary hover:text-brand-primary hover:underline leading-snug">
+                      · {item.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div class="pt-2 border-t border-line/60 flex items-center justify-between text-[11px]">
+              <span class="text-ink-muted">已收录 {items.length} 篇精选入口</span>
+              <a href={`/topics/${q.slug}/`} class="text-brand-primary font-semibold hover:underline">进入专题 →</a>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+
+  <!-- 7. AI工具专区 & 软件教程 双列联动 -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+    <section class="portal-card p-5">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-base font-bold text-ink-primary flex items-center gap-2">
+          <span class="w-1.5 h-4 rounded-full bg-brand-secondary inline-block"></span>
+          AI工具专区
+        </h2>
+        <a href="/ai-tools/" class="text-xs text-brand-primary hover:underline">AI工具大全 →</a>
+      </div>
+      <div class="space-y-3">
+        {aiArticles.map((post) => (
+          <article class="pb-3 border-b border-line/60 last:border-0 last:pb-0">
+            <h3 class="text-sm font-semibold text-ink-primary mb-1">
+              <a href={`/articles/${post.id}/`} class="hover:text-brand-primary">{post.data.title}</a>
+            </h3>
+            <p class="text-xs text-ink-muted line-clamp-2">{post.data.description}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="portal-card p-5">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-base font-bold text-ink-primary flex items-center gap-2">
+          <span class="w-1.5 h-4 rounded-full bg-brand-accent inline-block"></span>
+          软件教程专区
+        </h2>
+        <a href="/software/" class="text-xs text-brand-primary hover:underline">全平台中心 →</a>
+      </div>
+      <div class="space-y-3">
+        {softwareArticles.map((post) => (
+          <article class="pb-3 border-b border-line/60 last:border-0 last:pb-0">
+            <h3 class="text-sm font-semibold text-ink-primary mb-1">
+              <a href={`/articles/${post.id}/`} class="hover:text-brand-primary">{post.data.title}</a>
+            </h3>
+            <p class="text-xs text-ink-muted line-clamp-2">{post.data.description}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  </div>
+
+  <!-- 8. 最新文章 -->
+  <section class="portal-card p-5">
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="text-lg font-bold text-ink-primary flex items-center gap-2">
+        <span class="w-1.5 h-5 rounded-full bg-brand-primary inline-block"></span>
+        最新文章
+      </h2>
+      <a href="/search/" class="text-xs text-brand-primary hover:underline">全部归档 →</a>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+      {latestArticles.map((post) => (
+        <article class="p-3.5 rounded-lg border border-line hover:border-brand-primary/40 transition-colors bg-surface-hover/30">
+          <div class="flex items-center justify-between gap-2 text-[11px] text-ink-muted mb-1.5">
+            <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-secondary font-medium">{post.data.category}</span>
+            <span class="font-mono">{post.data.pubDate.toISOString().slice(0, 10)} · {post.data.readingTime}</span>
+          </div>
+          <h3 class="text-sm font-bold text-ink-primary mb-1.5">
+            <a href={`/articles/${post.id}/`} class="hover:text-brand-primary">{post.data.title}</a>
+          </h3>
+          <p class="text-xs text-ink-secondary line-clamp-2">{post.data.description}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+</PortalLayout>

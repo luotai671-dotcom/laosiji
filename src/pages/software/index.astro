@@ -1,0 +1,177 @@
+---
+import { getCollection } from 'astro:content';
+import PortalLayout from '../../layouts/PortalLayout.astro';
+import softwareTopics from '../../data/software-topics.json';
+import { SITE_CONFIG } from '../../lib/site';
+
+const allSoftware = await getCollection('software');
+
+const groups = [
+  {
+    name: '网络与代理软件',
+    desc: '桌面端与移动端网络代理内核、规则客户端与零配置内网穿透工具。',
+    extraLinks: [],
+  },
+  {
+    name: '系统与效率软件',
+    desc: '包管理器、双向链接知识库、键盘流启动器与局域网跨端互传工具。',
+    extraLinks: [{ name: 'Bitwarden (安全分类)', href: '/software/bitwarden/', badge: '跨组联动' }],
+  },
+  {
+    name: '开发与运维软件',
+    desc: '容器编排、版本控制、远程 SSH 运维与代码编辑器教程专题。',
+    extraLinks: [{ name: 'Cursor AI IDE (AI编程)', href: '/ai-tools/cursor/', badge: 'AI开发' }],
+  },
+  {
+    name: '安全与隐私软件',
+    desc: '零知识加密密码管理、端到端内网组网与无云端局域网传输方案。',
+    extraLinks: [
+      { name: 'Tailscale (WireGuard 组网)', href: '/software/tailscale/', badge: '隐私组网' },
+      { name: 'LocalSend (局域网加密直传)', href: '/software/localsend/', badge: '本地隐私' },
+    ],
+  },
+];
+
+const platforms = [
+  { slug: 'windows', label: 'Windows' },
+  { slug: 'macos', label: 'macOS' },
+  { slug: 'linux', label: 'Linux' },
+  { slug: 'ios', label: 'iOS' },
+  { slug: 'android', label: 'Android' },
+  { slug: 'ipados', label: 'iPadOS' },
+];
+
+function getArticleCount(topic: (typeof softwareTopics)[number]) {
+  return allSoftware.filter(
+    (s) => s.data.softwareId === topic.id || s.id === topic.legacyArticleSlug
+  ).length;
+}
+
+const schemaJson = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: '全平台软件专题中心',
+    url: `${SITE_CONFIG.domain}/software/`,
+    description: '老司机笔记按软件独立建立专题专栏，覆盖网络代理、系统效率、开发运维与安全隐私四大分类。',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.domain}/` },
+      { '@type': 'ListItem', position: 2, name: '软件教程中心', item: `${SITE_CONFIG.domain}/software/` },
+    ],
+  },
+];
+---
+
+<PortalLayout
+  title="全平台软件专题中心 · 18款独立软件专栏"
+  description="老司机笔记软件教程中心升级为独立软件专题架构：每款软件拥有专属专题主页、支持平台清单与独立URL教程，覆盖Windows、macOS、Linux、iOS、Android与iPadOS。"
+  canonicalPath="/software/"
+  schemaJson={schemaJson}
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <div class="flex flex-wrap items-center gap-2 mb-2">
+      <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-500/20 text-teal-200 border border-teal-400/30">
+        独立专题架构 · 共 {softwareTopics.length} 个软件专栏 · {allSoftware.length} 篇深度教程
+      </span>
+    </div>
+    <h1 class="text-2xl sm:text-3xl font-extrabold mb-2">全平台软件教程中心（独立软件专题矩阵）</h1>
+    <p class="text-sm text-slate-200 leading-relaxed max-w-4xl">
+      按“一软件一独立专题专栏”组织，不再将不同软件的文章混合堆砌。选择下方任意软件卡片进入该软件的专属专题首页，查看安装指南、基础配置、常见问题与故障排查。
+    </p>
+  </section>
+
+  <!-- 六大操作系统快速筛选入口 -->
+  <section class="portal-card p-4">
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+      <h2 class="text-sm font-bold text-ink-primary">按操作系统浏览专题支持情况</h2>
+      <span class="text-xs text-ink-muted">严格区分支持与不支持平台</span>
+    </div>
+    <div class="grid grid-cols-3 sm:grid-cols-6 gap-2">
+      {platforms.map((p) => (
+        <a
+          href={`/software/${p.slug}/`}
+          class="text-center py-2 px-3 rounded-lg bg-surface-muted text-xs font-semibold text-ink-primary hover:bg-brand-primary hover:text-white border border-line transition-colors"
+        >
+          {p.label}
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- 四大分类软件专题入口卡片 -->
+  {groups.map((grp, idx) => {
+    const grpTopics = softwareTopics.filter((t) => t.group === grp.name);
+    return (
+      <section class="portal-card p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2.5 border-b border-line">
+          <div>
+            <h2 class="text-lg font-bold text-ink-primary flex items-center gap-2">
+              <span class="w-1.5 h-5 rounded-full bg-brand-primary inline-block"></span>
+              第{idx + 1}组：{grp.name}
+            </h2>
+            <p class="text-xs text-ink-muted mt-0.5">{grp.desc}</p>
+          </div>
+          <span class="text-xs font-mono text-ink-muted">{grpTopics.length} 个独立专题</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5">
+          {grpTopics.map((topic) => {
+            const count = getArticleCount(topic);
+            return (
+              <article class="rounded-lg border border-line bg-surface-hover/40 p-4 flex flex-col justify-between hover:border-brand-primary/60 transition-colors">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <h3 class="text-base font-bold text-ink-primary">
+                      <a href={`/software/${topic.id}/`} class="hover:text-brand-primary">{topic.name}</a>
+                    </h3>
+                    <span class="px-2 py-0.5 rounded bg-brand-primary/10 text-brand-primary text-[11px] font-mono font-semibold shrink-0">
+                      {count} 篇教程
+                    </span>
+                  </div>
+                  <p class="text-xs text-ink-secondary leading-relaxed mb-3 line-clamp-3">
+                    {topic.description}
+                  </p>
+                  <div class="flex flex-wrap gap-1 mb-3">
+                    {topic.platforms.map((plat) => (
+                      <span class="px-1.5 py-0.5 rounded bg-white border border-line text-[10px] text-emerald-800 font-medium">
+                        {plat}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+                <div class="flex items-center justify-between pt-2.5 border-t border-line/60 text-xs">
+                  <a
+                    href={topic.officialUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-ink-muted hover:text-brand-primary"
+                  >
+                    官方渠道 ↗
+                  </a>
+                  <a href={`/software/${topic.id}/`} class="font-semibold text-brand-primary hover:underline">
+                    进入软件专题 →
+                  </a>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        {grp.extraLinks.length > 0 && (
+          <div class="mt-3 pt-3 border-t border-line/60 flex flex-wrap items-center gap-2 text-xs">
+            <span class="text-ink-muted">关联推荐：</span>
+            {grp.extraLinks.map((ex) => (
+              <a href={ex.href} class="px-2.5 py-1 rounded bg-surface-muted text-ink-secondary hover:bg-brand-primary hover:text-white transition-colors">
+                {ex.name} ({ex.badge}) →
+              </a>
+            ))}
+          </div>
+        )}
+      </section>
+    );
+  })}
+</PortalLayout>

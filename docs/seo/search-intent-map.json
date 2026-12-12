@@ -1,0 +1,828 @@
+[
+  {
+    "keyword": "闪电鼠测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/shandianshu/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "大佬云测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/dalaoyun/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "榴莲云测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/liulianyun/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "神行加速测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/shenxing/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "云界线测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/yunjiexian/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "环球梯测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/huanqiuti/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "极连云测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/jilianyun/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "光速云测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/guangsuyun/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "光年梯测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/guangnianti/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "隐形人测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/yinxingren/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "飞V测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/feiv/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "二猫云测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/ermaoyun/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "闪跃测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/shanyue/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "灵动云测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/lingdongyun/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "梯子云测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/tiziyun/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "暮光加速测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/muguang/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "浪网测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/langwang/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "边缘节点测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/bianyuanjiedian/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "速界测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/sujie/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "瞬云测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/shunyun/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "云图测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/yuntu/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "鲲鹏加速测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/kunpeng/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "星岛梦测评",
+    "intent": "商业调研 / 品牌测评对比",
+    "stage": "考虑阶段",
+    "targetUrl": "/reviews/xingdaomeng/",
+    "note": "明确区分初始资料与待实测指标"
+  },
+  {
+    "keyword": "Adobe Firefly使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/adobe-firefly/",
+    "note": "官方地址 https://firefly.adobe.com"
+  },
+  {
+    "keyword": "ChatGPT使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/chatgpt/",
+    "note": "官方地址 https://chatgpt.com"
+  },
+  {
+    "keyword": "Claude Code使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/claude-code/",
+    "note": "官方地址 https://www.anthropic.com/claude-code"
+  },
+  {
+    "keyword": "Claude使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/claude/",
+    "note": "官方地址 https://claude.ai"
+  },
+  {
+    "keyword": "Coze使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/coze/",
+    "note": "官方地址 https://www.coze.cn"
+  },
+  {
+    "keyword": "Cursor使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/cursor/",
+    "note": "官方地址 https://www.cursor.com"
+  },
+  {
+    "keyword": "DeepL使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/deepl/",
+    "note": "官方地址 https://www.deepl.com"
+  },
+  {
+    "keyword": "DeepSeek使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/deepseek/",
+    "note": "官方地址 https://chat.deepseek.com"
+  },
+  {
+    "keyword": "Dify使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/dify/",
+    "note": "官方地址 https://dify.ai"
+  },
+  {
+    "keyword": "豆包使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/doubao/",
+    "note": "官方地址 https://www.doubao.com"
+  },
+  {
+    "keyword": "ElevenLabs使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/elevenlabs/",
+    "note": "官方地址 https://elevenlabs.io"
+  },
+  {
+    "keyword": "FLUX使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/flux/",
+    "note": "官方地址 https://blackforestlabs.ai"
+  },
+  {
+    "keyword": "Gamma使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/gamma/",
+    "note": "官方地址 https://gamma.app"
+  },
+  {
+    "keyword": "Gemini使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/gemini/",
+    "note": "官方地址 https://gemini.google.com"
+  },
+  {
+    "keyword": "GitHub Copilot使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/github-copilot/",
+    "note": "官方地址 https://github.com/features/copilot"
+  },
+  {
+    "keyword": "Grok使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/grok/",
+    "note": "官方地址 https://grok.com"
+  },
+  {
+    "keyword": "Julius AI使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/julius-ai/",
+    "note": "官方地址 https://julius.ai"
+  },
+  {
+    "keyword": "Khanmigo使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/khanmigo/",
+    "note": "官方地址 https://www.khanmigo.ai"
+  },
+  {
+    "keyword": "Kimi使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/kimi/",
+    "note": "官方地址 https://kimi.moonshot.cn"
+  },
+  {
+    "keyword": "Kling AI使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/kling-ai/",
+    "note": "官方地址 https://klingai.com"
+  },
+  {
+    "keyword": "Make使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/make/",
+    "note": "官方地址 https://www.make.com"
+  },
+  {
+    "keyword": "Meshy AI使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/meshy-ai/",
+    "note": "官方地址 https://www.meshy.ai"
+  },
+  {
+    "keyword": "Midjourney使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/midjourney/",
+    "note": "官方地址 https://www.midjourney.com"
+  },
+  {
+    "keyword": "n8n使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/n8n/",
+    "note": "官方地址 https://n8n.io"
+  },
+  {
+    "keyword": "NotebookLM使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/notebooklm/",
+    "note": "官方地址 https://notebooklm.google.com"
+  },
+  {
+    "keyword": "Notion AI使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/notion-ai/",
+    "note": "官方地址 https://www.notion.so/product/ai"
+  },
+  {
+    "keyword": "OpenAI Codex使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/openai-codex/",
+    "note": "官方地址 https://openai.com/codex/"
+  },
+  {
+    "keyword": "Perplexity使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/perplexity/",
+    "note": "官方地址 https://www.perplexity.ai"
+  },
+  {
+    "keyword": "Poe使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/poe/",
+    "note": "官方地址 https://poe.com"
+  },
+  {
+    "keyword": "通义千问使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/qwen/",
+    "note": "官方地址 https://tongyi.aliyun.com"
+  },
+  {
+    "keyword": "Replit使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/replit/",
+    "note": "官方地址 https://replit.com"
+  },
+  {
+    "keyword": "Runway使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/runway/",
+    "note": "官方地址 https://runwayml.com"
+  },
+  {
+    "keyword": "Sora使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/sora/",
+    "note": "官方地址 https://sora.com"
+  },
+  {
+    "keyword": "Spline AI使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/spline-ai/",
+    "note": "官方地址 https://spline.design"
+  },
+  {
+    "keyword": "Stable Diffusion使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/stable-diffusion/",
+    "note": "官方地址 https://stability.ai"
+  },
+  {
+    "keyword": "Suno使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/suno/",
+    "note": "官方地址 https://suno.com"
+  },
+  {
+    "keyword": "Udio使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/udio/",
+    "note": "官方地址 https://www.udio.com"
+  },
+  {
+    "keyword": "Veo使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/veo/",
+    "note": "官方地址 https://deepmind.google/technologies/veo/"
+  },
+  {
+    "keyword": "Windsurf使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/windsurf/",
+    "note": "官方地址 https://codeium.com/windsurf"
+  },
+  {
+    "keyword": "腾讯元宝使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/yuanbao/",
+    "note": "官方地址 https://yuanbao.tencent.com"
+  },
+  {
+    "keyword": "Zapier使用教程",
+    "intent": "教程操作 / 工具选型",
+    "stage": "使用与评估阶段",
+    "targetUrl": "/ai-tools/zapier/",
+    "note": "官方地址 https://zapier.com"
+  },
+  {
+    "keyword": "Bitwarden 密码管理器使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/bitwarden/",
+    "note": "官方渠道 https://bitwarden.com/"
+  },
+  {
+    "keyword": "Clash Meta for Android (CMFA)使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/clash-meta-for-android/",
+    "note": "官方渠道 https://github.com/MetaCubeX/ClashMetaForAndroid"
+  },
+  {
+    "keyword": "Clash Verge Rev使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/clash-verge-rev/",
+    "note": "官方渠道 https://github.com/clash-verge-rev/clash-verge-rev"
+  },
+  {
+    "keyword": "Docker Desktop使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/docker-desktop/",
+    "note": "官方渠道 https://www.docker.com/products/docker-desktop/"
+  },
+  {
+    "keyword": "Git 版本控制工具使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/git-cli/",
+    "note": "官方渠道 https://git-scm.com/"
+  },
+  {
+    "keyword": "Hiddify使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/hiddify-app/",
+    "note": "官方渠道 https://github.com/hiddify/hiddify-app"
+  },
+  {
+    "keyword": "Homebrew 包管理器使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/homebrew/",
+    "note": "官方渠道 https://brew.sh/"
+  },
+  {
+    "keyword": "LocalSend 局域网文件互传使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/local-send/",
+    "note": "官方渠道 https://localsend.org/"
+  },
+  {
+    "keyword": "Obsidian使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/obsidian/",
+    "note": "官方渠道 https://obsidian.md/"
+  },
+  {
+    "keyword": "Raycast使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/raycast/",
+    "note": "官方渠道 https://www.raycast.com/"
+  },
+  {
+    "keyword": "Shadowrocket (小火箭)使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/shadowrocket/",
+    "note": "官方渠道 https://apps.apple.com/app/shadowrocket/id932747118"
+  },
+  {
+    "keyword": "Sing-box 官方客户端 (SFI/SFM/SFA)使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/sing-box-official/",
+    "note": "官方渠道 https://sing-box.sagernet.org/"
+  },
+  {
+    "keyword": "Stash使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/stash-ios-macos/",
+    "note": "官方渠道 https://stash.ws/"
+  },
+  {
+    "keyword": "Tailscale使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/tailscale/",
+    "note": "官方渠道 https://tailscale.com/"
+  },
+  {
+    "keyword": "Termius使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/termius/",
+    "note": "官方渠道 https://termius.com/"
+  },
+  {
+    "keyword": "v2rayNG使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/v2rayng/",
+    "note": "官方渠道 https://github.com/2dust/v2rayNG"
+  },
+  {
+    "keyword": "Visual Studio Code (VS Code)使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/vscode/",
+    "note": "官方渠道 https://code.visualstudio.com/"
+  },
+  {
+    "keyword": "Winget (Windows 包管理器)使用教程",
+    "intent": "安装配置 / 故障排查",
+    "stage": "实操阶段",
+    "targetUrl": "/software/tutorials/winget/",
+    "note": "官方渠道 https://learn.microsoft.com/zh-cn/windows/package-manager/winget/"
+  },
+  {
+    "keyword": "AI编程",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/ai-coding-assistants-comparison/",
+    "note": "归属专题 Q18,Q13,Q14"
+  },
+  {
+    "keyword": "AI教程",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/ai-network-environment-and-ip-hygiene/",
+    "note": "归属专题 Q19,Q18,Q11"
+  },
+  {
+    "keyword": "AI工具大全",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/ai-tools-landscape-2026/",
+    "note": "归属专题 Q18,Q19"
+  },
+  {
+    "keyword": "机场推荐",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/airport-selection-framework-2026/",
+    "note": "归属专题 Q1,Q5"
+  },
+  {
+    "keyword": "Android",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/android-battery-whitelist-keepalive/",
+    "note": "归属专题 Q17,Q12"
+  },
+  {
+    "keyword": "Android",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/android-clash-meta-v2rayng-guide/",
+    "note": "归属专题 Q17,Q11"
+  },
+  {
+    "keyword": "新手指引",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/beginner-airport-purchase-checklist/",
+    "note": "归属专题 Q5,Q1"
+  },
+  {
+    "keyword": "便宜机场",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/budget-airports-8-to-15-yuan-guide/",
+    "note": "归属专题 Q1,Q4,Q6"
+  },
+  {
+    "keyword": "Clash",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/clash-mihomo-quickstart-guide/",
+    "note": "归属专题 Q11,Q13,Q14"
+  },
+  {
+    "keyword": "Clash",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/clash-rule-providers-and-dns/",
+    "note": "归属专题 Q11,Q20"
+  },
+  {
+    "keyword": "Clash排错",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/clash-troubleshooting-common-errors/",
+    "note": "归属专题 Q11,Q13"
+  },
+  {
+    "keyword": "DNS",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/dns-encryption-doh-dot-guide/",
+    "note": "归属专题 Q20,Q8,Q11"
+  },
+  {
+    "keyword": "晚高峰",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/evening-peak-stability-and-bgp-entry/",
+    "note": "归属专题 Q10,Q7,Q9"
+  },
+  {
+    "keyword": "机场测评",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/how-to-read-airport-reviews/",
+    "note": "归属专题 Q3,Q5,Q2"
+  },
+  {
+    "keyword": "IEPL",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/iepl-inner-network-routing-guide/",
+    "note": "归属专题 Q7,Q9,Q10"
+  },
+  {
+    "keyword": "IEPL",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/iepl-vs-iplc-technical-deep-dive/",
+    "note": "归属专题 Q7,Q10"
+  },
+  {
+    "keyword": "iOS",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/ios-clients-shadowrocket-singbox-guide/",
+    "note": "归属专题 Q16,Q12"
+  },
+  {
+    "keyword": "iOS",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/ios-on-demand-and-battery-tips/",
+    "note": "归属专题 Q16,Q11"
+  },
+  {
+    "keyword": "Linux",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/linux-network-diagnostics-mtr-curl/",
+    "note": "归属专题 Q15,Q9,Q20"
+  },
+  {
+    "keyword": "Linux",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/linux-systemd-singbox-deployment/",
+    "note": "归属专题 Q15,Q12"
+  },
+  {
+    "keyword": "NotebookLM",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/local-knowledge-base-notebooklm-rag/",
+    "note": "归属专题 Q19,Q18"
+  },
+  {
+    "keyword": "macOS",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/macos-homebrew-and-network-clients/",
+    "note": "归属专题 Q14,Q11"
+  },
+  {
+    "keyword": "macOS",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/macos-productivity-and-privacy-settings/",
+    "note": "归属专题 Q14,Q20"
+  },
+  {
+    "keyword": "价格对比",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/price-tiers-8-to-30-comparison/",
+    "note": "归属专题 Q6,Q4,Q2"
+  },
+  {
+    "keyword": "Prompt",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/prompt-engineering-practical-patterns/",
+    "note": "归属专题 Q19,Q18"
+  },
+  {
+    "keyword": "机场排行榜",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/ranking-methodology-explained/",
+    "note": "归属专题 Q2,Q1,Q3"
+  },
+  {
+    "keyword": "Sing-box",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/sing-box-architecture-and-config/",
+    "note": "归属专题 Q12,Q8"
+  },
+  {
+    "keyword": "Sing-box",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/sing-box-clients-cross-platform/",
+    "note": "归属专题 Q12,Q16,Q17"
+  },
+  {
+    "keyword": "Sing-box",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/sing-box-rule-set-and-dns-routing/",
+    "note": "归属专题 Q12,Q15"
+  },
+  {
+    "keyword": "月付",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/single-month-vs-annual-plan/",
+    "note": "归属专题 Q5,Q6,Q4"
+  },
+  {
+    "keyword": "BBR",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/tcp-bbr-and-throughput-optimization/",
+    "note": "归属专题 Q20,Q9"
+  },
+  {
+    "keyword": "网络延迟",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/understanding-latency-ping-and-jitter/",
+    "note": "归属专题 Q9,Q10"
+  },
+  {
+    "keyword": "VLESS",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/vless-protocol-and-reality-overview/",
+    "note": "归属专题 Q8,Q20"
+  },
+  {
+    "keyword": "VLESS",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/vless-vs-trojan-vs-hysteria2/",
+    "note": "归属专题 Q8,Q9"
+  },
+  {
+    "keyword": "Windows",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/windows-essential-productivity-tools/",
+    "note": "归属专题 Q13,Q20"
+  },
+  {
+    "keyword": "Windows",
+    "intent": "信息检索 / 知识科普",
+    "stage": "认知与决策阶段",
+    "targetUrl": "/articles/windows-terminal-proxy-and-git-setup/",
+    "note": "归属专题 Q13,Q11"
+  }
+]

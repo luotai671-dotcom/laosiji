@@ -1,0 +1,62 @@
+---
+import PortalLayout from '../layouts/PortalLayout.astro';
+import { SITE_CONFIG } from '../lib/site';
+
+const schemaJson = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: '评测标准与固定排名规则',
+    url: `${SITE_CONFIG.domain}/methodology/`,
+    description: '老司机笔记关于23家机场固定排名规则、AI工具评测维度与全平台软件教程编写标准的公开说明。',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.domain}/` },
+      { '@type': 'ListItem', position: 2, name: '评测标准', item: `${SITE_CONFIG.domain}/methodology/` },
+    ],
+  },
+];
+---
+
+<PortalLayout
+  title="评测标准与排名规则"
+  description="老司机笔记公开说明23家机场固定排名规则、待实测标注规范、AI工具核查维度与全平台软件教程边界标准。"
+  canonicalPath="/methodology/"
+  schemaJson={schemaJson}
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <h1 class="text-2xl font-extrabold mb-2">老司机笔记评测标准与排名规则</h1>
+    <p class="text-sm text-slate-200 leading-relaxed">
+      公开透明的评估框架是技术内容长期可信的基础。本页说明本站三大核心内容板块的建档与核验规范。
+    </p>
+  </section>
+
+  <article class="portal-card p-6 article-prose max-w-none">
+    <h2>一、23家机场固定排名规则</h2>
+    <p>
+      为杜绝“按刷新随机跳转”或“按更新日期刷榜”，本站将 23 家机场排序永久固化于 <code>src/data/ranking-order.json</code>：
+    </p>
+    <ul>
+      <li><strong>第 1 名</strong>：闪电鼠（主推品牌）</li>
+      <li><strong>第 2 名</strong>：大佬云（榜眼推荐）</li>
+      <li><strong>第 3 至第 6 名</strong>：环球梯、榴莲云、云界线、神行加速（初始化随机排序并永久锁定）</li>
+      <li><strong>第 7 名</strong>：极连云（固定坐标）</li>
+      <li><strong>第 8 至第 23 名</strong>：其余 16 家服务商首次随机排序并永久锁定</li>
+    </ul>
+
+    <h2>二、信息真实性与“待实测”标注规范</h2>
+    <p>
+      所有机场档案仅采信已核对的起步价格、线路标注、协议支持与优惠码信息；对于未进行三网多时段连续采样的延迟、带宽、丢包率与流媒体解锁表现，一律标为“待实测”或“待核实”，绝不编造虚假跑分图。
+    </p>
+
+    <h2>三、AI 工具与全平台软件教程规范</h2>
+    <ul>
+      <li><strong>AI 工具教程</strong>：必须核实官方域名、开发商与支持平台，包含 19 项完整使用步骤与故障排查；动态价格以官网实时定价页为准。</li>
+      <li><strong>全平台软件教程</strong>：严格区分 Windows、macOS、Linux、iOS、Android 与 iPadOS 的官方支持边界，明确指出不支持的平台，绝不虚构跨平台安装包。</li>
+    </ul>
+    <p>最后核实时间：<code>2026-12-12</code></p>
+  </article>
+</PortalLayout>

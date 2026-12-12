@@ -1,0 +1,56 @@
+---
+import PortalLayout from '../../layouts/PortalLayout.astro';
+import { getRankedServices } from '../../lib/services';
+
+const rankedServices = getRankedServices();
+---
+
+<PortalLayout
+  title="23家机场独立测评库"
+  description="老司机笔记23家机场品牌独立深度测评索引，每家均包含独立URL、价格与线路资料分析及待实测核查清单。"
+  canonicalPath="/reviews/"
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <h1 class="text-2xl font-extrabold mb-2">23家机场独立测评库</h1>
+    <p class="text-sm text-slate-200 leading-relaxed">
+      每家机场均建立独立测评档案（每篇正文不少于 2000 中文字符），严格体现各品牌价格、线路、协议与优惠码差异，未核实测速项均明确标注为“待实测”。
+    </p>
+  </section>
+
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    {rankedServices.map((svc) => (
+      <article class="portal-card p-5 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded bg-brand-primary text-white text-xs font-mono font-bold">#{svc.rank}</span>
+              <h2 class="text-base font-bold text-ink-primary">
+                <a href={svc.reviewUrl} class="hover:text-brand-primary">{svc.name}深度测评档案</a>
+              </h2>
+            </div>
+            <span class="text-xs font-semibold text-brand-accent">{svc.startingPrice}</span>
+          </div>
+          <div class="flex flex-wrap gap-2 text-[11px] mb-3">
+            <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-secondary">线路：{svc.lineType}</span>
+            <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-secondary">协议：{svc.protocol}</span>
+            <span class="px-2 py-0.5 rounded bg-amber-50 text-amber-900 border border-amber-200">优惠码：{svc.displayCoupon}</span>
+          </div>
+          <p class="text-xs text-ink-secondary leading-relaxed mb-4">{svc.summary}</p>
+        </div>
+        <div class="flex items-center gap-2 pt-3 border-t border-line">
+          <a href={svc.reviewUrl} class="flex-1 text-center py-2 rounded border border-brand-primary text-brand-primary hover:bg-brand-primary hover:text-white text-xs font-semibold transition-colors">
+            阅读完整测评
+          </a>
+          <a
+            href={svc.affiliateUrl}
+            target="_blank"
+            rel="nofollow sponsored noopener"
+            class="flex-1 text-center py-2 rounded btn-primary text-xs font-semibold"
+          >
+            官网直达 ↗
+          </a>
+        </div>
+      </article>
+    ))}
+  </section>
+</PortalLayout>

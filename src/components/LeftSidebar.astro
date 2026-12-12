@@ -1,0 +1,169 @@
+---
+import { getCollection } from 'astro:content';
+import qSeries from '../data/q-series.json';
+import { HOT_KEYWORDS } from '../lib/site';
+
+const allArticles = await getCollection('articles');
+const allReviews = await getCollection('reviews');
+
+const categoryCounts = new Map<string, number>();
+for (const article of allArticles) {
+  categoryCounts.set(article.data.category, (categoryCounts.get(article.data.category) ?? 0) + 1);
+}
+categoryCounts.set('机场测评', allReviews.length);
+
+const airportTopics = qSeries.filter((q) => ['Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6'].includes(q.id));
+const networkTopics = qSeries.filter((q) => ['Q7', 'Q8', 'Q9', 'Q10', 'Q20'].includes(q.id));
+const aiTopics = qSeries.filter((q) => ['Q18', 'Q19'].includes(q.id));
+const softwareTopics = qSeries.filter((q) => ['Q11', 'Q12', 'Q13', 'Q14', 'Q15', 'Q16', 'Q17'].includes(q.id));
+
+const coreCategories = [
+  { name: '机场测评', href: '/reviews/', count: categoryCounts.get('机场测评') ?? 23 },
+  { name: '机场专题', href: '/categories/机场专题/', count: categoryCounts.get('机场专题') ?? 0 },
+  { name: '网络技术', href: '/categories/网络技术/', count: categoryCounts.get('网络技术') ?? 0 },
+  { name: 'AI工具', href: '/categories/AI工具/', count: categoryCounts.get('AI工具') ?? 0 },
+  { name: '软件教程', href: '/categories/软件教程/', count: categoryCounts.get('软件教程') ?? 0 },
+];
+---
+
+<aside aria-label="左侧导航栏" class="space-y-4">
+  <!-- 热门关键词 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-3 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-brand-accent inline-block"></span>
+      热门关键词
+    </h2>
+    <div class="flex flex-wrap gap-1.5">
+      {HOT_KEYWORDS.map((kw) => (
+        <a
+          href={kw.href}
+          class="px-2.5 py-1 rounded-md text-xs bg-surface-muted text-ink-secondary hover:bg-brand-primary hover:text-white transition-colors border border-line"
+        >
+          {kw.label}
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- 核心栏目 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-3 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-brand-primary inline-block"></span>
+      核心栏目
+    </h2>
+    <ul class="space-y-1.5">
+      {coreCategories.map((cat) => (
+        <li>
+          <a
+            href={cat.href}
+            class="flex items-center justify-between px-2.5 py-2 rounded-md text-xs font-medium text-ink-secondary hover:bg-surface-muted hover:text-brand-primary transition-colors"
+          >
+            <span>{cat.name}</span>
+            <span class="px-2 py-0.5 rounded-full bg-surface-muted text-ink-muted text-[11px] font-mono">
+              {cat.count}
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 机场专题 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-3 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-brand-secondary inline-block"></span>
+      机场专题 (Q1-Q6)
+    </h2>
+    <ul class="space-y-1">
+      {airportTopics.map((topic) => (
+        <li>
+          <a
+            href={`/topics/${topic.slug}/`}
+            class="block px-2 py-1.5 rounded text-xs text-ink-secondary hover:bg-surface-muted hover:text-brand-primary transition-colors"
+          >
+            {topic.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 网络技术导航 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-3 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-brand-primary inline-block"></span>
+      网络技术导航
+    </h2>
+    <ul class="space-y-1">
+      {networkTopics.map((topic) => (
+        <li>
+          <a
+            href={`/topics/${topic.slug}/`}
+            class="block px-2 py-1.5 rounded text-xs text-ink-secondary hover:bg-surface-muted hover:text-brand-primary transition-colors"
+          >
+            {topic.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- AI工具导航 -->
+  <section class="portal-card p-4">
+    <div class="flex items-center justify-between mb-3">
+      <h2 class="text-sm font-bold text-ink-primary flex items-center gap-2">
+        <span class="w-1.5 h-4 rounded-full bg-brand-secondary inline-block"></span>
+        AI工具导航
+      </h2>
+      <a href="/ai-tools/" class="text-[11px] text-brand-primary hover:underline">大全 →</a>
+    </div>
+    <ul class="space-y-1">
+      <li>
+        <a href="/ai-tools/" class="block px-2 py-1.5 rounded text-xs font-semibold text-brand-primary hover:bg-surface-muted transition-colors">
+          AI 工具中心（40+ 款独立教程）
+        </a>
+      </li>
+      {aiTopics.map((topic) => (
+        <li>
+          <a
+            href={`/topics/${topic.slug}/`}
+            class="block px-2 py-1.5 rounded text-xs text-ink-secondary hover:bg-surface-muted hover:text-brand-primary transition-colors"
+          >
+            {topic.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 软件教程导航 -->
+  <section class="portal-card p-4">
+    <div class="flex items-center justify-between mb-3">
+      <h2 class="text-sm font-bold text-ink-primary flex items-center gap-2">
+        <span class="w-1.5 h-4 rounded-full bg-brand-accent inline-block"></span>
+        软件教程导航
+      </h2>
+      <a href="/software/" class="text-[11px] text-brand-primary hover:underline">全平台 →</a>
+    </div>
+    <div class="grid grid-cols-3 gap-1 mb-2">
+      <a href="/software/windows/" class="text-center py-1 rounded bg-surface-muted text-[11px] text-ink-secondary hover:bg-brand-primary hover:text-white">Windows</a>
+      <a href="/software/macos/" class="text-center py-1 rounded bg-surface-muted text-[11px] text-ink-secondary hover:bg-brand-primary hover:text-white">macOS</a>
+      <a href="/software/linux/" class="text-center py-1 rounded bg-surface-muted text-[11px] text-ink-secondary hover:bg-brand-primary hover:text-white">Linux</a>
+      <a href="/software/ios/" class="text-center py-1 rounded bg-surface-muted text-[11px] text-ink-secondary hover:bg-brand-primary hover:text-white">iOS</a>
+      <a href="/software/android/" class="text-center py-1 rounded bg-surface-muted text-[11px] text-ink-secondary hover:bg-brand-primary hover:text-white">Android</a>
+      <a href="/software/ipados/" class="text-center py-1 rounded bg-surface-muted text-[11px] text-ink-secondary hover:bg-brand-primary hover:text-white">iPadOS</a>
+    </div>
+    <ul class="space-y-1">
+      {softwareTopics.map((topic) => (
+        <li>
+          <a
+            href={`/topics/${topic.slug}/`}
+            class="block px-2 py-1.5 rounded text-xs text-ink-secondary hover:bg-surface-muted hover:text-brand-primary transition-colors"
+          >
+            {topic.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</aside>

@@ -1,0 +1,61 @@
+---
+import PortalLayout from '../layouts/PortalLayout.astro';
+import { SITE_CONFIG } from '../lib/site';
+
+const schemaJson = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: '关于老司机笔记',
+    url: `${SITE_CONFIG.domain}/about/`,
+    description: SITE_CONFIG.description,
+    mainEntity: {
+      '@type': 'Organization',
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.domain,
+      description: SITE_CONFIG.description,
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.domain}/` },
+      { '@type': 'ListItem', position: 2, name: '关于本站', item: `${SITE_CONFIG.domain}/about/` },
+    ],
+  },
+];
+---
+
+<PortalLayout
+  title="关于本站 · 老司机笔记"
+  description="了解老司机笔记（laosijibj.click）的品牌定位、栏目架构、编辑规范与商业推广透明度声明。"
+  canonicalPath="/about/"
+  schemaJson={schemaJson}
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <h1 class="text-2xl font-extrabold mb-2">关于老司机笔记（laosijibj.click）</h1>
+    <p class="text-sm text-slate-200 leading-relaxed">
+      老司机笔记是一个专注于互联网实用知识、23家机场推荐与独立测评、IEPL/IPLC 与 VLESS 网络技术科普、AI 工具应用及全平台软件教程的原创综合知识门户。
+    </p>
+  </section>
+
+  <article class="portal-card p-6 article-prose max-w-none">
+    <h2>品牌实体与网站定位</h2>
+    <ul>
+      <li><strong>品牌名称</strong>：{SITE_CONFIG.name}</li>
+      <li><strong>正式域名</strong>：<code>{SITE_CONFIG.domain}</code></li>
+      <li><strong>编辑主体</strong>：{SITE_CONFIG.author}</li>
+      <li><strong>核心栏目</strong>：23家机场固定排行榜、23家独立测评库、Q1-Q20专题矩阵、AI工具大全（/ai-tools/）、全平台软件教程（Windows / macOS / Linux / iOS / Android / iPadOS）及网络技术知识库。</li>
+    </ul>
+
+    <h2>内容编辑与事实核查原则</h2>
+    <p>
+      本站坚持“不编造、不抄袭、可追溯”的内容原则。针对任何第三方网络服务或软件工具，严格区分“服务商初始公开资料”与“尚未完成独立实测的指标”；凡缺少真实环境采集数据的测速、稳定性或动态价格项，均明确标注为“待实测”、“待核实”或“以官网实时页面为准”。
+    </p>
+
+    <h2>商业推广声明</h2>
+    <p>{SITE_CONFIG.affiliateDisclosure}</p>
+    <p>最后核实时间：<code>2026-12-12</code></p>
+  </article>
+</PortalLayout>

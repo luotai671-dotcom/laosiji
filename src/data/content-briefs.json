@@ -1,0 +1,4696 @@
+[
+  {
+    "url": "/reviews/shandianshu/",
+    "collection": "23家机场测评",
+    "title": "闪电鼠深度测评档案：8元/月起步 · IEPL+内网专线与VLESS协议解析",
+    "coreKeyword": "闪电鼠测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "闪电鼠怎么样",
+      "闪电鼠8元/月"
+    ],
+    "tertiaryKeywords": [
+      "闪电鼠优惠码sd88",
+      "闪电鼠IEPL+内网专线靠谱吗"
+    ],
+    "searchIntent": "核实闪电鼠的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比8元/月价位段且关注IEPL+内网专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估闪电鼠（榜单第1名）的已知参数与待核实风险",
+    "outline": [
+      "闪电鼠基本建档与第1名榜单来源",
+      "8元/月起步价的周期预算拆解",
+      "IEPL+内网专线链路特征与VLESS协议适配",
+      "闪电鼠注册路径与sd88核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "闪电鼠",
+      "8元/月",
+      "IEPL+内网专线",
+      "VLESS",
+      "sd88",
+      "https://chenpin.shandianshuaff.com/#/?code=m28TvPVX"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以8元/月月付试错为例，演示通过m28TvPVX邀请入口注册并核查面板配额的流程",
+    "conclusion": "闪电鼠适合关注8元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/dalaoyun/",
+    "collection": "23家机场测评",
+    "title": "大佬云深度测评档案：8元/月起步 · IEPL与VLESS协议解析",
+    "coreKeyword": "大佬云测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "大佬云怎么样",
+      "大佬云8元/月"
+    ],
+    "tertiaryKeywords": [
+      "大佬云优惠码dly88",
+      "大佬云IEPL靠谱吗"
+    ],
+    "searchIntent": "核实大佬云的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比8元/月价位段且关注IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估大佬云（榜单第2名）的已知参数与待核实风险",
+    "outline": [
+      "大佬云基本建档与第2名榜单来源",
+      "8元/月起步价的周期预算拆解",
+      "IEPL链路特征与VLESS协议适配",
+      "大佬云注册路径与dly88核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "大佬云",
+      "8元/月",
+      "IEPL",
+      "VLESS",
+      "dly88",
+      "https://chenpin01.dalaoyunaff.com/#/?code=GQ6CL6Km"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以8元/月月付试错为例，演示通过GQ6CL6Km邀请入口注册并核查面板配额的流程",
+    "conclusion": "大佬云适合关注8元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/liulianyun/",
+    "collection": "23家机场测评",
+    "title": "榴莲云深度测评档案：8元/月起步 · IEPL与VLESS协议解析",
+    "coreKeyword": "榴莲云测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "榴莲云怎么样",
+      "榴莲云8元/月"
+    ],
+    "tertiaryKeywords": [
+      "榴莲云优惠码ll88",
+      "榴莲云IEPL靠谱吗"
+    ],
+    "searchIntent": "核实榴莲云的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比8元/月价位段且关注IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估榴莲云（榜单第4名）的已知参数与待核实风险",
+    "outline": [
+      "榴莲云基本建档与第4名榜单来源",
+      "8元/月起步价的周期预算拆解",
+      "IEPL链路特征与VLESS协议适配",
+      "榴莲云注册路径与ll88核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "榴莲云",
+      "8元/月",
+      "IEPL",
+      "VLESS",
+      "ll88",
+      "https://chenpingan.liulianyunaff.com/#/?code=7pdjs9zt"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以8元/月月付试错为例，演示通过7pdjs9zt邀请入口注册并核查面板配额的流程",
+    "conclusion": "榴莲云适合关注8元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/shenxing/",
+    "collection": "23家机场测评",
+    "title": "神行加速深度测评档案：15元/月起步 · IEPL与VLESS协议解析",
+    "coreKeyword": "神行加速测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "神行加速怎么样",
+      "神行加速15元/月"
+    ],
+    "tertiaryKeywords": [
+      "神行加速优惠码sx0077",
+      "神行加速IEPL靠谱吗"
+    ],
+    "searchIntent": "核实神行加速的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比15元/月价位段且关注IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估神行加速（榜单第6名）的已知参数与待核实风险",
+    "outline": [
+      "神行加速基本建档与第6名榜单来源",
+      "15元/月起步价的周期预算拆解",
+      "IEPL链路特征与VLESS协议适配",
+      "神行加速注册路径与sx0077核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "神行加速",
+      "15元/月",
+      "IEPL",
+      "VLESS",
+      "sx0077",
+      "https://chenpingan01.shenxingaff.com/#/?code=RZ48f9wP"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以15元/月月付试错为例，演示通过RZ48f9wP邀请入口注册并核查面板配额的流程",
+    "conclusion": "神行加速适合关注15元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/yunjiexian/",
+    "collection": "23家机场测评",
+    "title": "云界线深度测评档案：15元/月起步 · IEPL与VLESS协议解析",
+    "coreKeyword": "云界线测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "云界线怎么样",
+      "云界线15元/月"
+    ],
+    "tertiaryKeywords": [
+      "云界线优惠码yjx888",
+      "云界线IEPL靠谱吗"
+    ],
+    "searchIntent": "核实云界线的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比15元/月价位段且关注IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估云界线（榜单第5名）的已知参数与待核实风险",
+    "outline": [
+      "云界线基本建档与第5名榜单来源",
+      "15元/月起步价的周期预算拆解",
+      "IEPL链路特征与VLESS协议适配",
+      "云界线注册路径与yjx888核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "云界线",
+      "15元/月",
+      "IEPL",
+      "VLESS",
+      "yjx888",
+      "https://chenpinga.yunjiexianaff.com/#/?code=rTCMGvQT"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以15元/月月付试错为例，演示通过rTCMGvQT邀请入口注册并核查面板配额的流程",
+    "conclusion": "云界线适合关注15元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/huanqiuti/",
+    "collection": "23家机场测评",
+    "title": "环球梯深度测评档案：8元/月起步 · 内网专线+IEPL与VLESS协议解析",
+    "coreKeyword": "环球梯测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "环球梯怎么样",
+      "环球梯8元/月"
+    ],
+    "tertiaryKeywords": [
+      "环球梯优惠码hq66",
+      "环球梯内网专线+IEPL靠谱吗"
+    ],
+    "searchIntent": "核实环球梯的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比8元/月价位段且关注内网专线+IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估环球梯（榜单第3名）的已知参数与待核实风险",
+    "outline": [
+      "环球梯基本建档与第3名榜单来源",
+      "8元/月起步价的周期预算拆解",
+      "内网专线+IEPL链路特征与VLESS协议适配",
+      "环球梯注册路径与hq66核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "环球梯",
+      "8元/月",
+      "内网专线+IEPL",
+      "VLESS",
+      "hq66",
+      "https://chenpingan01.huanqiutiaff.com/#/?code=FGCcYdFo"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以8元/月月付试错为例，演示通过FGCcYdFo邀请入口注册并核查面板配额的流程",
+    "conclusion": "环球梯适合关注8元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/jilianyun/",
+    "collection": "23家机场测评",
+    "title": "极连云深度测评档案：18元/月起步 · IEPL与VLESS协议解析",
+    "coreKeyword": "极连云测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "极连云怎么样",
+      "极连云18元/月"
+    ],
+    "tertiaryKeywords": [
+      "极连云优惠码jly888",
+      "极连云IEPL靠谱吗"
+    ],
+    "searchIntent": "核实极连云的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比18元/月价位段且关注IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估极连云（榜单第7名）的已知参数与待核实风险",
+    "outline": [
+      "极连云基本建档与第7名榜单来源",
+      "18元/月起步价的周期预算拆解",
+      "IEPL链路特征与VLESS协议适配",
+      "极连云注册路径与jly888核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "极连云",
+      "18元/月",
+      "IEPL",
+      "VLESS",
+      "jly888",
+      "https://haozevpn.jlyvipaff.com/#/?code=6h2TMD5b"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以18元/月月付试错为例，演示通过6h2TMD5b邀请入口注册并核查面板配额的流程",
+    "conclusion": "极连云适合关注18元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/guangsuyun/",
+    "collection": "23家机场测评",
+    "title": "光速云深度测评档案：15元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "光速云测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "光速云怎么样",
+      "光速云15元/月"
+    ],
+    "tertiaryKeywords": [
+      "光速云优惠码",
+      "光速云IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实光速云的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比15元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估光速云（榜单第13名）的已知参数与待核实风险",
+    "outline": [
+      "光速云基本建档与第13名榜单来源",
+      "15元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "光速云注册路径与暂无优惠码核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "光速云",
+      "15元/月",
+      "IPLC专线",
+      "VLESS",
+      "暂无优惠码",
+      "https://hu8jnfv.gsyvipaff.com/#/?code=vELLETdq"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以15元/月月付试错为例，演示通过vELLETdq邀请入口注册并核查面板配额的流程",
+    "conclusion": "光速云适合关注15元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/guangnianti/",
+    "collection": "23家机场测评",
+    "title": "光年梯深度测评档案：10元/月起步 · IEPL与VLESS协议解析",
+    "coreKeyword": "光年梯测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "光年梯怎么样",
+      "光年梯10元/月"
+    ],
+    "tertiaryKeywords": [
+      "光年梯优惠码",
+      "光年梯IEPL靠谱吗"
+    ],
+    "searchIntent": "核实光年梯的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比10元/月价位段且关注IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估光年梯（榜单第9名）的已知参数与待核实风险",
+    "outline": [
+      "光年梯基本建档与第9名榜单来源",
+      "10元/月起步价的周期预算拆解",
+      "IEPL链路特征与VLESS协议适配",
+      "光年梯注册路径与暂无优惠码核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "光年梯",
+      "10元/月",
+      "IEPL",
+      "VLESS",
+      "暂无优惠码",
+      "https://gnt001.gntvipaff.cc/#/?code=rN3ybxa7"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以10元/月月付试错为例，演示通过rN3ybxa7邀请入口注册并核查面板配额的流程",
+    "conclusion": "光年梯适合关注10元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/yinxingren/",
+    "collection": "23家机场测评",
+    "title": "隐形人深度测评档案：24元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "隐形人测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "隐形人怎么样",
+      "隐形人24元/月"
+    ],
+    "tertiaryKeywords": [
+      "隐形人优惠码yxr888",
+      "隐形人IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实隐形人的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比24元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估隐形人（榜单第11名）的已知参数与待核实风险",
+    "outline": [
+      "隐形人基本建档与第11名榜单来源",
+      "24元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "隐形人注册路径与yxr888核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "隐形人",
+      "24元/月",
+      "IPLC专线",
+      "VLESS",
+      "yxr888",
+      "https://lw.invisibleaff.com/#/?code=8msgQBgl"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以24元/月月付试错为例，演示通过8msgQBgl邀请入口注册并核查面板配额的流程",
+    "conclusion": "隐形人适合关注24元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/feiv/",
+    "collection": "23家机场测评",
+    "title": "飞V深度测评档案：25元/月起步 · IEPL与VLESS协议解析",
+    "coreKeyword": "飞V测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "飞V怎么样",
+      "飞V25元/月"
+    ],
+    "tertiaryKeywords": [
+      "飞V优惠码fly1111",
+      "飞VIEPL靠谱吗"
+    ],
+    "searchIntent": "核实飞V的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比25元/月价位段且关注IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估飞V（榜单第14名）的已知参数与待核实风险",
+    "outline": [
+      "飞V基本建档与第14名榜单来源",
+      "25元/月起步价的周期预算拆解",
+      "IEPL链路特征与VLESS协议适配",
+      "飞V注册路径与fly1111核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "飞V",
+      "25元/月",
+      "IEPL",
+      "VLESS",
+      "fly1111",
+      "https://xz.flyvaff.com/#/?code=MfoDYZhb"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以25元/月月付试错为例，演示通过MfoDYZhb邀请入口注册并核查面板配额的流程",
+    "conclusion": "飞V适合关注25元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/ermaoyun/",
+    "collection": "23家机场测评",
+    "title": "二猫云深度测评档案：25元/月起步 · IEPL与VLESS协议解析",
+    "coreKeyword": "二猫云测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "二猫云怎么样",
+      "二猫云25元/月"
+    ],
+    "tertiaryKeywords": [
+      "二猫云优惠码",
+      "二猫云IEPL靠谱吗"
+    ],
+    "searchIntent": "核实二猫云的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比25元/月价位段且关注IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估二猫云（榜单第19名）的已知参数与待核实风险",
+    "outline": [
+      "二猫云基本建档与第19名榜单来源",
+      "25元/月起步价的周期预算拆解",
+      "IEPL链路特征与VLESS协议适配",
+      "二猫云注册路径与暂无优惠码核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "二猫云",
+      "25元/月",
+      "IEPL",
+      "VLESS",
+      "暂无优惠码",
+      "https://server.ermaotztz3.homes/#/?code=Vf45aB7S"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以25元/月月付试错为例，演示通过Vf45aB7S邀请入口注册并核查面板配额的流程",
+    "conclusion": "二猫云适合关注25元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/shanyue/",
+    "collection": "23家机场测评",
+    "title": "闪跃深度测评档案：24元/月起步 · IEPL与VLESS协议解析",
+    "coreKeyword": "闪跃测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "闪跃怎么样",
+      "闪跃24元/月"
+    ],
+    "tertiaryKeywords": [
+      "闪跃优惠码shanyue",
+      "闪跃IEPL靠谱吗"
+    ],
+    "searchIntent": "核实闪跃的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比24元/月价位段且关注IEPL线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估闪跃（榜单第17名）的已知参数与待核实风险",
+    "outline": [
+      "闪跃基本建档与第17名榜单来源",
+      "24元/月起步价的周期预算拆解",
+      "IEPL链路特征与VLESS协议适配",
+      "闪跃注册路径与shanyue核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "闪跃",
+      "24元/月",
+      "IEPL",
+      "VLESS",
+      "shanyue",
+      "https://koolykh88.flashleapaff.com/#/?code=vIqdvntr"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以24元/月月付试错为例，演示通过vIqdvntr邀请入口注册并核查面板配额的流程",
+    "conclusion": "闪跃适合关注24元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/lingdongyun/",
+    "collection": "23家机场测评",
+    "title": "灵动云深度测评档案：20元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "灵动云测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "灵动云怎么样",
+      "灵动云20元/月"
+    ],
+    "tertiaryKeywords": [
+      "灵动云优惠码ld888",
+      "灵动云IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实灵动云的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比20元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估灵动云（榜单第15名）的已知参数与待核实风险",
+    "outline": [
+      "灵动云基本建档与第15名榜单来源",
+      "20元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "灵动云注册路径与ld888核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "灵动云",
+      "20元/月",
+      "IPLC专线",
+      "VLESS",
+      "ld888",
+      "https://xv.lingdongaff.com/#/?code=o90hdEVFl"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以20元/月月付试错为例，演示通过o90hdEVFl邀请入口注册并核查面板配额的流程",
+    "conclusion": "灵动云适合关注20元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/tiziyun/",
+    "collection": "23家机场测评",
+    "title": "梯子云深度测评档案：25元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "梯子云测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "梯子云怎么样",
+      "梯子云25元/月"
+    ],
+    "tertiaryKeywords": [
+      "梯子云优惠码2hy85",
+      "梯子云IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实梯子云的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比25元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估梯子云（榜单第20名）的已知参数与待核实风险",
+    "outline": [
+      "梯子云基本建档与第20名榜单来源",
+      "25元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "梯子云注册路径与2hy85核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "梯子云",
+      "25元/月",
+      "IPLC专线",
+      "VLESS",
+      "2hy85",
+      "https://hz.ladderaff.com/#/?code=F0toRraB"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以25元/月月付试错为例，演示通过F0toRraB邀请入口注册并核查面板配额的流程",
+    "conclusion": "梯子云适合关注25元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/muguang/",
+    "collection": "23家机场测评",
+    "title": "暮光加速深度测评档案：20元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "暮光加速测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "暮光加速怎么样",
+      "暮光加速20元/月"
+    ],
+    "tertiaryKeywords": [
+      "暮光加速优惠码mm88",
+      "暮光加速IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实暮光加速的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比20元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估暮光加速（榜单第10名）的已知参数与待核实风险",
+    "outline": [
+      "暮光加速基本建档与第10名榜单来源",
+      "20元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "暮光加速注册路径与mm88核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "暮光加速",
+      "20元/月",
+      "IPLC专线",
+      "VLESS",
+      "mm88",
+      "https://njn.twilightaff.com/#/?code=AwUDlUfF"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以20元/月月付试错为例，演示通过AwUDlUfF邀请入口注册并核查面板配额的流程",
+    "conclusion": "暮光加速适合关注20元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/langwang/",
+    "collection": "23家机场测评",
+    "title": "浪网深度测评档案：30元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "浪网测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "浪网怎么样",
+      "浪网30元/月"
+    ],
+    "tertiaryKeywords": [
+      "浪网优惠码lw888",
+      "浪网IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实浪网的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比30元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估浪网（榜单第23名）的已知参数与待核实风险",
+    "outline": [
+      "浪网基本建档与第23名榜单来源",
+      "30元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "浪网注册路径与lw888核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "浪网",
+      "30元/月",
+      "IPLC专线",
+      "VLESS",
+      "lw888",
+      "https://sa.wavenetaff.com/#/?code=SYKgKyc7"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以30元/月月付试错为例，演示通过SYKgKyc7邀请入口注册并核查面板配额的流程",
+    "conclusion": "浪网适合关注30元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/bianyuanjiedian/",
+    "collection": "23家机场测评",
+    "title": "边缘节点深度测评档案：22元/月起步 · 未进一步核实与VLESS协议解析",
+    "coreKeyword": "边缘节点测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "边缘节点怎么样",
+      "边缘节点22元/月"
+    ],
+    "tertiaryKeywords": [
+      "边缘节点优惠码xk808",
+      "边缘节点未进一步核实靠谱吗"
+    ],
+    "searchIntent": "核实边缘节点的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比22元/月价位段且关注未进一步核实线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估边缘节点（榜单第22名）的已知参数与待核实风险",
+    "outline": [
+      "边缘节点基本建档与第22名榜单来源",
+      "22元/月起步价的周期预算拆解",
+      "未进一步核实链路特征与VLESS协议适配",
+      "边缘节点注册路径与xk808核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "边缘节点",
+      "22元/月",
+      "未进一步核实",
+      "VLESS",
+      "xk808",
+      "https://wep.edgenovaaff.com/#/?code=papME7sh"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以22元/月月付试错为例，演示通过papME7sh邀请入口注册并核查面板配额的流程",
+    "conclusion": "边缘节点适合关注22元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/sujie/",
+    "collection": "23家机场测评",
+    "title": "速界深度测评档案：15元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "速界测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "速界怎么样",
+      "速界15元/月"
+    ],
+    "tertiaryKeywords": [
+      "速界优惠码sujie80",
+      "速界IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实速界的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比15元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估速界（榜单第8名）的已知参数与待核实风险",
+    "outline": [
+      "速界基本建档与第8名榜单来源",
+      "15元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "速界注册路径与sujie80核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "速界",
+      "15元/月",
+      "IPLC专线",
+      "VLESS",
+      "sujie80",
+      "https://pygllc.speedworldaff.cc/#/?code=ll8LjYBJ"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以15元/月月付试错为例，演示通过ll8LjYBJ邀请入口注册并核查面板配额的流程",
+    "conclusion": "速界适合关注15元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/shunyun/",
+    "collection": "23家机场测评",
+    "title": "瞬云深度测评档案：20元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "瞬云测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "瞬云怎么样",
+      "瞬云20元/月"
+    ],
+    "tertiaryKeywords": [
+      "瞬云优惠码",
+      "瞬云IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实瞬云的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比20元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估瞬云（榜单第12名）的已知参数与待核实风险",
+    "outline": [
+      "瞬云基本建档与第12名榜单来源",
+      "20元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "瞬云注册路径与暂无优惠码核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "瞬云",
+      "20元/月",
+      "IPLC专线",
+      "VLESS",
+      "暂无优惠码",
+      "https://ddd.jichang.best/#/register?code=weN73kGq"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以20元/月月付试错为例，演示通过weN73kGq邀请入口注册并核查面板配额的流程",
+    "conclusion": "瞬云适合关注20元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/yuntu/",
+    "collection": "23家机场测评",
+    "title": "云图深度测评档案：20元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "云图测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "云图怎么样",
+      "云图20元/月"
+    ],
+    "tertiaryKeywords": [
+      "云图优惠码",
+      "云图IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实云图的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比20元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估云图（榜单第18名）的已知参数与待核实风险",
+    "outline": [
+      "云图基本建档与第18名榜单来源",
+      "20元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "云图注册路径与暂无优惠码核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "云图",
+      "20元/月",
+      "IPLC专线",
+      "VLESS",
+      "暂无优惠码",
+      "https://super.ytjcok.org/#/register?code=BKvuyYJI"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以20元/月月付试错为例，演示通过BKvuyYJI邀请入口注册并核查面板配额的流程",
+    "conclusion": "云图适合关注20元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/kunpeng/",
+    "collection": "23家机场测评",
+    "title": "鲲鹏加速深度测评档案：15元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "鲲鹏加速测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "鲲鹏加速怎么样",
+      "鲲鹏加速15元/月"
+    ],
+    "tertiaryKeywords": [
+      "鲲鹏加速优惠码",
+      "鲲鹏加速IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实鲲鹏加速的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比15元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估鲲鹏加速（榜单第16名）的已知参数与待核实风险",
+    "outline": [
+      "鲲鹏加速基本建档与第16名榜单来源",
+      "15元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "鲲鹏加速注册路径与暂无优惠码核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "鲲鹏加速",
+      "15元/月",
+      "IPLC专线",
+      "VLESS",
+      "暂无优惠码",
+      "https://kunpengjiasu.com/#/register?code=oBWoiCcv"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以15元/月月付试错为例，演示通过oBWoiCcv邀请入口注册并核查面板配额的流程",
+    "conclusion": "鲲鹏加速适合关注15元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/reviews/xingdaomeng/",
+    "collection": "23家机场测评",
+    "title": "星岛梦深度测评档案：20元/月起步 · IPLC专线与VLESS协议解析",
+    "coreKeyword": "星岛梦测评",
+    "primaryKeyword": "机场推荐",
+    "secondaryKeywords": [
+      "星岛梦怎么样",
+      "星岛梦20元/月"
+    ],
+    "tertiaryKeywords": [
+      "星岛梦优惠码",
+      "星岛梦IPLC专线靠谱吗"
+    ],
+    "searchIntent": "核实星岛梦的起步价格、线路架构、协议支持、优惠码及当前可验证事实边界",
+    "targetAudience": "正在对比20元/月价位段且关注IPLC专线线路的读者",
+    "problemToSolve": "在缺少第三方实测跑分的前提下，如何客观评估星岛梦（榜单第21名）的已知参数与待核实风险",
+    "outline": [
+      "星岛梦基本建档与第21名榜单来源",
+      "20元/月起步价的周期预算拆解",
+      "IPLC专线链路特征与VLESS协议适配",
+      "星岛梦注册路径与暂无优惠码核销实操",
+      "已知边界与待实测清单"
+    ],
+    "requiredFacts": [
+      "星岛梦",
+      "20元/月",
+      "IPLC专线",
+      "VLESS",
+      "暂无优惠码",
+      "https://rweqr.xdmttt4.click/#/?code=lSVhHFnY"
+    ],
+    "excludedTopics": [
+      "不展开讲解IEPL与IPLC的底层OSI理论",
+      "不提供Clash/Sing-box完整安装步骤"
+    ],
+    "sources": [
+      "老司机笔记初始建档数据库 services.json",
+      "固定排名配置 ranking-order.json"
+    ],
+    "caseStudy": "以20元/月月付试错为例，演示通过lSVhHFnY邀请入口注册并核查面板配额的流程",
+    "conclusion": "星岛梦适合关注20元/月档位的用户做单月验证，核心测速与稳定性指标待第二阶段实测。"
+  },
+  {
+    "url": "/ai-tools/adobe-firefly/",
+    "collection": "AI工具教程",
+    "title": "Adobe Firefly完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Adobe Firefly使用教程",
+    "primaryKeyword": "AI绘画与图像生成",
+    "secondaryKeywords": [
+      "Adobe Firefly使用教程",
+      "AI绘画与图像生成实操"
+    ],
+    "tertiaryKeywords": [
+      "Adobe Firefly使用教程步骤",
+      "Adobe Firefly使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Adobe Firefly完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Adobe Firefly使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Adobe Firefly完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Adobe Firefly使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Adobe Firefly完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Adobe Firefly使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Adobe Firefly使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Adobe Firefly使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/chatgpt/",
+    "collection": "AI工具教程",
+    "title": "ChatGPT完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "ChatGPT使用教程",
+    "primaryKeyword": "AI对话与智能助手",
+    "secondaryKeywords": [
+      "ChatGPT使用教程",
+      "AI对话与智能助手实操"
+    ],
+    "tertiaryKeywords": [
+      "ChatGPT使用教程步骤",
+      "ChatGPT使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「ChatGPT完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「ChatGPT使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「ChatGPT完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "ChatGPT使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "ChatGPT完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "ChatGPT使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕ChatGPT使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成ChatGPT使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/claude-code/",
+    "collection": "AI工具教程",
+    "title": "Claude Code完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Claude Code使用教程",
+    "primaryKeyword": "AI编程与开发",
+    "secondaryKeywords": [
+      "Claude Code使用教程",
+      "AI编程与开发实操"
+    ],
+    "tertiaryKeywords": [
+      "Claude Code使用教程步骤",
+      "Claude Code使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Claude Code完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Claude Code使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Claude Code完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Claude Code使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Claude Code完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Claude Code使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Claude Code使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Claude Code使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/claude/",
+    "collection": "AI工具教程",
+    "title": "Claude完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Claude使用教程",
+    "primaryKeyword": "AI对话与智能助手",
+    "secondaryKeywords": [
+      "Claude使用教程",
+      "AI对话与智能助手实操"
+    ],
+    "tertiaryKeywords": [
+      "Claude使用教程步骤",
+      "Claude使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Claude完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Claude使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Claude完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Claude使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Claude完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Claude使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Claude使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Claude使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/coze/",
+    "collection": "AI工具教程",
+    "title": "Coze完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Coze使用教程",
+    "primaryKeyword": "AI自动化与智能体",
+    "secondaryKeywords": [
+      "Coze使用教程",
+      "AI自动化与智能体实操"
+    ],
+    "tertiaryKeywords": [
+      "Coze使用教程步骤",
+      "Coze使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Coze完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Coze使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Coze完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Coze使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Coze完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Coze使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Coze使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Coze使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/cursor/",
+    "collection": "AI工具教程",
+    "title": "Cursor完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Cursor使用教程",
+    "primaryKeyword": "AI编程与开发",
+    "secondaryKeywords": [
+      "Cursor使用教程",
+      "AI编程与开发实操"
+    ],
+    "tertiaryKeywords": [
+      "Cursor使用教程步骤",
+      "Cursor使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Cursor完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Cursor使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Cursor完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Cursor使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Cursor完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Cursor使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Cursor使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Cursor使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/deepl/",
+    "collection": "AI工具教程",
+    "title": "DeepL完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "DeepL使用教程",
+    "primaryKeyword": "AI翻译",
+    "secondaryKeywords": [
+      "DeepL使用教程",
+      "AI翻译实操"
+    ],
+    "tertiaryKeywords": [
+      "DeepL使用教程步骤",
+      "DeepL使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「DeepL完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「DeepL使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「DeepL完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "DeepL使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "DeepL完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "DeepL使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕DeepL使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成DeepL使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/deepseek/",
+    "collection": "AI工具教程",
+    "title": "DeepSeek完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "DeepSeek使用教程",
+    "primaryKeyword": "AI对话与智能助手",
+    "secondaryKeywords": [
+      "DeepSeek使用教程",
+      "AI对话与智能助手实操"
+    ],
+    "tertiaryKeywords": [
+      "DeepSeek使用教程步骤",
+      "DeepSeek使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「DeepSeek完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「DeepSeek使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「DeepSeek完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "DeepSeek使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "DeepSeek完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "DeepSeek使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕DeepSeek使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成DeepSeek使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/dify/",
+    "collection": "AI工具教程",
+    "title": "Dify完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Dify使用教程",
+    "primaryKeyword": "AI自动化与智能体",
+    "secondaryKeywords": [
+      "Dify使用教程",
+      "AI自动化与智能体实操"
+    ],
+    "tertiaryKeywords": [
+      "Dify使用教程步骤",
+      "Dify使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Dify完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Dify使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Dify完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Dify使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Dify完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Dify使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Dify使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Dify使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/doubao/",
+    "collection": "AI工具教程",
+    "title": "豆包完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "豆包使用教程",
+    "primaryKeyword": "AI对话与智能助手",
+    "secondaryKeywords": [
+      "豆包使用教程",
+      "AI对话与智能助手实操"
+    ],
+    "tertiaryKeywords": [
+      "豆包使用教程步骤",
+      "豆包使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「豆包完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「豆包使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「豆包完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "豆包使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "豆包完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "豆包使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕豆包使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成豆包使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/elevenlabs/",
+    "collection": "AI工具教程",
+    "title": "ElevenLabs完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "ElevenLabs使用教程",
+    "primaryKeyword": "AI音乐与语音",
+    "secondaryKeywords": [
+      "ElevenLabs使用教程",
+      "AI音乐与语音实操"
+    ],
+    "tertiaryKeywords": [
+      "ElevenLabs使用教程步骤",
+      "ElevenLabs使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「ElevenLabs完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「ElevenLabs使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「ElevenLabs完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "ElevenLabs使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "ElevenLabs完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "ElevenLabs使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕ElevenLabs使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成ElevenLabs使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/flux/",
+    "collection": "AI工具教程",
+    "title": "FLUX完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "FLUX使用教程",
+    "primaryKeyword": "AI绘画与图像生成",
+    "secondaryKeywords": [
+      "FLUX使用教程",
+      "AI绘画与图像生成实操"
+    ],
+    "tertiaryKeywords": [
+      "FLUX使用教程步骤",
+      "FLUX使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「FLUX完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「FLUX使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「FLUX完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "FLUX使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "FLUX完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "FLUX使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕FLUX使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成FLUX使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/gamma/",
+    "collection": "AI工具教程",
+    "title": "Gamma完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Gamma使用教程",
+    "primaryKeyword": "AI写作与办公",
+    "secondaryKeywords": [
+      "Gamma使用教程",
+      "AI写作与办公实操"
+    ],
+    "tertiaryKeywords": [
+      "Gamma使用教程步骤",
+      "Gamma使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Gamma完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Gamma使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Gamma完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Gamma使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Gamma完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Gamma使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Gamma使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Gamma使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/gemini/",
+    "collection": "AI工具教程",
+    "title": "Gemini完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Gemini使用教程",
+    "primaryKeyword": "AI对话与智能助手",
+    "secondaryKeywords": [
+      "Gemini使用教程",
+      "AI对话与智能助手实操"
+    ],
+    "tertiaryKeywords": [
+      "Gemini使用教程步骤",
+      "Gemini使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Gemini完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Gemini使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Gemini完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Gemini使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Gemini完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Gemini使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Gemini使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Gemini使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/github-copilot/",
+    "collection": "AI工具教程",
+    "title": "GitHub Copilot完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "GitHub Copilot使用教程",
+    "primaryKeyword": "AI编程与开发",
+    "secondaryKeywords": [
+      "GitHub Copilot使用教程",
+      "AI编程与开发实操"
+    ],
+    "tertiaryKeywords": [
+      "GitHub Copilot使用教程步骤",
+      "GitHub Copilot使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「GitHub Copilot完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「GitHub Copilot使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「GitHub Copilot完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "GitHub Copilot使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "GitHub Copilot完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "GitHub Copilot使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕GitHub Copilot使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成GitHub Copilot使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/grok/",
+    "collection": "AI工具教程",
+    "title": "Grok完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Grok使用教程",
+    "primaryKeyword": "AI对话与智能助手",
+    "secondaryKeywords": [
+      "Grok使用教程",
+      "AI对话与智能助手实操"
+    ],
+    "tertiaryKeywords": [
+      "Grok使用教程步骤",
+      "Grok使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Grok完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Grok使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Grok完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Grok使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Grok完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Grok使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Grok使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Grok使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/julius-ai/",
+    "collection": "AI工具教程",
+    "title": "Julius AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Julius AI使用教程",
+    "primaryKeyword": "AI数据分析",
+    "secondaryKeywords": [
+      "Julius AI使用教程",
+      "AI数据分析实操"
+    ],
+    "tertiaryKeywords": [
+      "Julius AI使用教程步骤",
+      "Julius AI使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Julius AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Julius AI使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Julius AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Julius AI使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Julius AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Julius AI使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Julius AI使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Julius AI使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/khanmigo/",
+    "collection": "AI工具教程",
+    "title": "Khanmigo完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Khanmigo使用教程",
+    "primaryKeyword": "AI教育",
+    "secondaryKeywords": [
+      "Khanmigo使用教程",
+      "AI教育实操"
+    ],
+    "tertiaryKeywords": [
+      "Khanmigo使用教程步骤",
+      "Khanmigo使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Khanmigo完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Khanmigo使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Khanmigo完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Khanmigo使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Khanmigo完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Khanmigo使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Khanmigo使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Khanmigo使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/kimi/",
+    "collection": "AI工具教程",
+    "title": "Kimi完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Kimi使用教程",
+    "primaryKeyword": "AI对话与智能助手",
+    "secondaryKeywords": [
+      "Kimi使用教程",
+      "AI对话与智能助手实操"
+    ],
+    "tertiaryKeywords": [
+      "Kimi使用教程步骤",
+      "Kimi使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Kimi完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Kimi使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Kimi完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Kimi使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Kimi完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Kimi使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Kimi使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Kimi使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/kling-ai/",
+    "collection": "AI工具教程",
+    "title": "Kling AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Kling AI使用教程",
+    "primaryKeyword": "AI视频生成",
+    "secondaryKeywords": [
+      "Kling AI使用教程",
+      "AI视频生成实操"
+    ],
+    "tertiaryKeywords": [
+      "Kling AI使用教程步骤",
+      "Kling AI使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Kling AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Kling AI使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Kling AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Kling AI使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Kling AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Kling AI使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Kling AI使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Kling AI使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/make/",
+    "collection": "AI工具教程",
+    "title": "Make完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Make使用教程",
+    "primaryKeyword": "AI自动化与智能体",
+    "secondaryKeywords": [
+      "Make使用教程",
+      "AI自动化与智能体实操"
+    ],
+    "tertiaryKeywords": [
+      "Make使用教程步骤",
+      "Make使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Make完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Make使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Make完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Make使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Make完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Make使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Make使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Make使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/meshy-ai/",
+    "collection": "AI工具教程",
+    "title": "Meshy AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Meshy AI使用教程",
+    "primaryKeyword": "AI设计与建模",
+    "secondaryKeywords": [
+      "Meshy AI使用教程",
+      "AI设计与建模实操"
+    ],
+    "tertiaryKeywords": [
+      "Meshy AI使用教程步骤",
+      "Meshy AI使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Meshy AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Meshy AI使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Meshy AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Meshy AI使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Meshy AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Meshy AI使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Meshy AI使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Meshy AI使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/midjourney/",
+    "collection": "AI工具教程",
+    "title": "Midjourney完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Midjourney使用教程",
+    "primaryKeyword": "AI绘画与图像生成",
+    "secondaryKeywords": [
+      "Midjourney使用教程",
+      "AI绘画与图像生成实操"
+    ],
+    "tertiaryKeywords": [
+      "Midjourney使用教程步骤",
+      "Midjourney使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Midjourney完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Midjourney使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Midjourney完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Midjourney使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Midjourney完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Midjourney使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Midjourney使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Midjourney使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/n8n/",
+    "collection": "AI工具教程",
+    "title": "n8n完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "n8n使用教程",
+    "primaryKeyword": "AI自动化与智能体",
+    "secondaryKeywords": [
+      "n8n使用教程",
+      "AI自动化与智能体实操"
+    ],
+    "tertiaryKeywords": [
+      "n8n使用教程步骤",
+      "n8n使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「n8n完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「n8n使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「n8n完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "n8n使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "n8n完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "n8n使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕n8n使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成n8n使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/notebooklm/",
+    "collection": "AI工具教程",
+    "title": "NotebookLM完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "NotebookLM使用教程",
+    "primaryKeyword": "AI搜索与研究",
+    "secondaryKeywords": [
+      "NotebookLM使用教程",
+      "AI搜索与研究实操"
+    ],
+    "tertiaryKeywords": [
+      "NotebookLM使用教程步骤",
+      "NotebookLM使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「NotebookLM完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「NotebookLM使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「NotebookLM完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "NotebookLM使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "NotebookLM完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "NotebookLM使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕NotebookLM使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成NotebookLM使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/notion-ai/",
+    "collection": "AI工具教程",
+    "title": "Notion AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Notion AI使用教程",
+    "primaryKeyword": "AI写作与办公",
+    "secondaryKeywords": [
+      "Notion AI使用教程",
+      "AI写作与办公实操"
+    ],
+    "tertiaryKeywords": [
+      "Notion AI使用教程步骤",
+      "Notion AI使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Notion AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Notion AI使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Notion AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Notion AI使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Notion AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Notion AI使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Notion AI使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Notion AI使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/openai-codex/",
+    "collection": "AI工具教程",
+    "title": "OpenAI Codex完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "OpenAI Codex使用教程",
+    "primaryKeyword": "AI编程与开发",
+    "secondaryKeywords": [
+      "OpenAI Codex使用教程",
+      "AI编程与开发实操"
+    ],
+    "tertiaryKeywords": [
+      "OpenAI Codex使用教程步骤",
+      "OpenAI Codex使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「OpenAI Codex完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「OpenAI Codex使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「OpenAI Codex完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "OpenAI Codex使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "OpenAI Codex完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "OpenAI Codex使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕OpenAI Codex使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成OpenAI Codex使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/perplexity/",
+    "collection": "AI工具教程",
+    "title": "Perplexity完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Perplexity使用教程",
+    "primaryKeyword": "AI搜索与研究",
+    "secondaryKeywords": [
+      "Perplexity使用教程",
+      "AI搜索与研究实操"
+    ],
+    "tertiaryKeywords": [
+      "Perplexity使用教程步骤",
+      "Perplexity使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Perplexity完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Perplexity使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Perplexity完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Perplexity使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Perplexity完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Perplexity使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Perplexity使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Perplexity使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/poe/",
+    "collection": "AI工具教程",
+    "title": "Poe完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Poe使用教程",
+    "primaryKeyword": "AI生产力工具",
+    "secondaryKeywords": [
+      "Poe使用教程",
+      "AI生产力工具实操"
+    ],
+    "tertiaryKeywords": [
+      "Poe使用教程步骤",
+      "Poe使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Poe完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Poe使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Poe完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Poe使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Poe完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Poe使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Poe使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Poe使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/qwen/",
+    "collection": "AI工具教程",
+    "title": "通义千问完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "通义千问使用教程",
+    "primaryKeyword": "AI对话与智能助手",
+    "secondaryKeywords": [
+      "通义千问使用教程",
+      "AI对话与智能助手实操"
+    ],
+    "tertiaryKeywords": [
+      "通义千问使用教程步骤",
+      "通义千问使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「通义千问完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「通义千问使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「通义千问完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "通义千问使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "通义千问完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "通义千问使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕通义千问使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成通义千问使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/replit/",
+    "collection": "AI工具教程",
+    "title": "Replit完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Replit使用教程",
+    "primaryKeyword": "AI编程与开发",
+    "secondaryKeywords": [
+      "Replit使用教程",
+      "AI编程与开发实操"
+    ],
+    "tertiaryKeywords": [
+      "Replit使用教程步骤",
+      "Replit使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Replit完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Replit使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Replit完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Replit使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Replit完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Replit使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Replit使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Replit使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/runway/",
+    "collection": "AI工具教程",
+    "title": "Runway完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Runway使用教程",
+    "primaryKeyword": "AI视频生成",
+    "secondaryKeywords": [
+      "Runway使用教程",
+      "AI视频生成实操"
+    ],
+    "tertiaryKeywords": [
+      "Runway使用教程步骤",
+      "Runway使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Runway完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Runway使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Runway完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Runway使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Runway完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Runway使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Runway使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Runway使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/sora/",
+    "collection": "AI工具教程",
+    "title": "Sora完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Sora使用教程",
+    "primaryKeyword": "AI视频生成",
+    "secondaryKeywords": [
+      "Sora使用教程",
+      "AI视频生成实操"
+    ],
+    "tertiaryKeywords": [
+      "Sora使用教程步骤",
+      "Sora使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Sora完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Sora使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Sora完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Sora使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Sora完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Sora使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Sora使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Sora使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/spline-ai/",
+    "collection": "AI工具教程",
+    "title": "Spline AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Spline AI使用教程",
+    "primaryKeyword": "AI设计与建模",
+    "secondaryKeywords": [
+      "Spline AI使用教程",
+      "AI设计与建模实操"
+    ],
+    "tertiaryKeywords": [
+      "Spline AI使用教程步骤",
+      "Spline AI使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Spline AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Spline AI使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Spline AI完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Spline AI使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Spline AI完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Spline AI使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Spline AI使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Spline AI使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/stable-diffusion/",
+    "collection": "AI工具教程",
+    "title": "Stable Diffusion完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Stable Diffusion使用教程",
+    "primaryKeyword": "AI绘画与图像生成",
+    "secondaryKeywords": [
+      "Stable Diffusion使用教程",
+      "AI绘画与图像生成实操"
+    ],
+    "tertiaryKeywords": [
+      "Stable Diffusion使用教程步骤",
+      "Stable Diffusion使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Stable Diffusion完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Stable Diffusion使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Stable Diffusion完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Stable Diffusion使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Stable Diffusion完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Stable Diffusion使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Stable Diffusion使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Stable Diffusion使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/suno/",
+    "collection": "AI工具教程",
+    "title": "Suno完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Suno使用教程",
+    "primaryKeyword": "AI音乐与语音",
+    "secondaryKeywords": [
+      "Suno使用教程",
+      "AI音乐与语音实操"
+    ],
+    "tertiaryKeywords": [
+      "Suno使用教程步骤",
+      "Suno使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Suno完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Suno使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Suno完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Suno使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Suno完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Suno使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Suno使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Suno使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/udio/",
+    "collection": "AI工具教程",
+    "title": "Udio完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Udio使用教程",
+    "primaryKeyword": "AI音乐与语音",
+    "secondaryKeywords": [
+      "Udio使用教程",
+      "AI音乐与语音实操"
+    ],
+    "tertiaryKeywords": [
+      "Udio使用教程步骤",
+      "Udio使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Udio完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Udio使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Udio完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Udio使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Udio完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Udio使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Udio使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Udio使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/veo/",
+    "collection": "AI工具教程",
+    "title": "Veo完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Veo使用教程",
+    "primaryKeyword": "AI视频生成",
+    "secondaryKeywords": [
+      "Veo使用教程",
+      "AI视频生成实操"
+    ],
+    "tertiaryKeywords": [
+      "Veo使用教程步骤",
+      "Veo使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Veo完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Veo使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Veo完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Veo使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Veo完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Veo使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Veo使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Veo使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/windsurf/",
+    "collection": "AI工具教程",
+    "title": "Windsurf完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Windsurf使用教程",
+    "primaryKeyword": "AI编程与开发",
+    "secondaryKeywords": [
+      "Windsurf使用教程",
+      "AI编程与开发实操"
+    ],
+    "tertiaryKeywords": [
+      "Windsurf使用教程步骤",
+      "Windsurf使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Windsurf完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Windsurf使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Windsurf完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Windsurf使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Windsurf完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Windsurf使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Windsurf使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Windsurf使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/yuanbao/",
+    "collection": "AI工具教程",
+    "title": "腾讯元宝完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "腾讯元宝使用教程",
+    "primaryKeyword": "AI对话与智能助手",
+    "secondaryKeywords": [
+      "腾讯元宝使用教程",
+      "AI对话与智能助手实操"
+    ],
+    "tertiaryKeywords": [
+      "腾讯元宝使用教程步骤",
+      "腾讯元宝使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「腾讯元宝完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「腾讯元宝使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「腾讯元宝完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "腾讯元宝使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "腾讯元宝完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "腾讯元宝使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕腾讯元宝使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成腾讯元宝使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/ai-tools/zapier/",
+    "collection": "AI工具教程",
+    "title": "Zapier完整使用教程：官方入口、核心功能、注册配置与实操案例",
+    "coreKeyword": "Zapier使用教程",
+    "primaryKeyword": "AI自动化与智能体",
+    "secondaryKeywords": [
+      "Zapier使用教程",
+      "AI自动化与智能体实操"
+    ],
+    "tertiaryKeywords": [
+      "Zapier使用教程步骤",
+      "Zapier使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Zapier完整使用教程：官方入口、核心功能、注册配置与实操案例」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Zapier使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Zapier完整使用教程：官方入口、核心功能、注册配置与实操案例」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Zapier使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Zapier完整使用教程：官方入口、核心功能、注册配置与实操案例",
+      "Zapier使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Zapier使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Zapier使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/bitwarden/",
+    "collection": "全平台软件教程",
+    "title": "Bitwarden 密码管理器完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Bitwarden 密码管理器使用教程",
+    "primaryKeyword": "数字安全与凭据管理",
+    "secondaryKeywords": [
+      "Bitwarden 密码管理器使用教程",
+      "数字安全与凭据管理实操"
+    ],
+    "tertiaryKeywords": [
+      "Bitwarden 密码管理器使用教程步骤",
+      "Bitwarden 密码管理器使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Bitwarden 密码管理器完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Bitwarden 密码管理器使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Bitwarden 密码管理器完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Bitwarden 密码管理器使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Bitwarden 密码管理器完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Bitwarden 密码管理器使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Bitwarden 密码管理器使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Bitwarden 密码管理器使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/clash-meta-for-android/",
+    "collection": "全平台软件教程",
+    "title": "Clash Meta for Android (CMFA)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Clash Meta for Android (CMFA)使用教程",
+    "primaryKeyword": "网络代理客户端",
+    "secondaryKeywords": [
+      "Clash Meta for Android (CMFA)使用教程",
+      "网络代理客户端实操"
+    ],
+    "tertiaryKeywords": [
+      "Clash Meta for Android (CMFA)使用教程步骤",
+      "Clash Meta for Android (CMFA)使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Clash Meta for Android (CMFA)完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Clash Meta for Android (CMFA)使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Clash Meta for Android (CMFA)完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Clash Meta for Android (CMFA)使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Clash Meta for Android (CMFA)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Clash Meta for Android (CMFA)使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Clash Meta for Android (CMFA)使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Clash Meta for Android (CMFA)使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/clash-verge-rev/",
+    "collection": "全平台软件教程",
+    "title": "Clash Verge Rev完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Clash Verge Rev使用教程",
+    "primaryKeyword": "网络代理客户端",
+    "secondaryKeywords": [
+      "Clash Verge Rev使用教程",
+      "网络代理客户端实操"
+    ],
+    "tertiaryKeywords": [
+      "Clash Verge Rev使用教程步骤",
+      "Clash Verge Rev使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Clash Verge Rev完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Clash Verge Rev使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Clash Verge Rev完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Clash Verge Rev使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Clash Verge Rev完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Clash Verge Rev使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Clash Verge Rev使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Clash Verge Rev使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/docker-desktop/",
+    "collection": "全平台软件教程",
+    "title": "Docker Desktop完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Docker Desktop使用教程",
+    "primaryKeyword": "容器化与开发运维工具",
+    "secondaryKeywords": [
+      "Docker Desktop使用教程",
+      "容器化与开发运维工具实操"
+    ],
+    "tertiaryKeywords": [
+      "Docker Desktop使用教程步骤",
+      "Docker Desktop使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Docker Desktop完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Docker Desktop使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Docker Desktop完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Docker Desktop使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Docker Desktop完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Docker Desktop使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Docker Desktop使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Docker Desktop使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/git-cli/",
+    "collection": "全平台软件教程",
+    "title": "Git 版本控制工具完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Git 版本控制工具使用教程",
+    "primaryKeyword": "开发效率与命令行工具",
+    "secondaryKeywords": [
+      "Git 版本控制工具使用教程",
+      "开发效率与命令行工具实操"
+    ],
+    "tertiaryKeywords": [
+      "Git 版本控制工具使用教程步骤",
+      "Git 版本控制工具使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Git 版本控制工具完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Git 版本控制工具使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Git 版本控制工具完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Git 版本控制工具使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Git 版本控制工具完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Git 版本控制工具使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Git 版本控制工具使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Git 版本控制工具使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/hiddify-app/",
+    "collection": "全平台软件教程",
+    "title": "Hiddify完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Hiddify使用教程",
+    "primaryKeyword": "网络代理客户端",
+    "secondaryKeywords": [
+      "Hiddify使用教程",
+      "网络代理客户端实操"
+    ],
+    "tertiaryKeywords": [
+      "Hiddify使用教程步骤",
+      "Hiddify使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Hiddify完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Hiddify使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Hiddify完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Hiddify使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Hiddify完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Hiddify使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Hiddify使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Hiddify使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/homebrew/",
+    "collection": "全平台软件教程",
+    "title": "Homebrew 包管理器完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Homebrew 包管理器使用教程",
+    "primaryKeyword": "系统包管理与终端效率",
+    "secondaryKeywords": [
+      "Homebrew 包管理器使用教程",
+      "系统包管理与终端效率实操"
+    ],
+    "tertiaryKeywords": [
+      "Homebrew 包管理器使用教程步骤",
+      "Homebrew 包管理器使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Homebrew 包管理器完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Homebrew 包管理器使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Homebrew 包管理器完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Homebrew 包管理器使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Homebrew 包管理器完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Homebrew 包管理器使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Homebrew 包管理器使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Homebrew 包管理器使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/local-send/",
+    "collection": "全平台软件教程",
+    "title": "LocalSend 局域网文件互传完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "LocalSend 局域网文件互传使用教程",
+    "primaryKeyword": "跨平台文件传输工具",
+    "secondaryKeywords": [
+      "LocalSend 局域网文件互传使用教程",
+      "跨平台文件传输工具实操"
+    ],
+    "tertiaryKeywords": [
+      "LocalSend 局域网文件互传使用教程步骤",
+      "LocalSend 局域网文件互传使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「LocalSend 局域网文件互传完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「LocalSend 局域网文件互传使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「LocalSend 局域网文件互传完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "LocalSend 局域网文件互传使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "LocalSend 局域网文件互传完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "LocalSend 局域网文件互传使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕LocalSend 局域网文件互传使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成LocalSend 局域网文件互传使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/obsidian/",
+    "collection": "全平台软件教程",
+    "title": "Obsidian完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Obsidian使用教程",
+    "primaryKeyword": "本地知识库与笔记软件",
+    "secondaryKeywords": [
+      "Obsidian使用教程",
+      "本地知识库与笔记软件实操"
+    ],
+    "tertiaryKeywords": [
+      "Obsidian使用教程步骤",
+      "Obsidian使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Obsidian完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Obsidian使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Obsidian完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Obsidian使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Obsidian完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Obsidian使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Obsidian使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Obsidian使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/raycast/",
+    "collection": "全平台软件教程",
+    "title": "Raycast完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Raycast使用教程",
+    "primaryKeyword": "系统效率启动器",
+    "secondaryKeywords": [
+      "Raycast使用教程",
+      "系统效率启动器实操"
+    ],
+    "tertiaryKeywords": [
+      "Raycast使用教程步骤",
+      "Raycast使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Raycast完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Raycast使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Raycast完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Raycast使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Raycast完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Raycast使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Raycast使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Raycast使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/shadowrocket/",
+    "collection": "全平台软件教程",
+    "title": "Shadowrocket (小火箭)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Shadowrocket (小火箭)使用教程",
+    "primaryKeyword": "网络代理客户端",
+    "secondaryKeywords": [
+      "Shadowrocket (小火箭)使用教程",
+      "网络代理客户端实操"
+    ],
+    "tertiaryKeywords": [
+      "Shadowrocket (小火箭)使用教程步骤",
+      "Shadowrocket (小火箭)使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Shadowrocket (小火箭)完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Shadowrocket (小火箭)使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Shadowrocket (小火箭)完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Shadowrocket (小火箭)使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Shadowrocket (小火箭)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Shadowrocket (小火箭)使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Shadowrocket (小火箭)使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Shadowrocket (小火箭)使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/sing-box-official/",
+    "collection": "全平台软件教程",
+    "title": "Sing-box 官方客户端 (SFI/SFM/SFA)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Sing-box 官方客户端 (SFI/SFM/SFA)使用教程",
+    "primaryKeyword": "网络代理内核与客户端",
+    "secondaryKeywords": [
+      "Sing-box 官方客户端 (SFI/SFM/SFA)使用教程",
+      "网络代理内核与客户端实操"
+    ],
+    "tertiaryKeywords": [
+      "Sing-box 官方客户端 (SFI/SFM/SFA)使用教程步骤",
+      "Sing-box 官方客户端 (SFI/SFM/SFA)使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Sing-box 官方客户端 (SFI/SFM/SFA)完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Sing-box 官方客户端 (SFI/SFM/SFA)使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Sing-box 官方客户端 (SFI/SFM/SFA)完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Sing-box 官方客户端 (SFI/SFM/SFA)使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Sing-box 官方客户端 (SFI/SFM/SFA)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Sing-box 官方客户端 (SFI/SFM/SFA)使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Sing-box 官方客户端 (SFI/SFM/SFA)使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Sing-box 官方客户端 (SFI/SFM/SFA)使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/stash-ios-macos/",
+    "collection": "全平台软件教程",
+    "title": "Stash完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Stash使用教程",
+    "primaryKeyword": "网络代理客户端",
+    "secondaryKeywords": [
+      "Stash使用教程",
+      "网络代理客户端实操"
+    ],
+    "tertiaryKeywords": [
+      "Stash使用教程步骤",
+      "Stash使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Stash完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Stash使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Stash完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Stash使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Stash完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Stash使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Stash使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Stash使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/tailscale/",
+    "collection": "全平台软件教程",
+    "title": "Tailscale完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Tailscale使用教程",
+    "primaryKeyword": "内网穿透与组网工具",
+    "secondaryKeywords": [
+      "Tailscale使用教程",
+      "内网穿透与组网工具实操"
+    ],
+    "tertiaryKeywords": [
+      "Tailscale使用教程步骤",
+      "Tailscale使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Tailscale完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Tailscale使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Tailscale完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Tailscale使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Tailscale完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Tailscale使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Tailscale使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Tailscale使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/termius/",
+    "collection": "全平台软件教程",
+    "title": "Termius完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Termius使用教程",
+    "primaryKeyword": "SSH 终端与服务器管理",
+    "secondaryKeywords": [
+      "Termius使用教程",
+      "SSH 终端与服务器管理实操"
+    ],
+    "tertiaryKeywords": [
+      "Termius使用教程步骤",
+      "Termius使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Termius完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Termius使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Termius完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Termius使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Termius完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Termius使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Termius使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Termius使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/v2rayng/",
+    "collection": "全平台软件教程",
+    "title": "v2rayNG完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "v2rayNG使用教程",
+    "primaryKeyword": "网络代理客户端",
+    "secondaryKeywords": [
+      "v2rayNG使用教程",
+      "网络代理客户端实操"
+    ],
+    "tertiaryKeywords": [
+      "v2rayNG使用教程步骤",
+      "v2rayNG使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「v2rayNG完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「v2rayNG使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「v2rayNG完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "v2rayNG使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "v2rayNG完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "v2rayNG使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕v2rayNG使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成v2rayNG使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/vscode/",
+    "collection": "全平台软件教程",
+    "title": "Visual Studio Code (VS Code)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Visual Studio Code (VS Code)使用教程",
+    "primaryKeyword": "代码编辑器与开发环境",
+    "secondaryKeywords": [
+      "Visual Studio Code (VS Code)使用教程",
+      "代码编辑器与开发环境实操"
+    ],
+    "tertiaryKeywords": [
+      "Visual Studio Code (VS Code)使用教程步骤",
+      "Visual Studio Code (VS Code)使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Visual Studio Code (VS Code)完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Visual Studio Code (VS Code)使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Visual Studio Code (VS Code)完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Visual Studio Code (VS Code)使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Visual Studio Code (VS Code)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Visual Studio Code (VS Code)使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Visual Studio Code (VS Code)使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Visual Studio Code (VS Code)使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/software/tutorials/winget/",
+    "collection": "全平台软件教程",
+    "title": "Winget (Windows 包管理器)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+    "coreKeyword": "Winget (Windows 包管理器)使用教程",
+    "primaryKeyword": "系统包管理与装机工具",
+    "secondaryKeywords": [
+      "Winget (Windows 包管理器)使用教程",
+      "系统包管理与装机工具实操"
+    ],
+    "tertiaryKeywords": [
+      "Winget (Windows 包管理器)使用教程步骤",
+      "Winget (Windows 包管理器)使用教程常见问题"
+    ],
+    "searchIntent": "解决围绕「Winget (Windows 包管理器)完整使用教程：官方获取、系统要求、配置流程与排错指南」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Winget (Windows 包管理器)使用教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Winget (Windows 包管理器)完整使用教程：官方获取、系统要求、配置流程与排错指南」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Winget (Windows 包管理器)使用教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Winget (Windows 包管理器)完整使用教程：官方获取、系统要求、配置流程与排错指南",
+      "Winget (Windows 包管理器)使用教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Winget (Windows 包管理器)使用教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Winget (Windows 包管理器)使用教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/ai-coding-assistants-comparison/",
+    "collection": "Q1-Q20专题文章",
+    "title": "AI 编程工具深度对比：Cursor、GitHub Copilot 与本地开源模型",
+    "coreKeyword": "AI编程",
+    "primaryKeyword": "AI工具",
+    "secondaryKeywords": [
+      "AI编程",
+      "AI工具实操"
+    ],
+    "tertiaryKeywords": [
+      "AI编程步骤",
+      "AI编程常见问题"
+    ],
+    "searchIntent": "解决围绕「AI 编程工具深度对比：Cursor、GitHub Copilot 与本地开源模型」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「AI编程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「AI 编程工具深度对比：Cursor、GitHub Copilot 与本地开源模型」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "AI编程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "AI 编程工具深度对比：Cursor、GitHub Copilot 与本地开源模型",
+      "AI编程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕AI编程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成AI编程的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/ai-network-environment-and-ip-hygiene/",
+    "collection": "Q1-Q20专题文章",
+    "title": "AI 工具使用教程：如何配置纯净稳定的网络环境避免账号风控",
+    "coreKeyword": "AI教程",
+    "primaryKeyword": "AI工具",
+    "secondaryKeywords": [
+      "AI教程",
+      "AI工具实操"
+    ],
+    "tertiaryKeywords": [
+      "AI教程步骤",
+      "AI教程常见问题"
+    ],
+    "searchIntent": "解决围绕「AI 工具使用教程：如何配置纯净稳定的网络环境避免账号风控」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「AI教程」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「AI 工具使用教程：如何配置纯净稳定的网络环境避免账号风控」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "AI教程核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "AI 工具使用教程：如何配置纯净稳定的网络环境避免账号风控",
+      "AI教程",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕AI教程构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成AI教程的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/ai-tools-landscape-2026/",
+    "collection": "Q1-Q20专题文章",
+    "title": "2026 AI 工具全景导航：大语言模型、AI 编程与多模态生产力矩阵",
+    "coreKeyword": "AI工具大全",
+    "primaryKeyword": "AI工具",
+    "secondaryKeywords": [
+      "AI工具大全",
+      "AI工具实操"
+    ],
+    "tertiaryKeywords": [
+      "AI工具大全步骤",
+      "AI工具大全常见问题"
+    ],
+    "searchIntent": "解决围绕「2026 AI 工具全景导航：大语言模型、AI 编程与多模态生产力矩阵」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「AI工具大全」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「2026 AI 工具全景导航：大语言模型、AI 编程与多模态生产力矩阵」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "AI工具大全核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "2026 AI 工具全景导航：大语言模型、AI 编程与多模态生产力矩阵",
+      "AI工具大全",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕AI工具大全构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成AI工具大全的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/airport-selection-framework-2026/",
+    "collection": "Q1-Q20专题文章",
+    "title": "2026年机场推荐核心框架：从线路、协议到月付试错的理性选型法",
+    "coreKeyword": "机场推荐",
+    "primaryKeyword": "机场专题",
+    "secondaryKeywords": [
+      "机场推荐",
+      "机场专题实操"
+    ],
+    "tertiaryKeywords": [
+      "机场推荐步骤",
+      "机场推荐常见问题"
+    ],
+    "searchIntent": "解决围绕「2026年机场推荐核心框架：从线路、协议到月付试错的理性选型法」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「机场推荐」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「2026年机场推荐核心框架：从线路、协议到月付试错的理性选型法」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "机场推荐核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "2026年机场推荐核心框架：从线路、协议到月付试错的理性选型法",
+      "机场推荐",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕机场推荐构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成机场推荐的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/android-battery-whitelist-keepalive/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Android 进阶：解决国产 ROM 后台杀代理进程与通知栏常驻技巧",
+    "coreKeyword": "Android",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Android",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Android步骤",
+      "Android常见问题"
+    ],
+    "searchIntent": "解决围绕「Android 进阶：解决国产 ROM 后台杀代理进程与通知栏常驻技巧」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Android」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Android 进阶：解决国产 ROM 后台杀代理进程与通知栏常驻技巧」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Android核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Android 进阶：解决国产 ROM 后台杀代理进程与通知栏常驻技巧",
+      "Android",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Android构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Android的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/android-clash-meta-v2rayng-guide/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Android 应用教程：Clash Meta for Android 与 v2rayNG 安装及分应用代理",
+    "coreKeyword": "Android",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Android",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Android步骤",
+      "Android常见问题"
+    ],
+    "searchIntent": "解决围绕「Android 应用教程：Clash Meta for Android 与 v2rayNG 安装及分应用代理」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Android」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Android 应用教程：Clash Meta for Android 与 v2rayNG 安装及分应用代理」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Android核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Android 应用教程：Clash Meta for Android 与 v2rayNG 安装及分应用代理",
+      "Android",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Android构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Android的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/beginner-airport-purchase-checklist/",
+    "collection": "Q1-Q20专题文章",
+    "title": "新手机场购买全流程指南：从注册、优惠码核销到订阅导入",
+    "coreKeyword": "新手指引",
+    "primaryKeyword": "机场专题",
+    "secondaryKeywords": [
+      "新手指引",
+      "机场专题实操"
+    ],
+    "tertiaryKeywords": [
+      "新手指引步骤",
+      "新手指引常见问题"
+    ],
+    "searchIntent": "解决围绕「新手机场购买全流程指南：从注册、优惠码核销到订阅导入」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「新手指引」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「新手机场购买全流程指南：从注册、优惠码核销到订阅导入」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "新手指引核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "新手机场购买全流程指南：从注册、优惠码核销到订阅导入",
+      "新手指引",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕新手指引构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成新手指引的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/budget-airports-8-to-15-yuan-guide/",
+    "collection": "Q1-Q20专题文章",
+    "title": "8元至15元/月便宜机场对比：入门档位如何兼顾成本与基础可用性",
+    "coreKeyword": "便宜机场",
+    "primaryKeyword": "机场专题",
+    "secondaryKeywords": [
+      "便宜机场",
+      "机场专题实操"
+    ],
+    "tertiaryKeywords": [
+      "便宜机场步骤",
+      "便宜机场常见问题"
+    ],
+    "searchIntent": "解决围绕「8元至15元/月便宜机场对比：入门档位如何兼顾成本与基础可用性」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「便宜机场」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「8元至15元/月便宜机场对比：入门档位如何兼顾成本与基础可用性」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "便宜机场核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "8元至15元/月便宜机场对比：入门档位如何兼顾成本与基础可用性",
+      "便宜机场",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕便宜机场构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成便宜机场的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/clash-mihomo-quickstart-guide/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Clash (Mihomo 内核) 完整入门教程：订阅导入、规则分流与 TUN 模式",
+    "coreKeyword": "Clash",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Clash",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Clash步骤",
+      "Clash常见问题"
+    ],
+    "searchIntent": "解决围绕「Clash (Mihomo 内核) 完整入门教程：订阅导入、规则分流与 TUN 模式」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Clash」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Clash (Mihomo 内核) 完整入门教程：订阅导入、规则分流与 TUN 模式」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Clash核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Clash (Mihomo 内核) 完整入门教程：订阅导入、规则分流与 TUN 模式",
+      "Clash",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Clash构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Clash的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/clash-rule-providers-and-dns/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Clash 进阶技巧：自定义 Rule-Providers 分流规则与防 DNS 泄露配置",
+    "coreKeyword": "Clash",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Clash",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Clash步骤",
+      "Clash常见问题"
+    ],
+    "searchIntent": "解决围绕「Clash 进阶技巧：自定义 Rule-Providers 分流规则与防 DNS 泄露配置」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Clash」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Clash 进阶技巧：自定义 Rule-Providers 分流规则与防 DNS 泄露配置」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Clash核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Clash 进阶技巧：自定义 Rule-Providers 分流规则与防 DNS 泄露配置",
+      "Clash",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Clash构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Clash的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/clash-troubleshooting-common-errors/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Clash 常见故障排查清单：节点超时、系统代理失效与端口冲突",
+    "coreKeyword": "Clash排错",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Clash排错",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Clash排错步骤",
+      "Clash排错常见问题"
+    ],
+    "searchIntent": "解决围绕「Clash 常见故障排查清单：节点超时、系统代理失效与端口冲突」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Clash排错」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Clash 常见故障排查清单：节点超时、系统代理失效与端口冲突」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Clash排错核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Clash 常见故障排查清单：节点超时、系统代理失效与端口冲突",
+      "Clash排错",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Clash排错构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Clash排错的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/dns-encryption-doh-dot-guide/",
+    "collection": "Q1-Q20专题文章",
+    "title": "DNS 加密实战：DoH、DoT 与 Fake-IP 在分流架构中的作用",
+    "coreKeyword": "DNS",
+    "primaryKeyword": "网络技术",
+    "secondaryKeywords": [
+      "DNS",
+      "网络技术实操"
+    ],
+    "tertiaryKeywords": [
+      "DNS步骤",
+      "DNS常见问题"
+    ],
+    "searchIntent": "解决围绕「DNS 加密实战：DoH、DoT 与 Fake-IP 在分流架构中的作用」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「DNS」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「DNS 加密实战：DoH、DoT 与 Fake-IP 在分流架构中的作用」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "DNS核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "DNS 加密实战：DoH、DoT 与 Fake-IP 在分流架构中的作用",
+      "DNS",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕DNS构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成DNS的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/evening-peak-stability-and-bgp-entry/",
+    "collection": "Q1-Q20专题文章",
+    "title": "晚高峰稳定性分析：BGP 多线入口、负载冗余与线路拥塞成因",
+    "coreKeyword": "晚高峰",
+    "primaryKeyword": "网络技术",
+    "secondaryKeywords": [
+      "晚高峰",
+      "网络技术实操"
+    ],
+    "tertiaryKeywords": [
+      "晚高峰步骤",
+      "晚高峰常见问题"
+    ],
+    "searchIntent": "解决围绕「晚高峰稳定性分析：BGP 多线入口、负载冗余与线路拥塞成因」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「晚高峰」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「晚高峰稳定性分析：BGP 多线入口、负载冗余与线路拥塞成因」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "晚高峰核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "晚高峰稳定性分析：BGP 多线入口、负载冗余与线路拥塞成因",
+      "晚高峰",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕晚高峰构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成晚高峰的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/how-to-read-airport-reviews/",
+    "collection": "Q1-Q20专题文章",
+    "title": "如何正确阅读机场深度测评：区分初始参数与待实测指标",
+    "coreKeyword": "机场测评",
+    "primaryKeyword": "机场专题",
+    "secondaryKeywords": [
+      "机场测评",
+      "机场专题实操"
+    ],
+    "tertiaryKeywords": [
+      "机场测评步骤",
+      "机场测评常见问题"
+    ],
+    "searchIntent": "解决围绕「如何正确阅读机场深度测评：区分初始参数与待实测指标」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「机场测评」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「如何正确阅读机场深度测评：区分初始参数与待实测指标」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "机场测评核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "如何正确阅读机场深度测评：区分初始参数与待实测指标",
+      "机场测评",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕机场测评构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成机场测评的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/iepl-inner-network-routing-guide/",
+    "collection": "Q1-Q20专题文章",
+    "title": "内网专线与跨境 IEPL 路由协同：国内多线 BGP 入口为何决定体验下限",
+    "coreKeyword": "IEPL",
+    "primaryKeyword": "网络技术",
+    "secondaryKeywords": [
+      "IEPL",
+      "网络技术实操"
+    ],
+    "tertiaryKeywords": [
+      "IEPL步骤",
+      "IEPL常见问题"
+    ],
+    "searchIntent": "解决围绕「内网专线与跨境 IEPL 路由协同：国内多线 BGP 入口为何决定体验下限」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「IEPL」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「内网专线与跨境 IEPL 路由协同：国内多线 BGP 入口为何决定体验下限」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "IEPL核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "内网专线与跨境 IEPL 路由协同：国内多线 BGP 入口为何决定体验下限",
+      "IEPL",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕IEPL构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成IEPL的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/iepl-vs-iplc-technical-deep-dive/",
+    "collection": "Q1-Q20专题文章",
+    "title": "IEPL 与 IPLC 专线技术深度解析：二层以太网与私有租用链路的区别",
+    "coreKeyword": "IEPL",
+    "primaryKeyword": "网络技术",
+    "secondaryKeywords": [
+      "IEPL",
+      "网络技术实操"
+    ],
+    "tertiaryKeywords": [
+      "IEPL步骤",
+      "IEPL常见问题"
+    ],
+    "searchIntent": "解决围绕「IEPL 与 IPLC 专线技术深度解析：二层以太网与私有租用链路的区别」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「IEPL」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「IEPL 与 IPLC 专线技术深度解析：二层以太网与私有租用链路的区别」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "IEPL核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "IEPL 与 IPLC 专线技术深度解析：二层以太网与私有租用链路的区别",
+      "IEPL",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕IEPL构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成IEPL的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/ios-clients-shadowrocket-singbox-guide/",
+    "collection": "Q1-Q20专题文章",
+    "title": "iOS 应用教程：Shadowrocket、Stash 与 Sing-box (SFI) 选型与基础配置",
+    "coreKeyword": "iOS",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "iOS",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "iOS步骤",
+      "iOS常见问题"
+    ],
+    "searchIntent": "解决围绕「iOS 应用教程：Shadowrocket、Stash 与 Sing-box (SFI) 选型与基础配置」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「iOS」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「iOS 应用教程：Shadowrocket、Stash 与 Sing-box (SFI) 选型与基础配置」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "iOS核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "iOS 应用教程：Shadowrocket、Stash 与 Sing-box (SFI) 选型与基础配置",
+      "iOS",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕iOS构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成iOS的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/ios-on-demand-and-battery-tips/",
+    "collection": "Q1-Q20专题文章",
+    "title": "iOS 进阶技巧：按需连接规则、iCloud 备份排除与续航优化",
+    "coreKeyword": "iOS",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "iOS",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "iOS步骤",
+      "iOS常见问题"
+    ],
+    "searchIntent": "解决围绕「iOS 进阶技巧：按需连接规则、iCloud 备份排除与续航优化」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「iOS」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「iOS 进阶技巧：按需连接规则、iCloud 备份排除与续航优化」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "iOS核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "iOS 进阶技巧：按需连接规则、iCloud 备份排除与续航优化",
+      "iOS",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕iOS构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成iOS的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/linux-network-diagnostics-mtr-curl/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Linux 网络排障实战：MTR 路由追踪、Curl 计时与端口连通性测试",
+    "coreKeyword": "Linux",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Linux",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Linux步骤",
+      "Linux常见问题"
+    ],
+    "searchIntent": "解决围绕「Linux 网络排障实战：MTR 路由追踪、Curl 计时与端口连通性测试」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Linux」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Linux 网络排障实战：MTR 路由追踪、Curl 计时与端口连通性测试」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Linux核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Linux 网络排障实战：MTR 路由追踪、Curl 计时与端口连通性测试",
+      "Linux",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Linux构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Linux的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/linux-systemd-singbox-deployment/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Linux 软件教程：Ubuntu/Debian 下部署 Sing-box 与 Systemd 守护进程",
+    "coreKeyword": "Linux",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Linux",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Linux步骤",
+      "Linux常见问题"
+    ],
+    "searchIntent": "解决围绕「Linux 软件教程：Ubuntu/Debian 下部署 Sing-box 与 Systemd 守护进程」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Linux」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Linux 软件教程：Ubuntu/Debian 下部署 Sing-box 与 Systemd 守护进程」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Linux核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Linux 软件教程：Ubuntu/Debian 下部署 Sing-box 与 Systemd 守护进程",
+      "Linux",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Linux构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Linux的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/local-knowledge-base-notebooklm-rag/",
+    "collection": "Q1-Q20专题文章",
+    "title": "AI 知识库实战：用 NotebookLM 与本地 RAG 整理个人技术笔记",
+    "coreKeyword": "NotebookLM",
+    "primaryKeyword": "AI工具",
+    "secondaryKeywords": [
+      "NotebookLM",
+      "AI工具实操"
+    ],
+    "tertiaryKeywords": [
+      "NotebookLM步骤",
+      "NotebookLM常见问题"
+    ],
+    "searchIntent": "解决围绕「AI 知识库实战：用 NotebookLM 与本地 RAG 整理个人技术笔记」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「NotebookLM」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「AI 知识库实战：用 NotebookLM 与本地 RAG 整理个人技术笔记」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "NotebookLM核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "AI 知识库实战：用 NotebookLM 与本地 RAG 整理个人技术笔记",
+      "NotebookLM",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕NotebookLM构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成NotebookLM的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/macos-homebrew-and-network-clients/",
+    "collection": "Q1-Q20专题文章",
+    "title": "macOS 软件教程：Homebrew 环境搭建与 Apple Silicon 网络客户端选型",
+    "coreKeyword": "macOS",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "macOS",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "macOS步骤",
+      "macOS常见问题"
+    ],
+    "searchIntent": "解决围绕「macOS 软件教程：Homebrew 环境搭建与 Apple Silicon 网络客户端选型」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「macOS」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「macOS 软件教程：Homebrew 环境搭建与 Apple Silicon 网络客户端选型」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "macOS核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "macOS 软件教程：Homebrew 环境搭建与 Apple Silicon 网络客户端选型",
+      "macOS",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕macOS构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成macOS的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/macos-productivity-and-privacy-settings/",
+    "collection": "Q1-Q20专题文章",
+    "title": "macOS 实用技巧：Raycast 效率启动器与系统网络隐私设置",
+    "coreKeyword": "macOS",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "macOS",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "macOS步骤",
+      "macOS常见问题"
+    ],
+    "searchIntent": "解决围绕「macOS 实用技巧：Raycast 效率启动器与系统网络隐私设置」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「macOS」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「macOS 实用技巧：Raycast 效率启动器与系统网络隐私设置」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "macOS核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "macOS 实用技巧：Raycast 效率启动器与系统网络隐私设置",
+      "macOS",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕macOS构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成macOS的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/price-tiers-8-to-30-comparison/",
+    "collection": "Q1-Q20专题文章",
+    "title": "23家机场价格与套餐梯度横向对比：8元、15元、20元与30元档差异在哪",
+    "coreKeyword": "价格对比",
+    "primaryKeyword": "机场专题",
+    "secondaryKeywords": [
+      "价格对比",
+      "机场专题实操"
+    ],
+    "tertiaryKeywords": [
+      "价格对比步骤",
+      "价格对比常见问题"
+    ],
+    "searchIntent": "解决围绕「23家机场价格与套餐梯度横向对比：8元、15元、20元与30元档差异在哪」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「价格对比」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「23家机场价格与套餐梯度横向对比：8元、15元、20元与30元档差异在哪」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "价格对比核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "23家机场价格与套餐梯度横向对比：8元、15元、20元与30元档差异在哪",
+      "价格对比",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕价格对比构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成价格对比的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/prompt-engineering-practical-patterns/",
+    "collection": "Q1-Q20专题文章",
+    "title": "AI 提示词工程实战：结构化框架、角色设定与代码审查模板",
+    "coreKeyword": "Prompt",
+    "primaryKeyword": "AI工具",
+    "secondaryKeywords": [
+      "Prompt",
+      "AI工具实操"
+    ],
+    "tertiaryKeywords": [
+      "Prompt步骤",
+      "Prompt常见问题"
+    ],
+    "searchIntent": "解决围绕「AI 提示词工程实战：结构化框架、角色设定与代码审查模板」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Prompt」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「AI 提示词工程实战：结构化框架、角色设定与代码审查模板」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Prompt核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "AI 提示词工程实战：结构化框架、角色设定与代码审查模板",
+      "Prompt",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Prompt构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Prompt的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/ranking-methodology-explained/",
+    "collection": "Q1-Q20专题文章",
+    "title": "老司机笔记23家机场排行榜生成规则与永久锁定机制说明",
+    "coreKeyword": "机场排行榜",
+    "primaryKeyword": "机场专题",
+    "secondaryKeywords": [
+      "机场排行榜",
+      "机场专题实操"
+    ],
+    "tertiaryKeywords": [
+      "机场排行榜步骤",
+      "机场排行榜常见问题"
+    ],
+    "searchIntent": "解决围绕「老司机笔记23家机场排行榜生成规则与永久锁定机制说明」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「机场排行榜」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「老司机笔记23家机场排行榜生成规则与永久锁定机制说明」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "机场排行榜核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "老司机笔记23家机场排行榜生成规则与永久锁定机制说明",
+      "机场排行榜",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕机场排行榜构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成机场排行榜的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/sing-box-architecture-and-config/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Sing-box 使用教程：新一代通用代理内核的 JSON 配置结构精讲",
+    "coreKeyword": "Sing-box",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Sing-box",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Sing-box步骤",
+      "Sing-box常见问题"
+    ],
+    "searchIntent": "解决围绕「Sing-box 使用教程：新一代通用代理内核的 JSON 配置结构精讲」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Sing-box」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Sing-box 使用教程：新一代通用代理内核的 JSON 配置结构精讲」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Sing-box核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Sing-box 使用教程：新一代通用代理内核的 JSON 配置结构精讲",
+      "Sing-box",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Sing-box构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Sing-box的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/sing-box-clients-cross-platform/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Sing-box 全平台图形客户端盘点：Windows、macOS、iOS 与 Android",
+    "coreKeyword": "Sing-box",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Sing-box",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Sing-box步骤",
+      "Sing-box常见问题"
+    ],
+    "searchIntent": "解决围绕「Sing-box 全平台图形客户端盘点：Windows、macOS、iOS 与 Android」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Sing-box」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Sing-box 全平台图形客户端盘点：Windows、macOS、iOS 与 Android」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Sing-box核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Sing-box 全平台图形客户端盘点：Windows、macOS、iOS 与 Android",
+      "Sing-box",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Sing-box构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Sing-box的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/sing-box-rule-set-and-dns-routing/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Sing-box 进阶：SRS 二进制规则集与高效率 DNS 分流实战",
+    "coreKeyword": "Sing-box",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Sing-box",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Sing-box步骤",
+      "Sing-box常见问题"
+    ],
+    "searchIntent": "解决围绕「Sing-box 进阶：SRS 二进制规则集与高效率 DNS 分流实战」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Sing-box」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Sing-box 进阶：SRS 二进制规则集与高效率 DNS 分流实战」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Sing-box核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Sing-box 进阶：SRS 二进制规则集与高效率 DNS 分流实战",
+      "Sing-box",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Sing-box构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Sing-box的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/single-month-vs-annual-plan/",
+    "collection": "Q1-Q20专题文章",
+    "title": "机场购买周期决策：为什么新老用户都应坚持月付优先",
+    "coreKeyword": "月付",
+    "primaryKeyword": "机场专题",
+    "secondaryKeywords": [
+      "月付",
+      "机场专题实操"
+    ],
+    "tertiaryKeywords": [
+      "月付步骤",
+      "月付常见问题"
+    ],
+    "searchIntent": "解决围绕「机场购买周期决策：为什么新老用户都应坚持月付优先」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「月付」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「机场购买周期决策：为什么新老用户都应坚持月付优先」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "月付核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "机场购买周期决策：为什么新老用户都应坚持月付优先",
+      "月付",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕月付构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成月付的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/tcp-bbr-and-throughput-optimization/",
+    "collection": "Q1-Q20专题文章",
+    "title": "互联网实用知识：TCP BBR 拥塞控制如何提升高延迟链路吞吐量",
+    "coreKeyword": "BBR",
+    "primaryKeyword": "网络技术",
+    "secondaryKeywords": [
+      "BBR",
+      "网络技术实操"
+    ],
+    "tertiaryKeywords": [
+      "BBR步骤",
+      "BBR常见问题"
+    ],
+    "searchIntent": "解决围绕「互联网实用知识：TCP BBR 拥塞控制如何提升高延迟链路吞吐量」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「BBR」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「互联网实用知识：TCP BBR 拥塞控制如何提升高延迟链路吞吐量」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "BBR核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "互联网实用知识：TCP BBR 拥塞控制如何提升高延迟链路吞吐量",
+      "BBR",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕BBR构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成BBR的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/understanding-latency-ping-and-jitter/",
+    "collection": "Q1-Q20专题文章",
+    "title": "机场节点延迟怎么看？Ping、TCP延迟、抖动与真实加载速度的关系",
+    "coreKeyword": "网络延迟",
+    "primaryKeyword": "网络技术",
+    "secondaryKeywords": [
+      "网络延迟",
+      "网络技术实操"
+    ],
+    "tertiaryKeywords": [
+      "网络延迟步骤",
+      "网络延迟常见问题"
+    ],
+    "searchIntent": "解决围绕「机场节点延迟怎么看？Ping、TCP延迟、抖动与真实加载速度的关系」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「网络延迟」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「机场节点延迟怎么看？Ping、TCP延迟、抖动与真实加载速度的关系」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "网络延迟核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "机场节点延迟怎么看？Ping、TCP延迟、抖动与真实加载速度的关系",
+      "网络延迟",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕网络延迟构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成网络延迟的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/vless-protocol-and-reality-overview/",
+    "collection": "Q1-Q20专题文章",
+    "title": "VLESS 协议原理解析：为什么现代机场普遍转向 VLESS 技术栈",
+    "coreKeyword": "VLESS",
+    "primaryKeyword": "网络技术",
+    "secondaryKeywords": [
+      "VLESS",
+      "网络技术实操"
+    ],
+    "tertiaryKeywords": [
+      "VLESS步骤",
+      "VLESS常见问题"
+    ],
+    "searchIntent": "解决围绕「VLESS 协议原理解析：为什么现代机场普遍转向 VLESS 技术栈」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「VLESS」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「VLESS 协议原理解析：为什么现代机场普遍转向 VLESS 技术栈」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "VLESS核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "VLESS 协议原理解析：为什么现代机场普遍转向 VLESS 技术栈",
+      "VLESS",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕VLESS构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成VLESS的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/vless-vs-trojan-vs-hysteria2/",
+    "collection": "Q1-Q20专题文章",
+    "title": "代理协议横向对比：VLESS、Trojan 与 Hysteria2 各自的适用场景",
+    "coreKeyword": "VLESS",
+    "primaryKeyword": "网络技术",
+    "secondaryKeywords": [
+      "VLESS",
+      "网络技术实操"
+    ],
+    "tertiaryKeywords": [
+      "VLESS步骤",
+      "VLESS常见问题"
+    ],
+    "searchIntent": "解决围绕「代理协议横向对比：VLESS、Trojan 与 Hysteria2 各自的适用场景」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「VLESS」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「代理协议横向对比：VLESS、Trojan 与 Hysteria2 各自的适用场景」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "VLESS核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "代理协议横向对比：VLESS、Trojan 与 Hysteria2 各自的适用场景",
+      "VLESS",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕VLESS构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成VLESS的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/windows-essential-productivity-tools/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Windows 效率软件清单：包管理器 Winget、Everything 与网络诊断工具",
+    "coreKeyword": "Windows",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Windows",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Windows步骤",
+      "Windows常见问题"
+    ],
+    "searchIntent": "解决围绕「Windows 效率软件清单：包管理器 Winget、Everything 与网络诊断工具」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Windows」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Windows 效率软件清单：包管理器 Winget、Everything 与网络诊断工具」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Windows核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Windows 效率软件清单：包管理器 Winget、Everything 与网络诊断工具",
+      "Windows",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Windows构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Windows的独立部署与边界核查。"
+  },
+  {
+    "url": "/articles/windows-terminal-proxy-and-git-setup/",
+    "collection": "Q1-Q20专题文章",
+    "title": "Windows 软件教程：PowerShell、CMD 与 Git 命令行代理一键配置",
+    "coreKeyword": "Windows",
+    "primaryKeyword": "软件教程",
+    "secondaryKeywords": [
+      "Windows",
+      "软件教程实操"
+    ],
+    "tertiaryKeywords": [
+      "Windows步骤",
+      "Windows常见问题"
+    ],
+    "searchIntent": "解决围绕「Windows 软件教程：PowerShell、CMD 与 Git 命令行代理一键配置」的具体操作、选型或排障需求",
+    "targetAudience": "需要完成「Windows」实际部署或对比决策的技术用户与效率工具使用者",
+    "problemToSolve": "提供围绕「Windows 软件教程：PowerShell、CMD 与 Git 命令行代理一键配置」的直接答案、专属步骤、真实边界与故障排查",
+    "outline": [
+      "Windows核心问题直接解答",
+      "关键概念与前置条件",
+      "具体操作步骤与配置细节",
+      "真实使用场景与案例",
+      "限制边界、常见问题与结论"
+    ],
+    "requiredFacts": [
+      "Windows 软件教程：PowerShell、CMD 与 Git 命令行代理一键配置",
+      "Windows",
+      "官方渠道与最后核实时间 2026-12-12"
+    ],
+    "excludedTopics": [
+      "不重复讲解无关平台或通用概念填充"
+    ],
+    "sources": [
+      "官方文档规范",
+      "老司机笔记实操整理"
+    ],
+    "caseStudy": "围绕Windows构建真实可复现的最小可用操作闭环",
+    "conclusion": "按本文步骤即可完成Windows的独立部署与边界核查。"
+  }
+]

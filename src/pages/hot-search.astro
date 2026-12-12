@@ -1,0 +1,234 @@
+---
+import PortalLayout from '../layouts/PortalLayout.astro';
+import hotSearchData from '../data/hot-search-keywords.json';
+import { getRankedServices } from '../lib/services';
+import { SITE_CONFIG } from '../lib/site';
+
+const rankedServices = getRankedServices();
+const sections = hotSearchData.sections;
+
+const pageTitle = '热门搜索中心 · 2027热门搜索与实用技术指南';
+const pageDescription =
+  '聚合机场推荐、机场测评、AI工具、软件教程、网络技术、VPN指南及跨平台配置等热门搜索主题，提供独立、实用、可持续更新的知识内容。';
+const canonicalPath = '/hot-search/';
+
+const schemaJson = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: pageTitle,
+    url: `${SITE_CONFIG.domain}${canonicalPath}`,
+    description: pageDescription,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: '老司机笔记8大热门搜索专题板块',
+    numberOfItems: sections.length,
+    itemListElement: sections.map((sec, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: sec.name,
+      url: `${SITE_CONFIG.domain}${canonicalPath}#${sec.id}`,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.domain}/` },
+      { '@type': 'ListItem', position: 2, name: '热门搜索中心', item: `${SITE_CONFIG.domain}${canonicalPath}` },
+    ],
+  },
+];
+
+function getAccentBar(accent: string) {
+  if (accent === 'accent') return 'bg-brand-accent';
+  if (accent === 'secondary') return 'bg-brand-secondary';
+  return 'bg-brand-primary';
+}
+---
+
+<PortalLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonicalPath={canonicalPath}
+  schemaJson={schemaJson}
+>
+  <!-- 面包屑 -->
+  <nav aria-label="面包屑" class="text-xs text-ink-muted flex items-center gap-1.5">
+    <a href="/" class="hover:text-brand-primary">首页</a>
+    <span>→</span>
+    <span class="text-ink-primary font-medium">热门搜索中心</span>
+  </nav>
+
+  <!-- 页面 Hero -->
+  <section class="hero-surface rounded-xl p-6 sm:p-7 text-white border border-slate-700/60">
+    <div class="flex flex-wrap items-center gap-2 mb-2.5">
+      <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-500/20 text-teal-200 border border-teal-400/30">
+        热门搜索中心 · 8大知识板块
+      </span>
+      <span class="px-2.5 py-0.5 rounded-full text-xs bg-white/10 text-slate-200 border border-white/15">
+        更新日期：2026-12-12
+      </span>
+    </div>
+    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2.5">
+      2027热门搜索与实用技术指南
+    </h1>
+    <p class="text-sm text-slate-200 leading-relaxed max-w-4xl mb-4">
+      {pageDescription}
+    </p>
+    <p class="text-xs text-amber-200 bg-amber-500/15 border border-amber-400/30 rounded-lg px-3 py-2">
+      透明标注：{hotSearchData.note}
+    </p>
+  </section>
+
+  <!-- 8大板块快速锚点 -->
+  <section class="portal-card p-4">
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+      <h2 class="text-sm font-bold text-ink-primary">8大热门搜索板块直达</h2>
+      <a href="/topics/" class="text-xs text-brand-primary hover:underline">查看原 Q1–Q20 归档索引 →</a>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+      {sections.map((sec, idx) => (
+        <a
+          href={`#${sec.id}`}
+          class="px-3 py-2 rounded-lg bg-surface-muted hover:bg-brand-primary hover:text-white text-xs font-semibold text-ink-primary border border-line transition-colors truncate"
+        >
+          {idx + 1}. {sec.name}
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- 8大热门搜索板块卡片 -->
+  <div class="space-y-6">
+    {sections.map((sec, idx) => {
+      const primaryKws = sec.keywords.filter((k) => k.tier === '一级');
+      const secondaryKws = sec.keywords.filter((k) => k.tier === '二级');
+      const tertiaryKws = sec.keywords.filter((k) => k.tier === '三级');
+
+      return (
+        <section id={sec.id} class="portal-card p-5 sm:p-6 scroll-mt-20">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-3 pb-3 border-b border-line">
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-1">
+                <span class={`w-2 h-5 rounded-full inline-block ${getAccentBar(sec.accent)}`}></span>
+                <span class="text-xs font-mono font-bold text-ink-muted">板块 {idx + 1}</span>
+                <span class="px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200 text-[11px] font-medium">
+                  {sec.badge}
+                </span>
+              </div>
+              <h2 class="text-lg sm:text-xl font-extrabold text-ink-primary">{sec.name}</h2>
+            </div>
+            <a
+              href={sec.moreHref}
+              class="px-3.5 py-1.5 rounded-lg btn-primary text-xs font-semibold shrink-0"
+            >
+              {sec.moreLabel} →
+            </a>
+          </div>
+
+          <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed mb-4">
+            {sec.description}
+          </p>
+
+          <!-- 一级 / 二级 / 三级关键词矩阵 -->
+          <div class="bg-surface-muted/60 rounded-lg p-4 border border-line mb-4 space-y-3">
+            <div>
+              <h3 class="text-xs font-bold text-ink-primary mb-2">核心关键词与三级长尾入口（点击直达真实内容）</h3>
+              <div class="flex flex-wrap gap-2">
+                {primaryKws.map((k) => (
+                  <a
+                    href={k.targetUrl}
+                    title={k.searchIntent}
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-brand-primary text-white text-xs font-bold hover:bg-brand-primary-hover transition-colors"
+                  >
+                    <span>{k.keyword}</span>
+                    <span class="text-[10px] px-1.5 py-0.2 rounded bg-white/20">一级 · {k.contentStatus}</span>
+                  </a>
+                ))}
+                {secondaryKws.map((k) => (
+                  <a
+                    href={k.targetUrl}
+                    title={k.searchIntent}
+                    class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md bg-white text-brand-primary border border-brand-primary/40 text-xs font-semibold hover:bg-brand-primary hover:text-white transition-colors"
+                  >
+                    <span>{k.keyword}</span>
+                    <span class="text-[10px] text-ink-muted">二级</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <span class="text-[11px] font-semibold text-ink-muted block mb-1.5">热门搜索词（三级长尾直达）：</span>
+              <div class="flex flex-wrap gap-1.5">
+                {tertiaryKws.map((k) => (
+                  <a
+                    href={k.targetUrl}
+                    title={k.searchIntent}
+                    class="px-2.5 py-1 rounded text-xs bg-white text-ink-secondary border border-line hover:border-brand-primary hover:text-brand-primary transition-colors"
+                  >
+                    {k.keyword}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <!-- 板块二专属：融入23家机场品牌及其推广链接 -->
+          {sec.id === 'airport-reviews' && (
+            <div class="mb-4 p-4 rounded-lg border border-amber-200 bg-amber-50/30">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                <h3 class="text-sm font-bold text-ink-primary">23家机场独立测评与官方推广入口速查</h3>
+                <span class="text-[11px] text-amber-800">含 rel="nofollow sponsored noopener" · 保留原始邀请码</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2">
+                {rankedServices.map((svc) => (
+                  <div class="flex items-center justify-between gap-2 px-2.5 py-2 rounded bg-white border border-line text-xs">
+                    <div class="min-w-0">
+                      <span class="font-mono font-bold text-brand-primary mr-1">#{svc.rank}</span>
+                      <a href={svc.reviewUrl} class="font-semibold text-ink-primary hover:text-brand-primary hover:underline">
+                        {svc.name}
+                      </a>
+                      <span class="text-[11px] text-ink-muted ml-1">({svc.startingPrice})</span>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <a href={svc.reviewUrl} class="text-[11px] text-brand-primary hover:underline">测评</a>
+                      <a
+                        href={svc.affiliateUrl}
+                        target="_blank"
+                        rel="nofollow sponsored noopener"
+                        class="px-1.5 py-0.5 rounded bg-brand-primary text-white text-[10px] hover:bg-brand-primary-hover"
+                      >
+                        直达
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <!-- 精选文章 -->
+          <div>
+            <h3 class="text-xs font-bold text-ink-primary mb-2">精选实用文章与专题入口</h3>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-2">
+              {sec.featuredArticles.map((art) => (
+                <li>
+                  <a
+                    href={art.href}
+                    class="block p-2.5 rounded-md border border-line bg-white hover:border-brand-primary hover:text-brand-primary text-xs font-medium text-ink-secondary transition-colors"
+                  >
+                    → {art.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      );
+    })}
+  </div>
+</PortalLayout>

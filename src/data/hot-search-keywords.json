@@ -1,0 +1,213 @@
+{
+  "updatedAt": "2026-12-12",
+  "note": "未接入第三方实时搜索趋势 API，所有关键词仅使用“编辑精选”“重点关键词”“近期更新”标注，绝不虚构百度/Google/Bing 搜索量或实时热搜排名。",
+  "sections": [
+    {
+      "id": "airport-guide",
+      "name": "机场推荐与购买指南",
+      "badge": "编辑精选",
+      "accent": "primary",
+      "description": "聚合机场选型框架、固定排行榜、8-15元入门对比、月付周期决策与新手注册订阅完整流程，帮助读者理性筛选并控制试错成本。",
+      "moreHref": "/rankings/",
+      "moreLabel": "查看 23 家固定排行榜",
+      "keywords": [
+        { "keyword": "机场推荐", "tier": "一级", "targetUrl": "/articles/airport-selection-framework-2026/", "searchIntent": "寻找机场选型逻辑与可靠候选清单", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "老司机笔记Q1专题与23家建档库", "needsUpdate": "否" },
+        { "keyword": "机场排行榜", "tier": "二级", "targetUrl": "/rankings/", "searchIntent": "查看固定排序的23家机场横向表格", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "ranking-order.json", "needsUpdate": "否" },
+        { "keyword": "便宜机场推荐", "tier": "二级", "targetUrl": "/articles/budget-airports-8-to-15-yuan-guide/", "searchIntent": "对比8元至15元低门槛月付机场", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "services.json价格区间分析", "needsUpdate": "否" },
+        { "keyword": "新手机场推荐", "tier": "二级", "targetUrl": "/articles/beginner-airport-purchase-checklist/", "searchIntent": "了解新手注册、用码与客户端导入", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q5新手购买指南", "needsUpdate": "否" },
+        { "keyword": "稳定机场推荐", "tier": "二级", "targetUrl": "/articles/evening-peak-stability-and-bgp-entry/", "searchIntent": "评估晚高峰抗拥塞与BGP多线容灾", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Q10稳定性分析", "needsUpdate": "待实测更新" },
+        { "keyword": "机场月付推荐", "tier": "三级", "targetUrl": "/articles/single-month-vs-annual-plan/", "searchIntent": "对比月付与年付资金风险决策", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q5/Q6风控指南", "needsUpdate": "否" },
+        { "keyword": "IEPL机场推荐", "tier": "三级", "targetUrl": "/reviews/shandianshu/", "searchIntent": "查看8元起步IEPL+内网专线主推档案", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "services.json第1名", "needsUpdate": "待实测更新" },
+        { "keyword": "IPLC机场推荐", "tier": "三级", "targetUrl": "/reviews/guangsuyun/", "searchIntent": "查看IPLC专线建档品牌详情", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "services.json IPLC档", "needsUpdate": "待实测更新" },
+        { "keyword": "机场购买教程", "tier": "三级", "targetUrl": "/articles/beginner-airport-purchase-checklist/", "searchIntent": "获取从注册到导入订阅的完整步骤", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q5教程", "needsUpdate": "否" },
+        { "keyword": "机场如何选择", "tier": "三级", "targetUrl": "/articles/airport-selection-framework-2026/", "searchIntent": "掌握线路、协议与预算三维选型法", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q1指南", "needsUpdate": "否" }
+      ],
+      "featuredArticles": [
+        { "title": "2026年机场推荐核心框架：从线路、协议到月付试错的理性选型法", "href": "/articles/airport-selection-framework-2026/" },
+        { "title": "8元至15元/月便宜机场对比：入门档位如何兼顾成本与基础可用性", "href": "/articles/budget-airports-8-to-15-yuan-guide/" },
+        { "title": "新手机场购买全流程指南：从注册、优惠码核销到订阅导入", "href": "/articles/beginner-airport-purchase-checklist/" },
+        { "title": "机场购买周期决策：为什么新老用户都应坚持月付优先", "href": "/articles/single-month-vs-annual-plan/" }
+      ]
+    },
+    {
+      "id": "airport-reviews",
+      "name": "机场品牌与深度测评",
+      "badge": "23家独立档案",
+      "accent": "accent",
+      "description": "整合23家机场独立测评档案、线路价格横向对比、优惠码汇总与测评阅读方法论，明确区分初始建档资料与待实测指标。",
+      "moreHref": "/reviews/",
+      "moreLabel": "浏览全部 23 家独立测评",
+      "keywords": [
+        { "keyword": "机场深度测评", "tier": "一级", "targetUrl": "/reviews/", "searchIntent": "检索23家机场各自独立的深度档案", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "23家测评库", "needsUpdate": "待实测更新" },
+        { "keyword": "机场线路对比", "tier": "二级", "targetUrl": "/articles/iepl-vs-iplc-technical-deep-dive/", "searchIntent": "对比IEPL、IPLC与内网专线差异", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Q7技术文章", "needsUpdate": "否" },
+        { "keyword": "机场稳定性测试", "tier": "二级", "targetUrl": "/articles/how-to-read-airport-reviews/", "searchIntent": "了解如何鉴别真实稳定性与虚假跑分", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q3测评方法论", "needsUpdate": "待实测更新" },
+        { "keyword": "机场协议分析", "tier": "二级", "targetUrl": "/articles/vless-protocol-and-reality-overview/", "searchIntent": "理解23家采用的VLESS协议特性", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Q8协议专题", "needsUpdate": "否" },
+        { "keyword": "机场套餐价格对比", "tier": "三级", "targetUrl": "/articles/price-tiers-8-to-30-comparison/", "searchIntent": "横向对比8元/10元/15元/20元/30元档", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q6价格对比", "needsUpdate": "否" },
+        { "keyword": "机场优惠码", "tier": "三级", "targetUrl": "/rankings/", "searchIntent": "查询各品牌可用优惠码与无码标注", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "services.json", "needsUpdate": "否" },
+        { "keyword": "机场订阅导入", "tier": "三级", "targetUrl": "/software/clash-verge-rev/install/", "searchIntent": "查看订阅URL导入客户端实操步骤", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Clash Verge Rev专题", "needsUpdate": "否" },
+        { "keyword": "机场常见问题", "tier": "三级", "targetUrl": "/methodology/", "searchIntent": "查看固定排名规则与待实测标注说明", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "评测标准文档", "needsUpdate": "否" }
+      ],
+      "featuredArticles": [
+        { "title": "如何正确阅读机场深度测评：区分初始参数与待实测指标", "href": "/articles/how-to-read-airport-reviews/" },
+        { "title": "23家机场价格与套餐梯度横向对比：8元、15元、20元与30元档差异在哪", "href": "/articles/price-tiers-8-to-30-comparison/" },
+        { "title": "闪电鼠深度测评档案（榜单第1名 · 8元/月 · IEPL+内网专线）", "href": "/reviews/shandianshu/" },
+        { "title": "大佬云深度测评档案（榜单第2名 · 8元/月 · IEPL）", "href": "/reviews/dalaoyun/" }
+      ]
+    },
+    {
+      "id": "ai-tools-hot",
+      "name": "AI工具热门搜索",
+      "badge": "41款独立教程",
+      "accent": "secondary",
+      "description": "覆盖对话助手、AI写作办公、绘画生图、AI编程、视频生成、智能体自动化与AI搜索等13大分类，每款工具均提供独立教程页面。",
+      "moreHref": "/ai-tools/",
+      "moreLabel": "进入 AI 工具大全中心",
+      "keywords": [
+        { "keyword": "AI工具推荐", "tier": "一级", "targetUrl": "/ai-tools/", "searchIntent": "浏览按13大场景分类的AI工具导航", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "AI工具大全中心", "needsUpdate": "否" },
+        { "keyword": "免费AI工具", "tier": "二级", "targetUrl": "/ai-tools/deepseek/", "searchIntent": "查找免费可用的深度推理与对话AI", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "DeepSeek教程", "needsUpdate": "否" },
+        { "keyword": "AI写作工具", "tier": "二级", "targetUrl": "/ai-tools/claude/", "searchIntent": "了解长文本结构化写作与Artifacts工作流", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Claude教程", "needsUpdate": "否" },
+        { "keyword": "AI绘画工具", "tier": "二级", "targetUrl": "/ai-tools/midjourney/", "searchIntent": "学习Midjourney与FLUX/SD生图参数", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Midjourney教程", "needsUpdate": "否" },
+        { "keyword": "AI编程工具", "tier": "二级", "targetUrl": "/ai-tools/cursor/", "searchIntent": "对比Cursor、Windsurf与Copilot开发流", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Cursor教程", "needsUpdate": "否" },
+        { "keyword": "AI办公工具", "tier": "三级", "targetUrl": "/ai-tools/notion-ai/", "searchIntent": "使用Notion AI与Gamma提升文档演示效率", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Notion AI教程", "needsUpdate": "否" },
+        { "keyword": "AI视频生成工具", "tier": "三级", "targetUrl": "/ai-tools/kling-ai/", "searchIntent": "查看可灵AI、Runway与Sora视频工具指南", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Kling AI教程", "needsUpdate": "否" },
+        { "keyword": "AI搜索工具", "tier": "三级", "targetUrl": "/ai-tools/perplexity/", "searchIntent": "使用带引用溯源的Perplexity答案引擎", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Perplexity教程", "needsUpdate": "否" },
+        { "keyword": "AI模型对比", "tier": "三级", "targetUrl": "/articles/ai-coding-assistants-comparison/", "searchIntent": "横向对比主流AI开发与对话模型边界", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q18/Q19专题", "needsUpdate": "否" },
+        { "keyword": "AI工具使用教程", "tier": "三级", "targetUrl": "/articles/ai-network-environment-and-ip-hygiene/", "searchIntent": "解决AI工具注册、提示词与网络风控问题", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q19使用教程", "needsUpdate": "否" }
+      ],
+      "featuredArticles": [
+        { "title": "2026 AI 工具全景导航：大语言模型、AI 编程与多模态生产力矩阵", "href": "/articles/ai-tools-landscape-2026/" },
+        { "title": "ChatGPT 完整使用教程：官方入口、核心功能、注册配置与实操案例", "href": "/ai-tools/chatgpt/" },
+        { "title": "Cursor 完整使用教程：Tab 补全、Composer 多文件重构与规则配置", "href": "/ai-tools/cursor/" },
+        { "title": "AI 工具使用教程：如何配置纯净稳定的网络环境避免账号风控", "href": "/articles/ai-network-environment-and-ip-hygiene/" }
+      ]
+    },
+    {
+      "id": "windows-hot",
+      "name": "Windows热门搜索",
+      "badge": "重点关键词",
+      "accent": "primary",
+      "description": "针对 Windows 10/11 桌面用户的命令行代理设置、Winget 官方装机、WSL2 容器部署、安全凭据管理与常见故障排查。",
+      "moreHref": "/software/windows/",
+      "moreLabel": "进入 Windows 软件专区",
+      "keywords": [
+        { "keyword": "Windows软件推荐", "tier": "一级", "targetUrl": "/software/windows/", "searchIntent": "查看全部适配Windows的效率与网络软件", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Windows专区", "needsUpdate": "否" },
+        { "keyword": "Windows 11常见问题", "tier": "二级", "targetUrl": "/articles/windows-essential-productivity-tools/", "searchIntent": "解决Windows装机、搜索与网络排障问题", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Q13专题", "needsUpdate": "否" },
+        { "keyword": "Windows网络设置", "tier": "二级", "targetUrl": "/articles/windows-terminal-proxy-and-git-setup/", "searchIntent": "配置PowerShell、CMD与Git终端代理", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q13专题", "needsUpdate": "否" },
+        { "keyword": "Windows代理配置", "tier": "二级", "targetUrl": "/software/clash-verge-rev/install/", "searchIntent": "在Windows安装Clash Verge Rev并开TUN", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Clash Verge Rev专题", "needsUpdate": "否" },
+        { "keyword": "Windows软件安装", "tier": "三级", "targetUrl": "/software/winget/install/", "searchIntent": "使用微软官方Winget无捆绑安装软件", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Winget专题", "needsUpdate": "否" },
+        { "keyword": "Windows系统优化", "tier": "三级", "targetUrl": "/software/winget/proxy-export/", "searchIntent": "批量导出装机清单与代理加速更新", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Winget专题", "needsUpdate": "否" },
+        { "keyword": "Windows故障排查", "tier": "三级", "targetUrl": "/software/docker-desktop/install/", "searchIntent": "排查WSL2与Docker Desktop启动异常", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Docker Desktop专题", "needsUpdate": "否" },
+        { "keyword": "Windows安全设置", "tier": "三级", "targetUrl": "/software/bitwarden/security-2fa/", "searchIntent": "为Windows浏览器与系统凭据启用2FA", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Bitwarden专题", "needsUpdate": "否" }
+      ],
+      "featuredArticles": [
+        { "title": "Windows 软件教程：PowerShell、CMD 与 Git 命令行代理一键配置", "href": "/articles/windows-terminal-proxy-and-git-setup/" },
+        { "title": "Winget Windows 启用与命令行装机实战", "href": "/software/winget/install/" },
+        { "title": "Clash Verge Rev 下载安装与订阅导入完整教程", "href": "/software/clash-verge-rev/install/" },
+        { "title": "Docker Desktop Windows WSL2 / macOS / Linux 安装指南", "href": "/software/docker-desktop/install/" }
+      ]
+    },
+    {
+      "id": "macos-linux-hot",
+      "name": "macOS与Linux热门搜索",
+      "badge": "近期更新",
+      "accent": "secondary",
+      "description": "汇集 Apple Silicon Mac 效率工具、Homebrew 包管理、Raycast 工作流，以及 Ubuntu/Debian 下 systemd 与 MTR/Curl 排障指南。",
+      "moreHref": "/software/macos/",
+      "moreLabel": "浏览 macOS 与 Linux 专区",
+      "keywords": [
+        { "keyword": "Mac软件推荐", "tier": "一级", "targetUrl": "/software/macos/", "searchIntent": "筛选原生支持Apple Silicon的Mac软件", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "macOS专区", "needsUpdate": "否" },
+        { "keyword": "Homebrew教程", "tier": "二级", "targetUrl": "/software/homebrew/install/", "searchIntent": "在macOS/Linux安装Homebrew并配置PATH", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Homebrew专题", "needsUpdate": "否" },
+        { "keyword": "macOS常见问题", "tier": "二级", "targetUrl": "/articles/macos-homebrew-and-network-clients/", "searchIntent": "解决M系列Mac客户端选型与终端代理", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q14专题", "needsUpdate": "否" },
+        { "keyword": "Mac终端教程", "tier": "三级", "targetUrl": "/software/homebrew/brewfile/", "searchIntent": "用Brewfile迁移Mac开发环境与排错", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Homebrew专题", "needsUpdate": "否" },
+        { "keyword": "Linux网络配置", "tier": "二级", "targetUrl": "/software/linux/", "searchIntent": "查看适配Ubuntu/Debian的Linux网络工具", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Linux专区", "needsUpdate": "否" },
+        { "keyword": "Ubuntu教程", "tier": "三级", "targetUrl": "/articles/linux-systemd-singbox-deployment/", "searchIntent": "在Ubuntu/Debian用systemd托管Sing-box", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q15专题", "needsUpdate": "否" },
+        { "keyword": "Debian教程", "tier": "三级", "targetUrl": "/articles/linux-systemd-singbox-deployment/", "searchIntent": "Debian服务器命令行代理守护配置", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q15专题", "needsUpdate": "否" },
+        { "keyword": "Linux常用命令", "tier": "三级", "targetUrl": "/articles/linux-network-diagnostics-mtr-curl/", "searchIntent": "掌握MTR路由追踪与Curl分段计时命令", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q15专题", "needsUpdate": "否" },
+        { "keyword": "Linux故障排查", "tier": "三级", "targetUrl": "/software/termius/snippets-troubleshooting/", "searchIntent": "排查SSH连接超时与服务器链路丢包", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Termius专题", "needsUpdate": "否" }
+      ],
+      "featuredArticles": [
+        { "title": "macOS 软件教程：Homebrew 环境搭建与 Apple Silicon 网络客户端选型", "href": "/articles/macos-homebrew-and-network-clients/" },
+        { "title": "Raycast 安装与高效键盘流基础配置", "href": "/software/raycast/install/" },
+        { "title": "Linux 软件教程：Ubuntu/Debian 下部署 Sing-box 与 Systemd 守护进程", "href": "/articles/linux-systemd-singbox-deployment/" },
+        { "title": "Linux 网络排障实战：MTR 路由追踪、Curl 计时与端口连通性测试", "href": "/articles/linux-network-diagnostics-mtr-curl/" }
+      ]
+    },
+    {
+      "id": "mobile-hot",
+      "name": "手机与移动设备热门搜索",
+      "badge": "三端覆盖",
+      "accent": "accent",
+      "description": "覆盖 iPhone (iOS)、Android 手机与 iPad (iPadOS) 三大移动平台的应用选型、按需连接省电、分应用白名单及跨端文件互传。",
+      "moreHref": "/software/ios/",
+      "moreLabel": "浏览 iOS / Android / iPadOS 专区",
+      "keywords": [
+        { "keyword": "iOS软件推荐", "tier": "一级", "targetUrl": "/software/ios/", "searchIntent": "查看经过核实的iPhone适用软件专题", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "iOS专区", "needsUpdate": "否" },
+        { "keyword": "Android软件推荐", "tier": "一级", "targetUrl": "/software/android/", "searchIntent": "查看经过核实的安卓开源工具专题", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Android专区", "needsUpdate": "否" },
+        { "keyword": "iPad软件推荐", "tier": "二级", "targetUrl": "/software/ipados/", "searchIntent": "筛选适配iPadOS分屏与键盘的软件", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "iPadOS专区", "needsUpdate": "否" },
+        { "keyword": "安卓代理配置", "tier": "二级", "targetUrl": "/articles/android-clash-meta-v2rayng-guide/", "searchIntent": "学习CMFA与v2rayNG安装及分应用代理", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Q17专题", "needsUpdate": "否" },
+        { "keyword": "iPhone网络设置", "tier": "二级", "targetUrl": "/articles/ios-clients-shadowrocket-singbox-guide/", "searchIntent": "对比Shadowrocket、Stash与SFI配置要点", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Q16专题", "needsUpdate": "否" },
+        { "keyword": "Android常见问题", "tier": "三级", "targetUrl": "/articles/android-battery-whitelist-keepalive/", "searchIntent": "解决国产ROM锁屏杀后台导致断流", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q17保活指南", "needsUpdate": "否" },
+        { "keyword": "手机网络优化", "tier": "三级", "targetUrl": "/articles/ios-on-demand-and-battery-tips/", "searchIntent": "优化iOS按需连接与移动端续航表现", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q16进阶技巧", "needsUpdate": "否" },
+        { "keyword": "移动端客户端教程", "tier": "三级", "targetUrl": "/software/localsend/install/", "searchIntent": "实现手机平板与电脑局域网高速互传", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "LocalSend专题", "needsUpdate": "否" }
+      ],
+      "featuredArticles": [
+        { "title": "iOS 应用教程：Shadowrocket、Stash 与 Sing-box (SFI) 选型与基础配置", "href": "/articles/ios-clients-shadowrocket-singbox-guide/" },
+        { "title": "Android 应用教程：Clash Meta for Android 与 v2rayNG 安装及分应用代理", "href": "/articles/android-clash-meta-v2rayng-guide/" },
+        { "title": "Android 进阶：解决国产 ROM 后台杀代理进程与通知栏常驻技巧", "href": "/articles/android-battery-whitelist-keepalive/" },
+        { "title": "iPadOS 平台适用软件专题与教程汇总", "href": "/software/ipados/" }
+      ]
+    },
+    {
+      "id": "proxy-clients-hot",
+      "name": "代理软件与客户端教程",
+      "badge": "独立专题专栏",
+      "accent": "primary",
+      "description": "严格遵循“一软件一独立专题”架构，直达 Clash Verge Rev、Clash Meta、Sing-box、Shadowrocket、Stash、v2rayNG 与 Hiddify 专属专栏。",
+      "moreHref": "/software/",
+      "moreLabel": "进入软件专题矩阵",
+      "keywords": [
+        { "keyword": "Clash Verge Rev教程", "tier": "一级", "targetUrl": "/software/clash-verge-rev/", "searchIntent": "进入Clash Verge Rev独立专题学习安装与规则", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Clash Verge Rev专题", "needsUpdate": "否" },
+        { "keyword": "Clash Meta教程", "tier": "二级", "targetUrl": "/software/clash-meta/", "searchIntent": "进入Clash Meta Android独立专题", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Clash Meta专题", "needsUpdate": "否" },
+        { "keyword": "Sing-box教程", "tier": "二级", "targetUrl": "/software/sing-box/", "searchIntent": "进入Sing-box全平台独立专题", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Sing-box专题", "needsUpdate": "否" },
+        { "keyword": "Shadowrocket教程", "tier": "二级", "targetUrl": "/software/shadowrocket/", "searchIntent": "进入Shadowrocket iOS/iPadOS独立专题", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Shadowrocket专题", "needsUpdate": "否" },
+        { "keyword": "Mihomo教程", "tier": "三级", "targetUrl": "/articles/clash-mihomo-quickstart-guide/", "searchIntent": "掌握Mihomo内核订阅导入与TUN模式", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q11专题", "needsUpdate": "否" },
+        { "keyword": "代理订阅导入", "tier": "三级", "targetUrl": "/software/shadowrocket/install/", "searchIntent": "学习客户端扫码或URL导入订阅", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Shadowrocket专题", "needsUpdate": "否" },
+        { "keyword": "代理规则配置", "tier": "三级", "targetUrl": "/software/clash-verge-rev/rules/", "searchIntent": "配置国内外分流与Rule-Providers规则", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Clash Verge Rev专题", "needsUpdate": "否" },
+        { "keyword": "代理连接失败", "tier": "三级", "targetUrl": "/articles/clash-troubleshooting-common-errors/", "searchIntent": "排查端口冲突、系统时间偏差与节点超时", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q11排错指南", "needsUpdate": "否" },
+        { "keyword": "客户端常见问题", "tier": "三级", "targetUrl": "/software/hiddify/troubleshooting/", "searchIntent": "解决客户端分流失效与连接超时问题", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Hiddify专题", "needsUpdate": "否" }
+      ],
+      "featuredArticles": [
+        { "title": "Clash Verge Rev 独立专题：桌面端安装、订阅导入与规则覆写", "href": "/software/clash-verge-rev/" },
+        { "title": "Sing-box 独立专题：全六大平台客户端与 SRS 二进制规则集", "href": "/software/sing-box/" },
+        { "title": "Shadowrocket (小火箭) 独立专题：iOS/iPadOS 按需连接与模块", "href": "/software/shadowrocket/" },
+        { "title": "Clash Meta (Android) 独立专题：分应用白名单与后台保活", "href": "/software/clash-meta/" }
+      ]
+    },
+    {
+      "id": "network-vpn-hot",
+      "name": "网络技术与VPN指南",
+      "badge": "技术百科",
+      "accent": "secondary",
+      "description": "系统梳理 IEPL/IPLC 专线原理、VLESS/Reality/Hysteria2 协议对比、DNS 加密与 Fake-IP、TCP BBR 及数字隐私防护。",
+      "moreHref": "/categories/网络技术/",
+      "moreLabel": "浏览全部网络技术文章",
+      "keywords": [
+        { "keyword": "IEPL与IPLC区别", "tier": "一级", "targetUrl": "/articles/iepl-vs-iplc-technical-deep-dive/", "searchIntent": "深入理解二层以太网专线与私有租用链路差异", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q7核心科普", "needsUpdate": "否" },
+        { "keyword": "VLESS协议", "tier": "二级", "targetUrl": "/articles/vless-protocol-and-reality-overview/", "searchIntent": "了解VLESS无状态轻量设计与Reality机制", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Q8核心科普", "needsUpdate": "否" },
+        { "keyword": "网络延迟", "tier": "二级", "targetUrl": "/articles/understanding-latency-ping-and-jitter/", "searchIntent": "区分ICMP Ping、TCP Ping与URL Test真延迟", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q9延迟科普", "needsUpdate": "否" },
+        { "keyword": "节点速度", "tier": "二级", "targetUrl": "/articles/tcp-bbr-and-throughput-optimization/", "searchIntent": "理解BBR拥塞控制如何提升高延迟单线程速率", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q20网络优化", "needsUpdate": "否" },
+        { "keyword": "DNS设置", "tier": "三级", "targetUrl": "/articles/dns-encryption-doh-dot-guide/", "searchIntent": "配置DoH/DoT加密DNS与Fake-IP防泄露", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q20 DNS实战", "needsUpdate": "否" },
+        { "keyword": "VPN使用指南", "tier": "三级", "targetUrl": "/software/tailscale/", "searchIntent": "使用基于WireGuard的Tailscale零配置组网", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Tailscale专题", "needsUpdate": "否" },
+        { "keyword": "网络故障排查", "tier": "三级", "targetUrl": "/articles/linux-network-diagnostics-mtr-curl/", "searchIntent": "利用MTR与Curl精准定位链路丢包节点", "contentStatus": "近期更新", "lastUpdated": "2026-12-12", "source": "Q15/Q20排障", "needsUpdate": "否" },
+        { "keyword": "跨境网络技术", "tier": "三级", "targetUrl": "/articles/iepl-inner-network-routing-guide/", "searchIntent": "解析国内多线BGP入口与内网专线协同", "contentStatus": "编辑精选", "lastUpdated": "2026-12-12", "source": "Q7内网专线", "needsUpdate": "否" },
+        { "keyword": "网络安全与隐私", "tier": "三级", "targetUrl": "/software/bitwarden/", "searchIntent": "建立独立强密码、Passkey与凭据隔离习惯", "contentStatus": "重点关键词", "lastUpdated": "2026-12-12", "source": "Bitwarden专题", "needsUpdate": "否" }
+      ],
+      "featuredArticles": [
+        { "title": "IEPL 与 IPLC 专线技术深度解析：二层以太网与私有租用链路的区别", "href": "/articles/iepl-vs-iplc-technical-deep-dive/" },
+        { "title": "VLESS 协议原理解析：为什么现代机场普遍转向 VLESS 技术栈", "href": "/articles/vless-protocol-and-reality-overview/" },
+        { "title": "DNS 加密实战：DoH、DoT 与 Fake-IP 在分流架构中的作用", "href": "/articles/dns-encryption-doh-dot-guide/" },
+        { "title": "代理协议横向对比：VLESS、Trojan 与 Hysteria2 各自的适用场景", "href": "/articles/vless-vs-trojan-vs-hysteria2/" }
+      ]
+    }
+  ]
+}

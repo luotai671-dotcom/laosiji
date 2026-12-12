@@ -1,0 +1,308 @@
+[
+  {
+    "id": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "group": "网络与代理软件",
+    "legacyArticleSlug": "clash-verge-rev",
+    "officialUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "unsupportedPlatforms": ["iOS", "Android", "iPadOS"],
+    "versionNote": "以 GitHub Releases 官方最新稳定版为准（动态版本号待实时核实）",
+    "description": "基于 Tauri 与 Rust 构建的桌面端开源网络代理客户端，内置 Mihomo（Clash Meta）内核，支持 VLESS、TUN 虚拟网卡模式与规则覆写脚本。",
+    "coreFeatures": ["Mihomo 内核与 VLESS/Reality 支持", "TUN 虚拟网卡接管终端流量", "JavaScript/YAML 全局覆写脚本", "多订阅配置与自动测速策略组"],
+    "keywords": {
+      "primary": "Clash Verge Rev教程",
+      "secondary": ["Clash Verge Rev安装", "Clash Verge Rev订阅", "Clash Verge Rev规则"],
+      "tertiary": ["Windows安装Clash Verge Rev", "macOS导入订阅教程", "Clash Verge Rev规则不生效怎么办"]
+    }
+  },
+  {
+    "id": "clash-meta",
+    "name": "Clash Meta (Android)",
+    "group": "网络与代理软件",
+    "legacyArticleSlug": "clash-meta-for-android",
+    "officialUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "platforms": ["Android"],
+    "unsupportedPlatforms": ["Windows", "macOS", "Linux", "iOS", "iPadOS"],
+    "versionNote": "以 MetaCubeX/ClashMetaForAndroid Releases 最新版本为准",
+    "description": "Android 平台基于 Mihomo 内核的开源网络代理客户端，支持 VLESS、分应用代理白名单、局域网共享与自动测速。",
+    "coreFeatures": ["Mihomo 内核完整兼容 VLESS", "分应用代理白名单/黑名单", "局域网 HTTP/SOCKS5 共享", "定时自动更新订阅配置"],
+    "keywords": {
+      "primary": "Clash Meta Android教程",
+      "secondary": ["Clash Meta下载安装", "Clash Meta分应用代理", "Clash Meta配置订阅"],
+      "tertiary": ["安卓Clash Meta怎么设置白名单", "Clash Meta后台断流怎么解决"]
+    }
+  },
+  {
+    "id": "sing-box",
+    "name": "Sing-box",
+    "group": "网络与代理软件",
+    "legacyArticleSlug": "sing-box-official",
+    "officialUrl": "https://sing-box.sagernet.org/",
+    "platforms": ["Windows", "macOS", "Linux", "iOS", "Android", "iPadOS"],
+    "unsupportedPlatforms": [],
+    "versionNote": "以 SagerNet 官方文档与 App Store/GitHub Releases 最新版为准",
+    "description": "新一代通用开源代理平台，覆盖 Windows、macOS、Linux、iOS、Android 与 iPadOS 全六大系统，支持 .srs 二进制规则集与 VLESS/Reality。",
+    "coreFeatures": ["全六大平台统一 JSON 配置架构", "高性能 .srs 二进制规则集", "原生支持 VLESS/Reality/Hysteria2", "低内存占用适合移动端与软路由"],
+    "keywords": {
+      "primary": "Sing-box使用教程",
+      "secondary": ["Sing-box全平台安装", "Sing-box JSON配置", "Sing-box SRS规则"],
+      "tertiary": ["iOS SFI与macOS SFM配置同步", "Sing-box DNS分流不生效排查"]
+    }
+  },
+  {
+    "id": "shadowrocket",
+    "name": "Shadowrocket (小火箭)",
+    "group": "网络与代理软件",
+    "legacyArticleSlug": "shadowrocket",
+    "officialUrl": "https://apps.apple.com/app/shadowrocket/id932747118",
+    "platforms": ["iOS", "iPadOS"],
+    "unsupportedPlatforms": ["Windows", "macOS", "Linux", "Android"],
+    "versionNote": "以海外区 App Store 页面实时版本与买断价格为准",
+    "description": "iOS 与 iPadOS 平台轻量级网络代理工具，支持 VLESS、按需连接（On-Demand）、模块化分流规则与本地脚本扩展。",
+    "coreFeatures": ["完整支持 VLESS/Trojan/VMess", "Wi-Fi 与蜂窝切换按需自动连接", "支持远程规则集与去广告模块", "低功耗后台运行"],
+    "keywords": {
+      "primary": "Shadowrocket教程",
+      "secondary": ["小火箭iOS下载", "Shadowrocket按需连接", "Shadowrocket规则配置"],
+      "tertiary": ["iPhone小火箭怎么导入订阅", "Shadowrocket切换WiFi断流怎么办"]
+    }
+  },
+  {
+    "id": "stash",
+    "name": "Stash",
+    "group": "网络与代理软件",
+    "legacyArticleSlug": "stash-ios-macos",
+    "officialUrl": "https://stash.ws/",
+    "platforms": ["macOS", "iOS", "iPadOS"],
+    "unsupportedPlatforms": ["Windows", "Linux", "Android"],
+    "versionNote": "以 Stash 官网及 App Store 页面最新版本号为准",
+    "description": "专为苹果生态（iOS、iPadOS、macOS）打造的 Clash 规则兼容客户端，支持 iCloud 配置同步、DoH/DoQ 加密 DNS 与脚本覆写。",
+    "coreFeatures": ["Clash YAML 订阅原生兼容", "iPhone/iPad/Mac iCloud 无缝同步", "内置 DoH/DoQ 与 Fake-IP 引擎", "可视化流量监控与请求日志"],
+    "keywords": {
+      "primary": "Stash使用教程",
+      "secondary": ["Stash iOS配置", "Stash macOS同步", "Stash脚本覆写"],
+      "tertiary": ["Stash如何开启iCloud配置同步", "Stash DNS解析慢排查"]
+    }
+  },
+  {
+    "id": "v2rayng",
+    "name": "v2rayNG",
+    "group": "网络与代理软件",
+    "legacyArticleSlug": "v2rayng",
+    "officialUrl": "https://github.com/2dust/v2rayNG",
+    "platforms": ["Android"],
+    "unsupportedPlatforms": ["Windows", "macOS", "Linux", "iOS", "iPadOS"],
+    "versionNote": "以 2dust/v2rayNG GitHub Releases 最新版本为准",
+    "description": "Android 端基于 Xray-core 内核的轻量开源客户端，支持 VLESS/Reality、扫码导入、绕过大陆路由与分应用代理。",
+    "coreFeatures": ["Xray-core 原生 VLESS/Reality 支持", "极低内存与电量消耗", "内置绕过局域网与大陆地址路由", "支持自定义路由规则与局域网共享"],
+    "keywords": {
+      "primary": "v2rayNG使用教程",
+      "secondary": ["v2rayNG官方下载", "v2rayNG订阅导入", "v2rayNG分应用代理"],
+      "tertiary": ["安卓v2rayNG绕过大陆怎么设置", "v2rayNG锁屏断网怎么解决"]
+    }
+  },
+  {
+    "id": "hiddify",
+    "name": "Hiddify",
+    "group": "网络与代理软件",
+    "legacyArticleSlug": "hiddify-app",
+    "officialUrl": "https://github.com/hiddify/hiddify-app",
+    "platforms": ["Windows", "macOS", "Linux", "iOS", "Android", "iPadOS"],
+    "unsupportedPlatforms": [],
+    "versionNote": "以 hiddify/hiddify-app GitHub Releases 最新版本为准",
+    "description": "基于 Sing-box 内核的跨全六大平台开源代理客户端，界面简洁易上手，支持多格式订阅自动识别与地区分流。",
+    "coreFeatures": ["全六大平台开箱即用", "自动兼容 Clash 与 Sing-box 订阅", "一键选择中国地区分流预设", "支持系统代理与 TUN 模式"],
+    "keywords": {
+      "primary": "Hiddify使用教程",
+      "secondary": ["Hiddify全平台下载", "Hiddify订阅导入", "Hiddify TUN模式"],
+      "tertiary": ["Hiddify怎么设置国内直连", "Hiddify连接超时排查"]
+    }
+  },
+  {
+    "id": "tailscale",
+    "name": "Tailscale",
+    "group": "网络与代理软件",
+    "legacyArticleSlug": "tailscale",
+    "officialUrl": "https://tailscale.com/",
+    "platforms": ["Windows", "macOS", "Linux", "iOS", "Android", "iPadOS"],
+    "unsupportedPlatforms": [],
+    "versionNote": "以 Tailscale 官网下载页及各平台应用商店版本为准",
+    "description": "基于 WireGuard 的零配置 Mesh 内网穿透与安全组网工具，无需公网 IP 即可安全互联家庭 NAS、公司开发机与移动设备。",
+    "coreFeatures": ["基于 WireGuard 端到端加密", "NAT 穿透与 DERP 中继容灾", "ACL 细粒度访问控制列表", "支持 Exit Node 与子网路由"],
+    "keywords": {
+      "primary": "Tailscale使用教程",
+      "secondary": ["Tailscale内网穿透", "Tailscale子网路由", "Tailscale Exit Node"],
+      "tertiary": ["没有公网IP怎么用Tailscale连NAS", "Tailscale打洞失败中继慢优化"]
+    }
+  },
+  {
+    "id": "bitwarden",
+    "name": "Bitwarden",
+    "group": "安全与隐私软件",
+    "legacyArticleSlug": "bitwarden",
+    "officialUrl": "https://bitwarden.com/",
+    "platforms": ["Windows", "macOS", "Linux", "iOS", "Android", "iPadOS"],
+    "unsupportedPlatforms": [],
+    "versionNote": "以 Bitwarden 官网及浏览器扩展商店最新版本为准",
+    "description": "开源、端到端加密的跨平台密码管理器，覆盖六大操作系统及主流浏览器扩展，支持随机强密码生成、Passkey 与自托管。",
+    "coreFeatures": ["零知识端到端加密同步", "跨设备自动填充与通行密钥 Passkey", "随机强密码与安全笔记保管", "支持 Vaultwarden 开源自托管"],
+    "keywords": {
+      "primary": "Bitwarden使用教程",
+      "secondary": ["Bitwarden全平台安装", "Bitwarden浏览器扩展", "Bitwarden密码安全"],
+      "tertiary": ["Bitwarden怎么配置自动填充", "Bitwarden两步验证与紧急恢复"]
+    }
+  },
+  {
+    "id": "homebrew",
+    "name": "Homebrew",
+    "group": "系统与效率软件",
+    "legacyArticleSlug": "homebrew",
+    "officialUrl": "https://brew.sh/",
+    "platforms": ["macOS", "Linux"],
+    "unsupportedPlatforms": ["Windows", "iOS", "Android", "iPadOS"],
+    "versionNote": "以 brew.sh 官方仓库最新稳定版本为准",
+    "description": "macOS 与 Linux 平台最核心的开源包管理器，支持一条命令安装、更新与管理 CLI 工具及 macOS 图形化应用（Cask）。",
+    "coreFeatures": ["Formula CLI 与 Cask 图形应用双支持", "Apple Silicon 原生 /opt/homebrew 隔离", "Brewfile 装机清单一键导出恢复", "无捆绑纯净开源软件源"],
+    "keywords": {
+      "primary": "Homebrew使用教程",
+      "secondary": ["macOS安装Homebrew", "Homebrew常用命令", "Homebrew换源与代理"],
+      "tertiary": ["Apple Silicon Mac怎么配置brew PATH", "Homebrew下载卡顿排查"]
+    }
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "group": "系统与效率软件",
+    "legacyArticleSlug": "obsidian",
+    "officialUrl": "https://obsidian.md/",
+    "platforms": ["Windows", "macOS", "Linux", "iOS", "Android", "iPadOS"],
+    "unsupportedPlatforms": [],
+    "versionNote": "以 obsidian.md 官方下载页最新版本号为准",
+    "description": "基于纯本地 Markdown 文件的双向链接知识库软件，覆盖全六大平台，支持知识图谱、Canvas 白板与千余款社区插件。",
+    "coreFeatures": ["纯本地 Markdown 仓库防锁定", "双向链接与知识图谱可视化", "Canvas 无限画布白板", "支持 Git/iCloud/WebDAV 多端同步"],
+    "keywords": {
+      "primary": "Obsidian使用教程",
+      "secondary": ["Obsidian安装与建库", "Obsidian多端同步", "Obsidian常用插件"],
+      "tertiary": ["Obsidian怎么用Git备份笔记", "Obsidian插件安装失败排查"]
+    }
+  },
+  {
+    "id": "raycast",
+    "name": "Raycast",
+    "group": "系统与效率软件",
+    "legacyArticleSlug": "raycast",
+    "officialUrl": "https://www.raycast.com/",
+    "platforms": ["macOS", "iOS"],
+    "unsupportedPlatforms": ["Linux", "Android", "iPadOS"],
+    "versionNote": "macOS 为主力稳定版，iOS 提供伴侣端；Windows 版以官网实时发布状态为准",
+    "description": "macOS 平台高效键盘流启动器，集成应用搜索、剪贴板历史、窗口分屏管理、快捷指令与千款社区扩展。",
+    "coreFeatures": ["极速全局启动与计算器", "无限剪贴板历史检索", "原生快捷键窗口分屏管理", "自定义脚本命令与扩展商店"],
+    "keywords": {
+      "primary": "Raycast使用教程",
+      "secondary": ["Raycast替代Spotlight", "Raycast窗口管理", "Raycast常用扩展"],
+      "tertiary": ["Mac怎么设置Raycast剪贴板快捷键", "Raycast脚本命令怎么写"]
+    }
+  },
+  {
+    "id": "localsend",
+    "name": "LocalSend",
+    "group": "系统与效率软件",
+    "legacyArticleSlug": "local-send",
+    "officialUrl": "https://localsend.org/",
+    "platforms": ["Windows", "macOS", "Linux", "iOS", "Android", "iPadOS"],
+    "unsupportedPlatforms": [],
+    "versionNote": "以 localsend.org 与各应用商店最新版本为准",
+    "description": "开源跨平台局域网文件互传工具，覆盖全六大系统，无需互联网与登录账号即可在电脑、手机和平板间加密直传大文件。",
+    "coreFeatures": ["局域网 HTTPS 加密点对点传输", "全六大平台互通无体积限制", "支持文件夹、原图与文本剪贴板", "零广告零云端中转隐私安全"],
+    "keywords": {
+      "primary": "LocalSend使用教程",
+      "secondary": ["LocalSend局域网互传", "LocalSend多端下载", "LocalSend隐私安全"],
+      "tertiary": ["Windows和iPad怎么用LocalSend传文件", "LocalSend搜不到设备怎么解决"]
+    }
+  },
+  {
+    "id": "winget",
+    "name": "Winget",
+    "group": "系统与效率软件",
+    "legacyArticleSlug": "winget",
+    "officialUrl": "https://learn.microsoft.com/zh-cn/windows/package-manager/winget/",
+    "platforms": ["Windows"],
+    "unsupportedPlatforms": ["macOS", "Linux", "iOS", "Android", "iPadOS"],
+    "versionNote": "随 Windows 10/11 App Installer 同步更新",
+    "description": "微软官方 Windows 命令行包管理器，直接从官方校验源搜索、安装、升级与批量导出恢复装机软件清单。",
+    "coreFeatures": ["微软官方校验源无捆绑广告", "一键批量升级全部已安装软件", "export/import 装机清单迁移", "支持静默安装与代理配置"],
+    "keywords": {
+      "primary": "Winget使用教程",
+      "secondary": ["Windows Winget装机", "Winget常用命令", "Winget批量导出恢复"],
+      "tertiary": ["Winget下载慢怎么走代理", "Winget提示源更新失败排查"]
+    }
+  },
+  {
+    "id": "docker-desktop",
+    "name": "Docker Desktop",
+    "group": "开发与运维软件",
+    "legacyArticleSlug": "docker-desktop",
+    "officialUrl": "https://www.docker.com/products/docker-desktop/",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "unsupportedPlatforms": ["iOS", "Android", "iPadOS"],
+    "versionNote": "以 Docker 官方 Release Notes 最新稳定版为准",
+    "description": "跨 Windows（WSL2）、macOS 与 Linux 桌面的容器化开发环境，集成 Docker Engine、Compose 与可视化资源监控面板。",
+    "coreFeatures": ["Windows WSL2 后端与 Mac VirtioFS 加速", "Docker Compose 一键编排多容器", "Volume 持久化卷与网络隔离", "可视化容器日志与镜像清理"],
+    "keywords": {
+      "primary": "Docker Desktop教程",
+      "secondary": ["Docker Desktop安装", "Docker Compose配置", "Docker数据持久化"],
+      "tertiary": ["Windows开启WSL2安装Docker Desktop", "Docker拉取镜像超时网络配置"]
+    }
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "group": "开发与运维软件",
+    "legacyArticleSlug": "git-cli",
+    "officialUrl": "https://git-scm.com/",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "unsupportedPlatforms": ["iOS", "Android", "iPadOS"],
+    "versionNote": "以 git-scm.com 官方最新发行版本为准",
+    "description": "全球标准的分布式版本控制系统，支持 Windows、macOS 与 Linux，涵盖分支协作、SSH 密钥认证与终端代理加速。",
+    "coreFeatures": ["分布式本地提交与分支合并", "Ed25519 SSH 密钥免密推送", "git rebase 与冲突解决工作流", "支持 HTTP/SOCKS5 代理配置"],
+    "keywords": {
+      "primary": "Git使用教程",
+      "secondary": ["Git全平台安装", "Git SSH密钥配置", "Git代理设置"],
+      "tertiary": ["git clone超时怎么设置代理", "Git合并冲突怎么安全回滚"]
+    }
+  },
+  {
+    "id": "vscode",
+    "name": "Visual Studio Code",
+    "group": "开发与运维软件",
+    "legacyArticleSlug": "vscode",
+    "officialUrl": "https://code.visualstudio.com/",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "unsupportedPlatforms": ["iOS", "Android", "iPadOS"],
+    "versionNote": "以 code.visualstudio.com 月度稳定更新版为准",
+    "description": "微软开源的跨平台轻量级代码编辑器，支持 Remote-SSH 远程开发、Dev Containers、Git 集成与海量语言扩展。",
+    "coreFeatures": ["Remote-SSH 直连远程 Linux 开发", "Settings Sync 跨电脑同步配置", "内置终端与断点调试器", "支持 GitHub Copilot 等 AI 扩展"],
+    "keywords": {
+      "primary": "VS Code使用教程",
+      "secondary": ["VS Code安装配置", "VS Code Remote-SSH", "VS Code效率快捷键"],
+      "tertiary": ["VS Code怎么连接远程服务器开发", "VS Code插件安装超时排查"]
+    }
+  },
+  {
+    "id": "termius",
+    "name": "Termius",
+    "group": "开发与运维软件",
+    "legacyArticleSlug": "termius",
+    "officialUrl": "https://termius.com/",
+    "platforms": ["Windows", "macOS", "Linux", "iOS", "Android", "iPadOS"],
+    "unsupportedPlatforms": [],
+    "versionNote": "以 termius.com 官方下载页及应用商店版本为准",
+    "description": "覆盖全六大系统的现代化 SSH/Mosh 终端客户端，支持加密主机同步、Ed25519 密钥库、命令片段与移动端外接键盘优化。",
+    "coreFeatures": ["全六大平台 SSH/Mosh 统一体验", "主机分组与密钥集中管理", "Snippets 常用运维命令一键触发", "iPadOS 外接键盘快捷键适配"],
+    "keywords": {
+      "primary": "Termius使用教程",
+      "secondary": ["Termius SSH配置", "Termius密钥登录", "Termius多端同步"],
+      "tertiary": ["iPad怎么用Termius连接Linux服务器", "Termius SSH连接超时排查"]
+    }
+  }
+]

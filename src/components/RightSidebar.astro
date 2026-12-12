@@ -1,0 +1,179 @@
+---
+import { getCollection } from 'astro:content';
+import { getRankedServices } from '../lib/services';
+import { SITE_CONFIG } from '../lib/site';
+
+const allArticles = await getCollection('articles');
+const rankedServices = getRankedServices();
+
+const sortedArticles = [...allArticles].sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const popularArticles = sortedArticles.filter((a) => a.data.popular).slice(0, 5);
+const latestAiArticles = sortedArticles.filter((a) => a.data.category === 'AI工具').slice(0, 4);
+const latestArticles = sortedArticles.slice(0, 5);
+const networkArticles = sortedArticles.filter((a) => a.data.category === '网络技术').slice(0, 4);
+
+const faqLinks = [
+  { label: '新手如何选择第一家机场？', href: '/topics/q5-beginner-buying-guide/' },
+  { label: 'IEPL 与 IPLC 线路有什么区别？', href: '/topics/q7-iepl-iplc-lines/' },
+  { label: '为什么部分测评显示“待实测”？', href: '/rankings/' },
+  { label: 'VLESS 协议需要用什么客户端？', href: '/topics/q11-clash-tutorials/' },
+];
+---
+
+<aside aria-label="右侧信息栏" class="space-y-4">
+  <!-- 热门文章 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-3 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-brand-accent inline-block"></span>
+      热门文章
+    </h2>
+    <ul class="space-y-2">
+      {popularArticles.map((post, idx) => (
+        <li>
+          <a
+            href={`/articles/${post.id}/`}
+            class="flex items-start gap-2 text-xs text-ink-secondary hover:text-brand-primary transition-colors group"
+          >
+            <span class={`shrink-0 w-5 h-5 rounded text-[11px] font-bold flex items-center justify-center ${
+              idx < 3 ? 'bg-brand-primary text-white' : 'bg-surface-muted text-ink-muted'
+            }`}>
+              {idx + 1}
+            </span>
+            <span class="leading-snug group-hover:underline">{post.data.title}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 23家机场速览 -->
+  <section class="portal-card p-4">
+    <div class="flex items-center justify-between mb-3">
+      <h2 class="text-sm font-bold text-ink-primary flex items-center gap-2">
+        <span class="w-1.5 h-4 rounded-full bg-brand-primary inline-block"></span>
+        23家机场速览
+      </h2>
+      <a href="/rankings/" class="text-[11px] text-brand-primary hover:underline">完整榜单 →</a>
+    </div>
+    <div class="max-h-80 overflow-y-auto pr-1 space-y-1.5">
+      {rankedServices.map((svc) => (
+        <div class="flex items-center justify-between gap-2 px-2 py-1.5 rounded bg-surface-muted/70 border border-line/70 text-xs">
+          <div class="flex items-center gap-1.5 min-w-0">
+            <span class={`shrink-0 w-5 h-5 rounded text-[10px] font-bold flex items-center justify-center ${
+              svc.rank === 1
+                ? 'bg-brand-accent text-white'
+                : svc.rank === 2
+                  ? 'bg-brand-primary text-white'
+                  : 'bg-white text-ink-secondary border border-line'
+            }`}>
+              {svc.rank}
+            </span>
+            <a href={svc.reviewUrl} class="font-medium text-ink-primary hover:text-brand-primary truncate">
+              {svc.name}
+            </a>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <span class="text-[11px] text-ink-muted">{svc.startingPrice}</span>
+            <a
+              href={svc.affiliateUrl}
+              target="_blank"
+              rel="nofollow sponsored noopener"
+              class="px-1.5 py-0.5 rounded bg-brand-primary/10 text-brand-primary hover:bg-brand-primary hover:text-white text-[10px] font-medium transition-colors"
+            >
+              直达
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- 最新AI工具 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-3 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-brand-secondary inline-block"></span>
+      最新AI工具
+    </h2>
+    <ul class="space-y-2">
+      {latestAiArticles.map((post) => (
+        <li>
+          <a href={`/articles/${post.id}/`} class="block text-xs text-ink-secondary hover:text-brand-primary leading-snug">
+            · {post.data.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 最新发布内容 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-3 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-brand-primary inline-block"></span>
+      最新发布内容
+    </h2>
+    <ul class="space-y-2">
+      {latestArticles.map((post) => (
+        <li class="flex items-start justify-between gap-2 text-xs">
+          <a href={`/articles/${post.id}/`} class="text-ink-secondary hover:text-brand-primary leading-snug">
+            {post.data.title}
+          </a>
+          <span class="shrink-0 text-[11px] text-ink-muted font-mono">
+            {post.data.pubDate.toISOString().slice(5, 10)}
+          </span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 网络技术知识 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-3 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-brand-secondary inline-block"></span>
+      网络技术知识
+    </h2>
+    <ul class="space-y-2">
+      {networkArticles.map((post) => (
+        <li>
+          <a href={`/articles/${post.id}/`} class="block text-xs text-ink-secondary hover:text-brand-primary leading-snug">
+            · {post.data.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-3 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-brand-accent inline-block"></span>
+      常见问题
+    </h2>
+    <ul class="space-y-2">
+      {faqLinks.map((item) => (
+        <li>
+          <a href={item.href} class="block text-xs text-ink-secondary hover:text-brand-primary leading-snug">
+            ? {item.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 内容更新信息 -->
+  <section class="portal-card p-4 bg-surface-muted/60">
+    <h2 class="text-sm font-bold text-ink-primary mb-2 flex items-center gap-2">
+      <span class="w-1.5 h-4 rounded-full bg-emerald-600 inline-block"></span>
+      内容更新信息
+    </h2>
+    <div class="text-xs text-ink-secondary space-y-1.5">
+      <p><strong class="text-ink-primary">当前阶段：</strong>{SITE_CONFIG.phase}</p>
+      <p><strong class="text-ink-primary">最近更新：</strong>{SITE_CONFIG.updatedAt}</p>
+      <p class="text-[11px] text-ink-muted leading-relaxed">
+        所有机场测评均严格区分“已提供初始资料”与“待实测/待核实”项，不编造测速结果。
+      </p>
+    </div>
+  </section>
+</aside>

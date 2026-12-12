@@ -1,0 +1,154 @@
+---
+import { getCollection, render } from 'astro:content';
+import PortalLayout from '../../../layouts/PortalLayout.astro';
+import TableOfContents from '../../../components/TableOfContents.astro';
+import softwareTopics from '../../../data/software-topics.json';
+import { SITE_CONFIG } from '../../../lib/site';
+
+export async function getStaticPaths() {
+  const items = await getCollection('software');
+  return items
+    .filter((entry) => Boolean(entry.data.softwareId && entry.data.subSlug))
+    .map((entry) => ({
+      params: {
+        software: entry.data.softwareId!,
+        subslug: entry.data.subSlug!,
+      },
+      props: { entry },
+    }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+const topic = softwareTopics.find((t) => t.id === entry.data.softwareId);
+const allSoftware = await getCollection('software');
+const siblingArticles = allSoftware.filter(
+  (s) => (s.data.softwareId === entry.data.softwareId || s.id === topic?.legacyArticleSlug) && s.id !== entry.id
+);
+
+const canonicalPath = `/software/${entry.data.softwareId}/${entry.data.subSlug}/`;
+
+const schemaJson = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: entry.data.title,
+    description: entry.data.description,
+    datePublished: entry.data.pubDate.toISOString(),
+    dateModified: (entry.data.updatedDate ?? entry.data.pubDate).toISOString(),
+    author: { '@type': 'Organization', name: SITE_CONFIG.name, url: SITE_CONFIG.domain },
+    publisher: { '@type': 'Organization', name: SITE_CONFIG.name, url: SITE_CONFIG.domain },
+    mainEntityOfPage: new URL(canonicalPath, SITE_CONFIG.domain).toString(),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: entry.data.softwareName,
+    applicationCategory: entry.data.category,
+    operatingSystem: entry.data.platforms.join(', '),
+    url: entry.data.officialUrl,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.domain}/` },
+      { '@type': 'ListItem', position: 2, name: '软件教程', item: `${SITE_CONFIG.domain}/software/` },
+      { '@type': 'ListItem', position: 3, name: topic?.group ?? entry.data.category, item: `${SITE_CONFIG.domain}/software/` },
+      { '@type': 'ListItem', position: 4, name: entry.data.softwareName, item: `${SITE_CONFIG.domain}/software/${entry.data.softwareId}/` },
+      { '@type': 'ListItem', position: 5, name: entry.data.topicSection ?? entry.data.title, item: `${SITE_CONFIG.domain}${canonicalPath}` },
+    ],
+  },
+];
+---
+
+<PortalLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  canonicalPath={canonicalPath}
+  type="article"
+  publishedTime={entry.data.pubDate.toISOString()}
+  modifiedTime={(entry.data.updatedDate ?? entry.data.pubDate).toISOString()}
+  schemaJson={schemaJson}
+>
+  <nav aria-label="面包屑" class="text-xs text-ink-muted flex flex-wrap items-center gap-1.5">
+    <a href="/" class="hover:text-brand-primary">首页</a>
+    <span>→</span>
+    <a href="/software/" class="hover:text-brand-primary">软件教程</a>
+    <span>→</span>
+    <a href="/software/" class="hover:text-brand-primary">{topic?.group ?? entry.data.category}</a>
+    <span>→</span>
+    <a href={`/software/${entry.data.softwareId}/`} class="hover:text-brand-primary font-semibold">{entry.data.softwareName}</a>
+    <span>→</span>
+    <span class="text-ink-primary font-medium">{entry.data.topicSection ?? entry.data.title}</span>
+  </nav>
+
+  <section class="portal-card p-5 border-l-4 border-l-brand-primary">
+    <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+      <div>
+        <div class="flex flex-wrap items-center gap-2 mb-1.5">
+          <a href={`/software/${entry.data.softwareId}/`} class="px-2.5 py-0.5 rounded bg-brand-primary text-white text-xs font-semibold hover:bg-brand-primary-hover">
+            {entry.data.softwareName} 专题
+          </a>
+          {entry.data.topicSection && (
+            <span class="px-2.5 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200 text-xs font-medium">
+              {entry.data.topicSection}
+            </span>
+          )}
+          <span class="px-2.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 text-xs">
+            最后核实：{entry.data.lastVerified}
+          </span>
+        </div>
+        <h1 class="text-xl sm:text-2xl font-extrabold text-ink-primary">{entry.data.title}</h1>
+      </div>
+      <a
+        href={entry.data.officialUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="px-4 py-2 rounded-lg btn-primary text-xs sm:text-sm font-semibold shrink-0"
+      >
+        官方获取地址 ↗
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs bg-surface-muted p-3.5 rounded-lg border border-line">
+      <div>
+        <span class="text-ink-muted block">适用平台</span>
+        <strong class="text-emerald-800">{entry.data.platforms.join(' / ')}</strong>
+      </div>
+      <div>
+        <span class="text-ink-muted block">不支持平台（绝不虚构）</span>
+        <strong class="text-amber-800">
+          {entry.data.unsupportedPlatforms.length > 0 ? entry.data.unsupportedPlatforms.join(' / ') : '全六大平台均支持'}
+        </strong>
+      </div>
+    </div>
+  </section>
+
+  <TableOfContents headings={headings} />
+
+  <article class="portal-card p-5 sm:p-7">
+    <div class="article-prose max-w-none">
+      <Content />
+    </div>
+  </article>
+
+  {siblingArticles.length > 0 && (
+    <section class="portal-card p-5">
+      <h2 class="text-base font-bold text-ink-primary mb-3">{entry.data.softwareName} 专题内其他教程</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        {siblingArticles.map((sib) => {
+          const sibUrl = sib.data.softwareId && sib.data.subSlug
+            ? `/software/${sib.data.softwareId}/${sib.data.subSlug}/`
+            : `/software/tutorials/${sib.id}/`;
+          return (
+            <a href={sibUrl} class="p-3 rounded-lg border border-line hover:border-brand-primary transition-colors block">
+              <span class="text-[11px] text-brand-primary font-semibold block mb-1">{sib.data.topicSection ?? '专题总览'}</span>
+              <span class="text-xs font-bold text-ink-primary">{sib.data.title}</span>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  )}
+</PortalLayout>

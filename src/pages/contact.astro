@@ -1,0 +1,65 @@
+---
+import PortalLayout from '../layouts/PortalLayout.astro';
+import { SITE_CONFIG } from '../lib/site';
+
+const canonicalPath = '/contact/';
+const schemaJson = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ContactPage',
+    name: '联系我们 · 老司机笔记',
+    url: `${SITE_CONFIG.domain}${canonicalPath}`,
+    description: '联系老司机笔记编辑部：提交内容纠错、资料核实补充、技术教程反馈及合规沟通。',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.domain}/` },
+      { '@type': 'ListItem', position: 2, name: '联系我们', item: `${SITE_CONFIG.domain}${canonicalPath}` },
+    ],
+  },
+];
+---
+
+<PortalLayout
+  title="联系我们 · 老司机笔记"
+  description="老司机笔记官方联络与内容反馈页面：受理机场建档资料纠错、软件教程版本勘误、AI工具信息核对与合规沟通。"
+  canonicalPath={canonicalPath}
+  schemaJson={schemaJson}
+>
+  <nav aria-label="面包屑" class="text-xs text-ink-muted flex items-center gap-1.5">
+    <a href="/" class="hover:text-brand-primary">首页</a>
+    <span>→</span>
+    <span class="text-ink-primary font-medium">联系我们</span>
+  </nav>
+
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <h1 class="text-2xl font-extrabold mb-2">联系老司机笔记（laosijibj.click）</h1>
+    <p class="text-sm text-slate-200 leading-relaxed">
+      本页面用于受理读者反馈、技术文档勘误、资料核实补充以及网站合规沟通。
+    </p>
+  </section>
+
+  <article class="portal-card p-6 article-prose max-w-none">
+    <h2>一、受理范围与沟通说明</h2>
+    <ul>
+      <li><strong>资料核实与勘误</strong>：如发现 23 家机场建档资料（优惠码状态、起步定价）或 41 款 AI 工具官方入口发生变更，欢迎提供官方来源链接供编辑部核查更新。</li>
+      <li><strong>软件教程问题反馈</strong>：如在 Windows、macOS、Linux、iOS、Android 或 iPadOS 实操中遇到新版本界面变化或命令报错，可说明系统版本与具体报错信息。</li>
+      <li><strong>合规与版权声明</strong>：本站坚持原创内容与开源技术规范，若涉及版权或合规异议，请附上权属证明与具体页面 URL 以便核实处理。</li>
+    </ul>
+
+    <h2>二、原则声明（不接受付费刷榜）</h2>
+    <p>
+      老司机笔记不接受任何形式的“付费修改固定榜单排名”或“花钱删除待实测标注”请求。所有测评档案均严格区分已核对初始资料与尚未实测指标。
+    </p>
+
+    <h2>三、站内相关说明入口</h2>
+    <ul>
+      <li><a href="/about/">关于本站与品牌定位</a></li>
+      <li><a href="/methodology/">评测标准与固定排名规则</a></li>
+      <li><a href="/rankings/">23家机场固定排行榜</a></li>
+    </ul>
+    <p>最后核实时间：<code>2026-12-12</code></p>
+  </article>
+</PortalLayout>

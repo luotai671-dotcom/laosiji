@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import PortalLayout from '../../layouts/PortalLayout.astro';
+import qSeries from '../../data/q-series.json';
+
+const allArticles = await getCollection('articles');
+const allReviews = await getCollection('reviews');
+---
+
+<PortalLayout
+  title="Q1-Q20 专题知识矩阵"
+  description="老司机笔记 Q1 至 Q20 全站专题导航，覆盖机场推荐、排行榜、专线协议、Clash/Sing-box、全平台软件与 AI 工具教程。"
+  canonicalPath="/topics/"
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <h1 class="text-2xl font-extrabold mb-2">Q1–Q20 专题知识矩阵</h1>
+    <p class="text-sm text-slate-200">
+      涵盖 20 个核心知识板块，每个板块均关联多篇独立 URL 的实用教程与测评档案。
+    </p>
+  </section>
+
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    {qSeries.map((q) => {
+      const articleCount = allArticles.filter((a) => a.data.qSeries.includes(q.id)).length;
+      const reviewCount = q.id === 'Q3' ? allReviews.length : 0;
+      return (
+        <article class="portal-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded bg-brand-primary text-white text-xs font-mono font-bold">{q.id}</span>
+              <span class="text-xs text-ink-muted">{q.category}</span>
+            </div>
+            <h2 class="text-base font-bold text-ink-primary mb-1.5">
+              <a href={`/topics/${q.slug}/`} class="hover:text-brand-primary">{q.title}</a>
+            </h2>
+            <p class="text-xs text-ink-secondary mb-3">{q.description}</p>
+          </div>
+          <div class="flex items-center justify-between text-xs pt-2 border-t border-line">
+            <span class="text-ink-muted">关联内容：{articleCount + reviewCount} 篇</span>
+            <a href={`/topics/${q.slug}/`} class="text-brand-primary font-semibold hover:underline">进入专题 →</a>
+          </div>
+        </article>
+      );
+    })}
+  </section>
+</PortalLayout>

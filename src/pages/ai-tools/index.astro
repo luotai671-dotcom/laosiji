@@ -1,0 +1,111 @@
+---
+import { getCollection } from 'astro:content';
+import PortalLayout from '../../layouts/PortalLayout.astro';
+
+const allTools = await getCollection('aiTools');
+
+const categoryOrder = [
+  'AI对话与智能助手',
+  'AI搜索与研究',
+  'AI写作与办公',
+  'AI绘画与图像生成',
+  'AI视频生成',
+  'AI编程与开发',
+  'AI音乐与语音',
+  'AI设计与建模',
+  'AI自动化与智能体',
+  'AI数据分析',
+  'AI翻译',
+  'AI教育',
+  'AI生产力工具',
+];
+
+const grouped = categoryOrder.map((cat) => ({
+  category: cat,
+  tools: allTools.filter((t) => t.data.category === cat),
+}));
+---
+
+<PortalLayout
+  title="AI工具大全 · 13大类AI生产力与使用教程中心"
+  description="老司机笔记 AI 工具大全（/ai-tools/），覆盖 AI对话、搜索研究、写作办公、图像视频、AI编程、智能体自动化与全流程实操教程。"
+  canonicalPath="/ai-tools/"
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <div class="flex flex-wrap items-center gap-2 mb-2">
+      <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-500/20 text-teal-200 border border-teal-400/30">
+        AI 工具中心 · 共收录 {allTools.length} 款主流工具
+      </span>
+    </div>
+    <h1 class="text-2xl sm:text-3xl font-extrabold mb-2">AI工具大全与独立实操教程库</h1>
+    <p class="text-sm text-slate-200 leading-relaxed max-w-4xl">
+      覆盖 AI 对话、搜索研究、写作办公、绘画生图、视频生成、AI 编程、音乐语音、3D 建模、自动化智能体、数据分析、翻译与教育等 13 大核心分类。每款工具均配有独立 URL 与超过 2000 字的结构化教程。
+    </p>
+  </section>
+
+  <!-- 分类快速锚点 -->
+  <section class="portal-card p-4">
+    <h2 class="text-sm font-bold text-ink-primary mb-2.5">13 大 AI 领域快速导航</h2>
+    <div class="flex flex-wrap gap-2">
+      {grouped.map((g) => (
+        <a
+          href={`#${g.category}`}
+          class="px-2.5 py-1 rounded-md text-xs bg-surface-muted text-ink-secondary hover:bg-brand-primary hover:text-white transition-colors border border-line"
+        >
+          {g.category} ({g.tools.length})
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- 分类列表 -->
+  {grouped.map((group) => (
+    <section id={group.category} class="portal-card p-5 scroll-mt-20">
+      <div class="flex items-center justify-between gap-2 mb-4 pb-2 border-b border-line">
+        <h2 class="text-lg font-bold text-ink-primary flex items-center gap-2">
+          <span class="w-1.5 h-5 rounded-full bg-brand-secondary inline-block"></span>
+          {group.category}
+        </h2>
+        <span class="text-xs text-ink-muted font-mono">{group.tools.length} 款工具</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5">
+        {group.tools.map((tool) => (
+          <article class="rounded-lg border border-line bg-surface-hover/40 p-4 flex flex-col justify-between hover:border-brand-primary/50 transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <h3 class="text-base font-bold text-ink-primary">
+                  <a href={`/ai-tools/${tool.id}/`} class="hover:text-brand-primary">{tool.data.toolName}</a>
+                </h3>
+                <span class="text-[11px] px-2 py-0.5 rounded bg-surface-muted text-ink-secondary shrink-0">
+                  {tool.data.developer}
+                </span>
+              </div>
+              <p class="text-xs text-ink-secondary leading-relaxed mb-3 line-clamp-3">
+                {tool.data.description}
+              </p>
+              <div class="flex flex-wrap gap-1 mb-3">
+                {tool.data.platforms.slice(0, 4).map((p) => (
+                  <span class="px-1.5 py-0.5 rounded bg-white border border-line text-[10px] text-ink-muted">{p}</span>
+                ))}
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-2.5 border-t border-line/60 text-xs">
+              <a
+                href={tool.data.officialUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-ink-muted hover:text-brand-primary"
+              >
+                官网 ↗
+              </a>
+              <a href={`/ai-tools/${tool.id}/`} class="font-semibold text-brand-primary hover:underline">
+                查看教程 →
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+</PortalLayout>

@@ -1,0 +1,59 @@
+---
+import { getCollection } from 'astro:content';
+import PortalLayout from '../../layouts/PortalLayout.astro';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  const reviews = await getCollection('reviews');
+  const allEntries = [
+    ...articles.map((a) => ({ kind: 'article' as const, entry: a })),
+    ...reviews.map((r) => ({ kind: 'review' as const, entry: r })),
+  ];
+
+  const tagSet = new Set<string>();
+  for (const item of allEntries) {
+    for (const tag of item.entry.data.tags) {
+      tagSet.add(tag);
+    }
+  }
+
+  return [...tagSet].map((tag) => ({
+    params: { tag },
+    props: {
+      tag,
+      items: allEntries.filter((item) => item.entry.data.tags.includes(tag)),
+    },
+  }));
+}
+
+const { tag, items } = Astro.props;
+---
+
+<PortalLayout
+  title={`标签：#${tag}`}
+  description={`老司机笔记中包含标签 #${tag} 的测评与技术教程文章列表。`}
+  canonicalPath={`/tags/${tag}/`}
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <h1 class="text-2xl font-extrabold mb-1.5">标签归档：#{tag}</h1>
+    <p class="text-sm text-slate-200">共匹配 {items.length} 篇内容</p>
+  </section>
+
+  <section class="space-y-3">
+    {items.map((item) => {
+      const href = item.kind === 'review' ? `/reviews/${item.entry.id}/` : `/articles/${item.entry.id}/`;
+      return (
+        <article class="portal-card p-5">
+          <div class="flex items-center justify-between text-xs text-ink-muted mb-1">
+            <span>{item.entry.data.category}</span>
+            <span class="font-mono">{item.entry.data.pubDate.toISOString().slice(0, 10)}</span>
+          </div>
+          <h2 class="text-base font-bold text-ink-primary mb-1">
+            <a href={href} class="hover:text-brand-primary">{item.entry.data.title}</a>
+          </h2>
+          <p class="text-xs text-ink-secondary">{item.entry.data.description}</p>
+        </article>
+      );
+    })}
+  </section>
+</PortalLayout>

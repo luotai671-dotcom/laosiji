@@ -1,0 +1,317 @@
+---
+import { getCollection } from 'astro:content';
+import PortalLayout from '../../layouts/PortalLayout.astro';
+import softwareTopics from '../../data/software-topics.json';
+import { SITE_CONFIG } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const platformDefs = [
+    { slug: 'windows', label: 'Windows', desc: 'Windows 10 / 11 桌面网络客户端、命令行工具与系统效率软件专题汇总。' },
+    { slug: 'macos', label: 'macOS', desc: 'Apple Silicon / Intel Mac 原生网络工具、Homebrew 环境与生产力软件专题汇总。' },
+    { slug: 'linux', label: 'Linux', desc: 'Ubuntu / Debian / Arch 桌面与服务器网络代理、Docker 与排障专题汇总。' },
+    { slug: 'ios', label: 'iOS', desc: 'iPhone 端网络客户端配置、按需连接策略与外区 App Store 安全专题汇总。' },
+    { slug: 'android', label: 'Android', desc: 'Android 开源网络客户端下载、分应用白名单与后台保活专题汇总。' },
+    { slug: 'ipados', label: 'iPadOS', desc: 'iPad 平板端网络代理、分屏效率工具与外接键盘生产力专题汇总。' },
+  ];
+
+  const platformPaths = platformDefs.map((p) => ({
+    params: { slug: p.slug },
+    props: { kind: 'platform' as const, platformInfo: p },
+  }));
+
+  const topicPaths = softwareTopics.map((t) => ({
+    params: { slug: t.id },
+    props: { kind: 'topic' as const, topic: t },
+  }));
+
+  return [...platformPaths, ...topicPaths];
+}
+
+const props = Astro.props;
+const allSoftware = await getCollection('software');
+
+// Helper for article URL resolution (preserving legacy /software/tutorials/ URLs and new /software/<id>/<subSlug>/ URLs)
+function getArticleUrl(entry: (typeof allSoftware)[number]) {
+  if (entry.data.softwareId && entry.data.subSlug) {
+    return `/software/${entry.data.softwareId}/${entry.data.subSlug}/`;
+  }
+  return `/software/tutorials/${entry.id}/`;
+}
+
+let pageTitle = '';
+let pageDesc = '';
+let canonicalPath = '';
+let schemaJson: Array<Record<string, unknown>> = [];
+
+// Platform mode variables
+let platformTopics: typeof softwareTopics = [];
+let platformUnsupportedTopics: typeof softwareTopics = [];
+let platformArticles: typeof allSoftware = [];
+
+// Topic mode variables
+let topicArticles: typeof allSoftware = [];
+let topicEntry = props.kind === 'topic' ? props.topic : null;
+
+if (props.kind === 'platform') {
+  const p = props.platformInfo;
+  pageTitle = `${p.label} 软件专题与教程汇总`;
+  pageDesc = p.desc;
+  canonicalPath = `/software/${p.slug}/`;
+  platformTopics = softwareTopics.filter((t) =>
+    t.platforms.map((x) => x.toLowerCase()).includes(p.slug)
+  );
+  platformUnsupportedTopics = softwareTopics.filter((t) =>
+    t.unsupportedPlatforms.map((x) => x.toLowerCase()).includes(p.slug)
+  );
+  platformArticles = allSoftware.filter((s) =>
+    s.data.platforms.map((x) => x.toLowerCase()).includes(p.slug)
+  );
+  schemaJson = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: pageTitle,
+      url: `${SITE_CONFIG.domain}${canonicalPath}`,
+      description: pageDesc,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.domain}/` },
+        { '@type': 'ListItem', position: 2, name: '软件教程', item: `${SITE_CONFIG.domain}/software/` },
+        { '@type': 'ListItem', position: 3, name: p.label, item: `${SITE_CONFIG.domain}${canonicalPath}` },
+      ],
+    },
+  ];
+} else {
+  const t = props.topic;
+  pageTitle = `${t.name}专题主页：安装配置、教程矩阵与常见问题`;
+  pageDesc = t.description;
+  canonicalPath = `/software/${t.id}/`;
+  topicArticles = allSoftware.filter(
+    (s) => s.data.softwareId === t.id || s.id === t.legacyArticleSlug
+  );
+  schemaJson = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: `${t.name}软件专题`,
+      url: `${SITE_CONFIG.domain}${canonicalPath}`,
+      description: t.description,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'SoftwareApplication',
+      name: t.name,
+      applicationCategory: t.group,
+      operatingSystem: t.platforms.join(', '),
+      url: t.officialUrl,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE_CONFIG.domain}/` },
+        { '@type': 'ListItem', position: 2, name: '软件教程', item: `${SITE_CONFIG.domain}/software/` },
+        { '@type': 'ListItem', position: 3, name: t.group, item: `${SITE_CONFIG.domain}/software/` },
+        { '@type': 'ListItem', position: 4, name: t.name, item: `${SITE_CONFIG.domain}${canonicalPath}` },
+      ],
+    },
+  ];
+}
+---
+
+<PortalLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  schemaJson={schemaJson}
+>
+  {props.kind === 'platform' ? (
+    <>
+      <nav aria-label="面包屑" class="text-xs text-ink-muted flex items-center gap-1.5">
+        <a href="/" class="hover:text-brand-primary">首页</a>
+        <span>→</span>
+        <a href="/software/" class="hover:text-brand-primary">软件教程</a>
+        <span>→</span>
+        <span class="text-ink-primary font-medium">{props.platformInfo.label}</span>
+      </nav>
+
+      <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+        <h1 class="text-2xl font-extrabold mb-2">{props.platformInfo.label} 平台适用软件专题与教程</h1>
+        <p class="text-sm text-slate-200">{props.platformInfo.desc}</p>
+      </section>
+
+      <section class="portal-card p-5">
+        <h2 class="text-base font-bold text-ink-primary mb-3">
+          支持 {props.platformInfo.label} 的独立软件专题（{platformTopics.length} 款）
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          {platformTopics.map((t) => (
+            <div class="p-3.5 rounded-lg border border-line bg-surface-hover/40 flex items-center justify-between gap-2">
+              <div>
+                <a href={`/software/${t.id}/`} class="text-sm font-bold text-ink-primary hover:text-brand-primary">
+                  {t.name}
+                </a>
+                <p class="text-xs text-ink-muted mt-0.5 line-clamp-1">{t.description}</p>
+              </div>
+              <a href={`/software/${t.id}/`} class="text-xs font-semibold text-brand-primary shrink-0 hover:underline">
+                进入专题 →
+              </a>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {platformUnsupportedTopics.length > 0 && (
+        <section class="portal-card p-4 bg-amber-50/50 border-amber-200">
+          <h2 class="text-sm font-bold text-amber-900 mb-1.5">
+            明确不支持 {props.platformInfo.label} 的软件（绝不虚构安装教程）
+          </h2>
+          <p class="text-xs text-amber-800">
+            以下软件官方未提供 {props.platformInfo.label} 原生版本：
+            {platformUnsupportedTopics.map((t) => t.name).join('、')}。
+          </p>
+        </section>
+      )}
+
+      <section class="portal-card p-5">
+        <h2 class="text-base font-bold text-ink-primary mb-3">
+          {props.platformInfo.label} 相关教程文章（{platformArticles.length} 篇）
+        </h2>
+        <div class="space-y-3">
+          {platformArticles.map((art) => (
+            <article class="p-4 rounded-lg border border-line hover:border-brand-primary/50 transition-colors">
+              <h3 class="text-sm font-bold text-ink-primary mb-1">
+                <a href={getArticleUrl(art)} class="hover:text-brand-primary">{art.data.title}</a>
+              </h3>
+              <p class="text-xs text-ink-secondary">{art.data.description}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+    </>
+  ) : topicEntry && (
+    <>
+      <nav aria-label="面包屑" class="text-xs text-ink-muted flex flex-wrap items-center gap-1.5">
+        <a href="/" class="hover:text-brand-primary">首页</a>
+        <span>→</span>
+        <a href="/software/" class="hover:text-brand-primary">软件教程</a>
+        <span>→</span>
+        <a href="/software/" class="hover:text-brand-primary">{topicEntry.group}</a>
+        <span>→</span>
+        <span class="text-ink-primary font-medium">{topicEntry.name}</span>
+      </nav>
+
+      <!-- 专题头部卡片 -->
+      <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+        <div class="flex flex-wrap items-start justify-between gap-4 mb-3">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded bg-teal-500/20 text-teal-200 border border-teal-400/30 text-xs font-semibold">
+                {topicEntry.group}
+              </span>
+              <span class="px-2.5 py-0.5 rounded bg-white/10 text-slate-200 text-xs">
+                独立专题 · {topicArticles.length} 篇教程
+              </span>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold">{topicEntry.name} 专题主页</h1>
+          </div>
+          <a
+            href={topicEntry.officialUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2 rounded-lg btn-accent text-xs sm:text-sm font-semibold shrink-0"
+          >
+            访问官方获取地址 ↗
+          </a>
+        </div>
+        <p class="text-sm text-slate-200 leading-relaxed mb-4">{topicEntry.description}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs bg-white/10 p-3.5 rounded-lg border border-white/15">
+          <div>
+            <span class="text-slate-300 block">官方支持平台</span>
+            <strong class="text-white">{topicEntry.platforms.join(' / ')}</strong>
+          </div>
+          <div>
+            <span class="text-slate-300 block">明确不支持平台</span>
+            <strong class="text-amber-200">
+              {topicEntry.unsupportedPlatforms.length > 0 ? topicEntry.unsupportedPlatforms.join(' / ') : '全六大平台支持'}
+            </strong>
+          </div>
+          <div>
+            <span class="text-slate-300 block">版本与最后核实</span>
+            <strong class="text-teal-200">2026-12-12（{topicEntry.versionNote}）</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- 专题内快捷导航与核心功能 -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <section class="portal-card p-5">
+          <h2 class="text-base font-bold text-ink-primary mb-3 flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-brand-primary inline-block"></span>
+            {topicEntry.name} 核心功能亮点
+          </h2>
+          <ul class="space-y-1.5 text-xs text-ink-secondary">
+            {topicEntry.coreFeatures.map((feat) => (
+              <li class="flex items-start gap-2">
+                <span class="text-brand-secondary font-bold">✓</span>
+                <span>{feat}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section class="portal-card p-5">
+          <h2 class="text-base font-bold text-ink-primary mb-3 flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-brand-accent inline-block"></span>
+            专题学习快捷入口
+          </h2>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            {topicArticles.map((art) => (
+              <a
+                href={getArticleUrl(art)}
+                class="p-2.5 rounded bg-surface-muted hover:bg-brand-primary hover:text-white text-ink-primary font-medium transition-colors"
+              >
+                {art.data.topicSection || '新手入门与总览'} →
+              </a>
+            ))}
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-line text-[11px] text-ink-muted">
+            一级关键词：<strong>{topicEntry.keywords.primary}</strong> · 二级：{topicEntry.keywords.secondary.join('、')}
+          </div>
+        </section>
+      </div>
+
+      <!-- 专题全部独立文章列表 -->
+      <section class="portal-card p-5">
+        <h2 class="text-lg font-bold text-ink-primary mb-4">
+          {topicEntry.name} 专题全部文章（{topicArticles.length} 篇，每篇 ≥2000 字）
+        </h2>
+        <div class="space-y-3.5">
+          {topicArticles.map((art, i) => (
+            <article class="p-4 rounded-lg border border-line bg-surface-hover/30 hover:border-brand-primary/60 transition-colors">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs mb-1.5">
+                <div class="flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded bg-brand-primary text-white font-semibold">
+                    {art.data.topicSection || (i === 0 ? '专题总览与入门' : '专题教程')}
+                  </span>
+                  <span class="text-ink-muted">支持：{art.data.platforms.join(' / ')}</span>
+                </div>
+                <span class="font-mono text-ink-muted">最后核实：{art.data.lastVerified}</span>
+              </div>
+              <h3 class="text-base font-bold text-ink-primary mb-1.5">
+                <a href={getArticleUrl(art)} class="hover:text-brand-primary">{art.data.title}</a>
+              </h3>
+              <p class="text-xs text-ink-secondary leading-relaxed mb-2.5">{art.data.description}</p>
+              <a href={getArticleUrl(art)} class="text-xs font-semibold text-brand-primary hover:underline">
+                阅读完整教程 →
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+    </>
+  )}
+</PortalLayout>

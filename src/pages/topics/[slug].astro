@@ -1,0 +1,81 @@
+---
+import { getCollection } from 'astro:content';
+import PortalLayout from '../../layouts/PortalLayout.astro';
+import qSeries from '../../data/q-series.json';
+import { getRankedServices } from '../../lib/services';
+
+export async function getStaticPaths() {
+  return qSeries.map((topic) => ({
+    params: { slug: topic.slug },
+    props: { topic },
+  }));
+}
+
+const { topic } = Astro.props;
+const allArticles = await getCollection('articles');
+const rankedServices = getRankedServices();
+
+const matchedArticles = allArticles
+  .filter((a) => a.data.qSeries.includes(topic.id))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<PortalLayout
+  title={topic.title}
+  description={topic.description}
+  canonicalPath={`/topics/${topic.slug}/`}
+>
+  <nav aria-label="面包屑" class="text-xs text-ink-muted flex items-center gap-1.5">
+    <a href="/" class="hover:text-brand-primary">首页</a>
+    <span>/</span>
+    <a href="/topics/" class="hover:text-brand-primary">Q1-Q20 专题</a>
+    <span>/</span>
+    <span class="text-ink-primary font-medium">{topic.title}</span>
+  </nav>
+
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <span class="inline-block px-2.5 py-0.5 rounded bg-teal-500/20 text-teal-200 border border-teal-400/30 text-xs font-mono mb-2">
+      {topic.id} · {topic.category}
+    </span>
+    <h1 class="text-2xl font-extrabold mb-2">{topic.title}</h1>
+    <p class="text-sm text-slate-200">{topic.description}</p>
+  </section>
+
+  {matchedArticles.length > 0 && (
+    <section class="portal-card p-5">
+      <h2 class="text-base font-bold text-ink-primary mb-4">专题精选文章（{matchedArticles.length} 篇）</h2>
+      <div class="space-y-3">
+        {matchedArticles.map((post) => (
+          <article class="p-4 rounded-lg border border-line hover:border-brand-primary/50 transition-colors bg-surface-hover/30">
+            <div class="flex items-center justify-between gap-2 text-xs text-ink-muted mb-1">
+              <span>{post.data.category}</span>
+              <span class="font-mono">{post.data.pubDate.toISOString().slice(0, 10)} · {post.data.readingTime}</span>
+            </div>
+            <h3 class="text-base font-bold text-ink-primary mb-1">
+              <a href={`/articles/${post.id}/`} class="hover:text-brand-primary">{post.data.title}</a>
+            </h3>
+            <p class="text-xs text-ink-secondary">{post.data.description}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {(topic.id === 'Q2' || topic.id === 'Q3') && (
+    <section class="portal-card p-5">
+      <h2 class="text-base font-bold text-ink-primary mb-4">23家机场独立测评与榜单入口</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {rankedServices.map((svc) => (
+          <div class="p-3 rounded-lg border border-line flex items-center justify-between gap-2 text-xs">
+            <div>
+              <span class="font-mono font-bold text-brand-primary mr-1.5">#{svc.rank}</span>
+              <a href={svc.reviewUrl} class="font-bold text-ink-primary hover:text-brand-primary">{svc.name}</a>
+              <span class="text-ink-muted ml-2">{svc.startingPrice} · {svc.lineType}</span>
+            </div>
+            <a href={svc.reviewUrl} class="text-brand-primary font-semibold hover:underline shrink-0">测评 →</a>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+</PortalLayout>

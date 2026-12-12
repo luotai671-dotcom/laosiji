@@ -1,0 +1,115 @@
+---
+import PortalLayout from '../layouts/PortalLayout.astro';
+---
+
+<PortalLayout
+  title="全站搜索"
+  description="在老司机笔记中搜索23家机场测评、IEPL/IPLC、VLESS、Clash、Sing-box、AI工具与各平台软件教程。"
+  canonicalPath="/search/"
+  robots="noindex, follow"
+>
+  <section class="hero-surface rounded-xl p-6 text-white border border-slate-700/60">
+    <h1 class="text-2xl font-extrabold mb-2">全站知识检索</h1>
+    <p class="text-sm text-slate-200 mb-4">
+      支持按机场名称、优惠码（如 sd88）、线路类型（IEPL/IPLC）、协议（VLESS）或软件/AI关键词即时过滤。
+    </p>
+    <div class="flex gap-2">
+      <input
+        id="search-input"
+        type="search"
+        placeholder="输入关键词，例如：闪电鼠、IEPL、Clash、Sing-box、AI..."
+        class="flex-1 px-4 py-2.5 rounded-lg bg-white text-ink-primary text-sm focus:outline-none focus:ring-2 focus:ring-teal-400"
+      />
+      <button id="search-clear" type="button" class="px-4 py-2.5 rounded-lg bg-slate-800 text-slate-200 text-sm hover:bg-slate-700">
+        清空
+      </button>
+    </div>
+  </section>
+
+  <section class="portal-card p-5">
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="text-base font-bold text-ink-primary">搜索结果</h2>
+      <span id="search-count" class="text-xs text-ink-muted">正在加载索引...</span>
+    </div>
+    <div id="search-results" class="space-y-3"></div>
+  </section>
+</PortalLayout>
+
+<script>
+  interface SearchItem {
+    type: string;
+    title: string;
+    description: string;
+    url: string;
+    keywords: string;
+  }
+
+  const input = document.getElementById('search-input') as HTMLInputElement | null;
+  const clearBtn = document.getElementById('search-clear');
+  const resultsEl = document.getElementById('search-results');
+  const countEl = document.getElementById('search-count');
+
+  let indexData: SearchItem[] = [];
+
+  function renderResults(query: string) {
+    if (!resultsEl || !countEl) return;
+    const q = query.trim().toLowerCase();
+    const matched = q
+      ? indexData.filter((item) =>
+          `${item.title} ${item.description} ${item.keywords} ${item.type}`.toLowerCase().includes(q)
+        )
+      : indexData.slice(0, 20);
+
+    countEl.textContent = q
+      ? `关键词 “${query}” 共匹配 ${matched.length} 条结果`
+      : `展示前 20 条热门索引（共 ${indexData.length} 条）`;
+
+    if (matched.length === 0) {
+      resultsEl.innerHTML = `<p class="text-sm text-ink-muted py-6 text-center">未找到匹配内容，请尝试更换关键词（如 闪电鼠、IEPL、VLESS、Clash、AI）。</p>`;
+      return;
+    }
+
+    resultsEl.innerHTML = matched
+      .map(
+        (item) => `
+        <article class="p-4 rounded-lg border border-line hover:border-brand-primary/50 transition-colors bg-surface-hover/30">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-secondary text-[11px] font-medium">${item.type}</span>
+          </div>
+          <h3 class="text-sm font-bold text-ink-primary mb-1">
+            <a href="${item.url}" class="hover:text-brand-primary hover:underline">${item.title}</a>
+          </h3>
+          <p class="text-xs text-ink-secondary leading-relaxed">${item.description}</p>
+        </article>
+      `
+      )
+      .join('');
+  }
+
+  async function initSearch() {
+    try {
+      const res = await fetch('/search-index.json');
+      indexData = await res.json();
+      const params = new URLSearchParams(window.location.search);
+      const initialQ = params.get('q') || '';
+      if (input) input.value = initialQ;
+      renderResults(initialQ);
+    } catch {
+      if (countEl) countEl.textContent = '搜索索引加载失败';
+    }
+  }
+
+  input?.addEventListener('input', () => {
+    renderResults(input.value);
+  });
+
+  clearBtn?.addEventListener('click', () => {
+    if (input) {
+      input.value = '';
+      renderResults('');
+      input.focus();
+    }
+  });
+
+  initSearch();
+</script>
